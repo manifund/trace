@@ -1,6 +1,6 @@
 {
  "_comment": "Coefficient Giving grants, fetched from their public Algolia index by scripts/fetch-coefficient.ts. Regenerate with `bun run scripts/fetch-coefficient.ts`, then re-ingest with --force.",
- "exported_at": "2026-11-23T22:07:21.228Z",
+ "exported_at": "2026-11-30T23:29:36.911Z",
  "grants": [
   {
    "id": "grants-36950-0",
@@ -15,6 +15,32 @@
    ],
    "title": "Malaria Vaccine Meeting at ASTMH Conference",
    "amount": 55000
+  },
+  {
+   "id": "grants-38934-0",
+   "org": "Humane World for Animals",
+   "date": 1795824000,
+   "slug": "farm-animal-welfare-in-southeast-asia-2",
+   "year": 2026,
+   "areas": [
+    "Cage-Free Reforms",
+    "Farm Animal Welfare"
+   ],
+   "title": "Farm Animal Welfare in Southeast Asia",
+   "amount": 468000
+  },
+  {
+   "id": "grants-38925-0",
+   "org": "Swedish University of Agricultural Sciences",
+   "date": 1795564800,
+   "slug": "fish-humane-slaughter-research-dr-albin-grans-2",
+   "year": 2026,
+   "areas": [
+    "Farm Animal Welfare",
+    "Fish Welfare"
+   ],
+   "title": "Fish Humane Slaughter Research (Dr. Albin Gräns)",
+   "amount": 690800
   },
   {
    "id": "grants-38949-0",
@@ -14571,7 +14597,7 @@
     "Science and Global Health R&D"
    ],
    "title": "Snakebite Therapies",
-   "amount": 7099308
+   "amount": 6255785
   },
   {
    "id": "grants-24045-0",
