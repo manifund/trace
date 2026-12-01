@@ -77,6 +77,12 @@
       "via": "manual",
       "note": "defunct org; site kept for the record"
     },
+    "ai-plans-com": {
+      "name": "AI-Plans.com",
+      "url": "https://ai-plans.com/",
+      "via": "manifund",
+      "note": "profile behind \"AI-Plans.com Critique-a-Thon $500 Prize Fund Proposal\""
+    },
     "ai-policy-institute": {
       "name": "AI Policy Institute",
       "url": "https://theaipi.org/",
@@ -94,12 +100,6 @@
       "url": "https://aisgf.us",
       "via": "manifund",
       "note": "profile behind \"Testing and spreading messages to reduce AI x-risk\""
-    },
-    "ai-plans-com": {
-      "name": "AI-Plans.com",
-      "url": "https://ai-plans.com/",
-      "via": "manifund",
-      "note": "profile behind \"AI-Plans.com Critique-a-Thon $500 Prize Fund Proposal\""
     },
     "ai-safety-camp": {
       "name": "AI Safety Camp",
@@ -224,6 +224,11 @@
       "url": "https://animainternational.org/",
       "via": "manual",
       "note": "replaced wikidata candidate https://stoppdyremishandling.no/"
+    },
+    "anima-labs": {
+      "name": "Anima Labs",
+      "url": "https://animalabs.ai",
+      "via": "manual"
     },
     "animal-advocacy-africa": {
       "name": "Animal Advocacy Africa",
@@ -958,9 +963,9 @@
     },
     "evitable": {
       "name": "Evitable",
-      "url": null,
-      "via": "manifund",
-      "note": "rejected: profile site is the founder’s"
+      "url": "https://evitable.com",
+      "via": "manual",
+      "note": "replaced rejected manifund candidate (profile site was the founder's)"
     },
     "existential-risk-laboratory": {
       "name": "Existential Risk Laboratory",
@@ -1347,6 +1352,11 @@
       "url": "https://www.humaneworld.org/",
       "via": "wikidata",
       "note": "Q1636612: non-profit organization in the USA"
+    },
+    "humans-in-control": {
+      "name": "Humans in Control",
+      "url": "https://humansincontrol.org",
+      "via": "manual"
     },
     "hypermind": {
       "name": "Hypermind",
@@ -1808,6 +1818,12 @@
       "via": "wikidata",
       "note": "Q65048456: independent residential college and event venue in London, England"
     },
+    "nightingale": {
+      "name": "Nightingale",
+      "url": "https://nightingalecollective.org",
+      "via": "manual",
+      "note": "likely match, not confirmed: nothing ties the site to its Lightcone Commons grant"
+    },
     "niskanen-center": {
       "name": "Niskanen Center",
       "url": "http://niskanencenter.org",
@@ -2253,6 +2269,11 @@
       "url": null,
       "via": "wikidata",
       "note": "rejected: wikidata hit is the CPU architecture"
+    },
+    "sparrow-infrastructure": {
+      "name": "Sparrow Infrastructure",
+      "url": "https://sparrowdc.org",
+      "via": "manual"
     },
     "special-olympics": {
       "name": "Special Olympics",
