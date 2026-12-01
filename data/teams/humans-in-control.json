@@ -1,0 +1,60 @@
+{
+  "slug": "humans-in-control",
+  "website": "https://humansincontrol.org",
+  "sourceUrl": "https://humansincontrol.org/about/team",
+  "checkedAt": "2026-12-01",
+  "headcount": 10,
+  "headcountNote": "10 people listed on the Our Team page.",
+  "people": [
+    {
+      "name": "Jon Warnow",
+      "title": "Executive Director",
+      "leadership": true
+    },
+    {
+      "name": "Vael Gates",
+      "title": "Founder",
+      "leadership": true
+    },
+    {
+      "name": "Jacob Morrin",
+      "title": "Operations Director",
+      "leadership": false
+    },
+    {
+      "name": "Suzanne Graham",
+      "title": "National Organizing Director",
+      "leadership": false
+    },
+    {
+      "name": "Dara Sicherman",
+      "title": "Distributed Organizing Manager",
+      "leadership": false
+    },
+    {
+      "name": "Glenn Carl",
+      "title": "Director of State Organizing",
+      "leadership": false
+    },
+    {
+      "name": "Robert Weiderman",
+      "title": "Nevada State Director",
+      "leadership": false
+    },
+    {
+      "name": "Gavin Nelson",
+      "title": "Iowa State Director",
+      "leadership": false
+    },
+    {
+      "name": "Will Sturgeon",
+      "title": "Communications Director",
+      "leadership": false
+    },
+    {
+      "name": "Zachary Butler",
+      "title": "Video & Content Manager",
+      "leadership": false
+    }
+  ]
+}

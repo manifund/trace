@@ -1,0 +1,50 @@
+{
+  "slug": "nightingale",
+  "website": "https://nightingalecollective.org",
+  "sourceUrl": "https://nightingalecollective.org/#people",
+  "checkedAt": "2026-12-01",
+  "headcount": 8,
+  "headcountNote": "8 people listed under 'Who we are' on the home page. Co-authors of reports who are not in that list (Spencer Kitts, Thomas Larsen, Cormac Slade Byrd) are excluded.",
+  "people": [
+    {
+      "name": "Sydney Von Arx",
+      "title": "Founder & CEO",
+      "leadership": true
+    },
+    {
+      "name": "Will Sanok Dufallo",
+      "title": "Chief of Staff",
+      "leadership": false
+    },
+    {
+      "name": "Noah Birnbaum",
+      "title": "Member of Staff",
+      "leadership": false
+    },
+    {
+      "name": "Vinaya Sivakumar",
+      "title": "Member of Staff",
+      "leadership": false
+    },
+    {
+      "name": "Alice Blair",
+      "title": "Member of Staff",
+      "leadership": false
+    },
+    {
+      "name": "Alicja Piecha",
+      "title": "Member of Technical Staff",
+      "leadership": false
+    },
+    {
+      "name": "Nikola Jurkovic",
+      "title": "Member of Technical Staff",
+      "leadership": false
+    },
+    {
+      "name": "Vinyas Bhat",
+      "title": "Member of Staff",
+      "leadership": false
+    }
+  ]
+}

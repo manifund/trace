@@ -1,0 +1,20 @@
+{
+  "slug": "anima-labs",
+  "website": "https://animalabs.ai",
+  "sourceUrl": "https://animalabs.ai/about/people/",
+  "checkedAt": "2026-12-01",
+  "headcount": null,
+  "headcountNote": "The People page names two people, Janus and Antra Tessera, who 'founded the institute in 2025' (titles derived from that); it gives no staff count. The 'Around Anima' list of collaborators (handles such as lari, sauers, im⁂go) is excluded: they are described as people Anima works with, not staff.",
+  "people": [
+    {
+      "name": "Janus",
+      "title": "Co-founder",
+      "leadership": true
+    },
+    {
+      "name": "Antra Tessera",
+      "title": "Co-founder",
+      "leadership": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "evitable",
+  "website": "https://evitable.com",
+  "sourceUrl": "https://evitable.com/about-us",
+  "checkedAt": "2026-12-01",
+  "headcount": 6,
+  "headcountNote": "6 people listed under 'Meet the Team' on the About Us page, with names only; titles are taken from the bios behind the headshots where one states a role (David Krueger 'is the founder of Evitable'; Sam A 'is an Executive Assistant / Operations Associate'). Gretchen Krueger's bio describes her background, not her role; James White, Lexi Georgiadis and Sonali Malik have no bio. Evitable is fiscally sponsored by Anti Entropy.",
+  "people": [
+    {
+      "name": "David Krueger",
+      "title": "Founder",
+      "leadership": true
+    },
+    {
+      "name": "Gretchen Krueger",
+      "title": null,
+      "leadership": false
+    },
+    {
+      "name": "James White",
+      "title": null,
+      "leadership": false
+    },
+    {
+      "name": "Lexi Georgiadis",
+      "title": null,
+      "leadership": false
+    },
+    {
+      "name": "Sam A",
+      "title": "Executive Assistant / Operations Associate",
+      "leadership": false
+    },
+    {
+      "name": "Sonali Malik",
+      "title": null,
+      "leadership": false
+    }
+  ]
+}

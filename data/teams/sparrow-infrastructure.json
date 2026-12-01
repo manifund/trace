@@ -1,0 +1,45 @@
+{
+  "slug": "sparrow-infrastructure",
+  "website": "https://sparrowdc.org",
+  "sourceUrl": "https://sparrowdc.org/bios",
+  "checkedAt": "2026-12-01",
+  "headcount": 7,
+  "headcountNote": "7 people listed under 'People' on the home page. The page and the Bios page give no titles for the first five (their bios describe outside jobs) and name no executive, so none is flagged as leadership; Samuel Roland's title is from his bio ('Director of Takeoff'), Ben Shindel's too ('volunteering as Content Director for The Overhang'). Excluded: the 5-member Board (Patrick McKenzie, Oliver Habryka, John Bennett, Sam Hammond, Abi Olvera). Sparrow is a project of Atlas Computing Institute.",
+  "people": [
+    {
+      "name": "John Bennett",
+      "title": null,
+      "leadership": false
+    },
+    {
+      "name": "August Veix",
+      "title": null,
+      "leadership": false
+    },
+    {
+      "name": "Rachel Shu",
+      "title": null,
+      "leadership": false
+    },
+    {
+      "name": "Sammy Cottrell",
+      "title": null,
+      "leadership": false
+    },
+    {
+      "name": "Andrew Willsen",
+      "title": null,
+      "leadership": false
+    },
+    {
+      "name": "Samuel Roland",
+      "title": "Director, Takeoff 2026",
+      "leadership": false
+    },
+    {
+      "name": "Ben Shindel",
+      "title": "Content Director, The Overhang (volunteer)",
+      "leadership": false
+    }
+  ]
+}
