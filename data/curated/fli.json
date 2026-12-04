@@ -1157,6 +1157,17 @@
       "sourceUrl": "https://futureoflife.org/grant-program/2025-grants/"
     },
     {
+      "recipient": "HITRECORD",
+      "funder": "Future of Life Institute",
+      "amount": 1000000,
+      "currency": "USD",
+      "date": "2025",
+      "datePrecision": "year",
+      "description": "AI safety and ethics digital content.",
+      "program": "2025 Grants (Existential Risk Reduction / Institutional Grants)",
+      "sourceUrl": "https://futureoflife.org/grant-program/2025-grants/"
+    },
+    {
       "recipient": "Christian Folberth",
       "funder": "Future of Life Institute",
       "amount": 462024,
