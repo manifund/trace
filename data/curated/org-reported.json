@@ -664,16 +664,6 @@
     },
     {
       "recipient": "Machine Intelligence Research Institute",
-      "funder": "Edwin Daniel Evans",
-      "amount": 639196,
-      "currency": "USD",
-      "date": null,
-      "datePrecision": null,
-      "description": "Recent top contributor; cumulative contributions over the past 5 years incl. matching",
-      "sourceUrl": "https://intelligence.org/topcontributors/"
-    },
-    {
-      "recipient": "Machine Intelligence Research Institute",
       "funder": "Blake Borgeson",
       "amount": 510492,
       "currency": "USD",
@@ -786,16 +776,6 @@
       "recipient": "Machine Intelligence Research Institute",
       "funder": "Alyssa Riceman",
       "amount": 29150,
-      "currency": "USD",
-      "date": null,
-      "datePrecision": null,
-      "description": "Recent top contributor; cumulative contributions over the past 5 years incl. matching",
-      "sourceUrl": "https://intelligence.org/topcontributors/"
-    },
-    {
-      "recipient": "Machine Intelligence Research Institute",
-      "funder": "Bruno Barbosa Amorim Parga",
-      "amount": 27922,
       "currency": "USD",
       "date": null,
       "datePrecision": null,
@@ -1084,16 +1064,6 @@
     },
     {
       "recipient": "Machine Intelligence Research Institute",
-      "funder": "The Casey & Family Foundation",
-      "amount": 60000,
-      "currency": "USD",
-      "date": null,
-      "datePrecision": null,
-      "description": "Past top contributor; cumulative contributions",
-      "sourceUrl": "https://intelligence.org/topcontributors/"
-    },
-    {
-      "recipient": "Machine Intelligence Research Institute",
       "funder": "Brian Tomasik",
       "amount": 26010,
       "currency": "USD",
@@ -1106,16 +1076,6 @@
       "recipient": "Machine Intelligence Research Institute",
       "funder": "Zvi Mowshowitz",
       "amount": 25010,
-      "currency": "USD",
-      "date": null,
-      "datePrecision": null,
-      "description": "Past top contributor; cumulative contributions",
-      "sourceUrl": "https://intelligence.org/topcontributors/"
-    },
-    {
-      "recipient": "Machine Intelligence Research Institute",
-      "funder": "Sergio Martinez Lahidalga Tarrero",
-      "amount": 15332,
       "currency": "USD",
       "date": null,
       "datePrecision": null,
@@ -1256,16 +1216,6 @@
       "recipient": "Machine Intelligence Research Institute",
       "funder": "James and Darin Douma",
       "amount": 6430,
-      "currency": "USD",
-      "date": null,
-      "datePrecision": null,
-      "description": "Past top contributor; cumulative contributions",
-      "sourceUrl": "https://intelligence.org/topcontributors/"
-    },
-    {
-      "recipient": "Machine Intelligence Research Institute",
-      "funder": "Bryan Gordon Dana",
-      "amount": 6186,
       "currency": "USD",
       "date": null,
       "datePrecision": null,
@@ -2299,6 +2249,94 @@
         "ai-fieldbuilding",
         "training-pipelines"
       ]
+    },
+    {
+      "recipient": "Machine Intelligence Research Institute",
+      "funder": "Vitalik Buterin",
+      "amount": 4378159,
+      "currency": "USD",
+      "date": "2021-05-12",
+      "datePrecision": "day",
+      "description": "1050 ETH, unrestricted",
+      "sourceUrl": "https://intelligence.org/2021/05/13/two-major-donations/"
+    },
+    {
+      "recipient": "Machine Intelligence Research Institute",
+      "funder": "Various Donors",
+      "amount": 4442800,
+      "currency": "USD",
+      "date": "2021",
+      "datePrecision": "year",
+      "description": "Donations not individually identified",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/582565917",
+      "amountEstimated": true,
+      "estimateNote": "MIRI's Form 990s report $33,400,538 in contributions across 2020 and 2021 ($7,629,217 and $25,771,321); the $28,957,738 recorded individually in this database for those two years is subtracted. The years are netted together because Open Philanthropy's $7.7m 2020 grant evidently reached MIRI's books partly in 2021."
+    },
+    {
+      "recipient": "Machine Intelligence Research Institute",
+      "funder": "Various Donors",
+      "amount": 1598557,
+      "currency": "USD",
+      "date": "2022",
+      "datePrecision": "year",
+      "description": "Donations not individually identified",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/582565917",
+      "amountEstimated": true,
+      "estimateNote": "MIRI's 2022 Form 990 reports $1,598,557 in contributions; no donations for that year are recorded individually in this database."
+    },
+    {
+      "recipient": "Machine Intelligence Research Institute",
+      "funder": "Various Donors",
+      "amount": 1128992,
+      "currency": "USD",
+      "date": "2023",
+      "datePrecision": "year",
+      "description": "Donations not individually identified",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/582565917",
+      "amountEstimated": true,
+      "estimateNote": "MIRI's 2023 Form 990 reports $1,200,992 in contributions; the $72,000 recorded individually in this database is subtracted."
+    },
+    {
+      "recipient": "Machine Intelligence Research Institute",
+      "funder": "Various Donors",
+      "amount": 500407,
+      "currency": "USD",
+      "date": "2024",
+      "datePrecision": "year",
+      "description": "Donations not individually identified",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/582565917",
+      "amountEstimated": true,
+      "estimateNote": "MIRI's 2024 Form 990 reports $595,907 in contributions; the $95,500 recorded individually in this database is subtracted."
+    },
+    {
+      "recipient": "Machine Intelligence Research Institute",
+      "funder": "Various Donors",
+      "amount": 1802437,
+      "currency": "USD",
+      "date": "2025-12-31",
+      "datePrecision": "month",
+      "description": "Direct donations to the December 2025 fundraiser (about 350 donors), matched by SFF",
+      "sourceUrl": "https://intelligence.org/2026/06/08/announcing-major-new-donations-and-recapping-the-2025-fundraiser/"
+    },
+    {
+      "recipient": "Machine Intelligence Research Institute",
+      "funder": "Dustin Moskovitz",
+      "amount": 10000000,
+      "currency": "USD",
+      "date": "2026",
+      "datePrecision": "year",
+      "description": "Donation following the 2025 fundraiser",
+      "sourceUrl": "https://intelligence.org/2026/06/08/announcing-major-new-donations-and-recapping-the-2025-fundraiser/"
+    },
+    {
+      "recipient": "Machine Intelligence Research Institute",
+      "funder": "Various Donors",
+      "amount": 2900000,
+      "currency": "USD",
+      "date": "2026",
+      "datePrecision": "year",
+      "description": "Anonymous donor, offered in January 2026 to complete the 2025 fundraiser goal",
+      "sourceUrl": "https://intelligence.org/2026/06/08/announcing-major-new-donations-and-recapping-the-2025-fundraiser/"
     }
   ]
 }
