@@ -2337,6 +2337,62 @@
       "datePrecision": "year",
       "description": "Anonymous donor, offered in January 2026 to complete the 2025 fundraiser goal",
       "sourceUrl": "https://intelligence.org/2026/06/08/announcing-major-new-donations-and-recapping-the-2025-fundraiser/"
+    },
+    {
+      "recipient": "Center for AI Safety, Inc.",
+      "funder": "FTX Foundation",
+      "amount": 6500000,
+      "currency": "USD",
+      "date": "2022",
+      "datePrecision": "year",
+      "description": "FTX donated $6.5 million to CAIS between May and September 2022, per FTX's October 2023 bankruptcy court filing seeking an accounting of the transfers",
+      "sourceUrl": "https://cointelegraph.com/news/crypto-exchange-ftx-subpoena-center-ai-safety-group-bankruptcy-proceedings"
+    },
+    {
+      "recipient": "Center for AI Safety, Inc.",
+      "funder": "Founders Pledge",
+      "amount": 1096000,
+      "currency": "USD",
+      "date": "2024",
+      "datePrecision": "year",
+      "description": "Grant listed on Founders Pledge's 2024 Form 990 (Schedule I)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/371795297"
+    },
+    {
+      "recipient": "Center for AI Safety, Inc.",
+      "funder": "Various Donors",
+      "amount": 7316144,
+      "currency": "USD",
+      "date": "2023",
+      "datePrecision": "year",
+      "description": "Donations not individually identified",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/881751310",
+      "amountEstimated": true,
+      "estimateNote": "CAIS's 2023 Form 990 reports $15,594,432 in contributions; the $8,278,288 recorded individually in this database for that year is subtracted."
+    },
+    {
+      "recipient": "Center for AI Safety, Inc.",
+      "funder": "Various Donors",
+      "amount": 5532669,
+      "currency": "USD",
+      "date": "2024",
+      "datePrecision": "year",
+      "description": "Donations not individually identified",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/881751310",
+      "amountEstimated": true,
+      "estimateNote": "CAIS's 2024 Form 990 reports $9,596,669 in contributions; the $4,064,000 recorded individually in this database for that year is subtracted."
+    },
+    {
+      "recipient": "Center for AI Safety Action Fund, Inc.",
+      "funder": "Various Donors",
+      "amount": 610236,
+      "currency": "USD",
+      "date": "2024",
+      "datePrecision": "year",
+      "description": "Donations not individually identified",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/932442608",
+      "amountEstimated": true,
+      "estimateNote": "The CAIS Action Fund's Form 990s report $4,251,236 in contributions across 2023 and 2024 ($718,870 and $3,532,366); the $3,641,000 recorded individually in this database for those two years is subtracted. The years are netted together because SFF's October 2023 grant evidently reached the Action Fund's books in 2024."
     }
   ]
 }
