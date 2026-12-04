@@ -2,9 +2,9 @@
   "slug": "constellation",
   "website": "https://www.constellation.org/",
   "sourceUrl": "https://constellation.org/about",
-  "checkedAt": "2026-10-06",
-  "headcount": 34,
-  "headcountNote": "34 staff listed on the About page team section (Leadership, Convening, Research Programs, Incubation/Growth/Talent, Business Operations, Shared Services, Site Operations); no board or advisors shown; fellows and network members excluded.",
+  "checkedAt": "2026-12-04",
+  "headcount": 33,
+  "headcountNote": "33 staff listed on the About page team section (Leadership, Convening, Research Programs, Incubation/Growth/Talent Mobilization, Business Operations, Shared Services, Site Operations); no board or advisors shown; fellows and network members excluded.",
   "people": [
     {
       "name": "Nicole Ross",
@@ -19,11 +19,6 @@
     {
       "name": "Katy Dybwad",
       "title": "Director of Business Operations",
-      "leadership": true
-    },
-    {
-      "name": "Jameace Maliga",
-      "title": "Director of People",
       "leadership": true
     },
     {

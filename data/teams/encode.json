@@ -2,9 +2,9 @@
   "slug": "encode",
   "website": "https://encodeai.org/",
   "sourceUrl": "https://encodeai.org/who-we-are/",
-  "checkedAt": "2026-10-06",
-  "headcount": 11,
-  "headcountNote": "11 people listed under 'our team' on the Who we are page; no board or advisors listed; no stated staff count.",
+  "checkedAt": "2026-12-04",
+  "headcount": 14,
+  "headcountNote": "14 people listed under 'our team' on the Who we are page; no board or advisors listed ('Policy Advisor' is a staff title); no stated staff count.",
   "people": [
     {
       "name": "Sneha Revanur",
@@ -23,17 +23,22 @@
     },
     {
       "name": "Nathan Calvin",
-      "title": "General Counsel",
-      "leadership": false
-    },
-    {
-      "name": "Brian McGrail",
-      "title": "Senior Policy Counsel",
+      "title": "Chief Strategy Officer",
       "leadership": false
     },
     {
       "name": "Jason Baker",
       "title": "Director of National Security Policy",
+      "leadership": false
+    },
+    {
+      "name": "Brian McGrail",
+      "title": "Director of Policy Development & Senior Counsel",
+      "leadership": false
+    },
+    {
+      "name": "Ben Snyder",
+      "title": "Director of State Policy",
       "leadership": false
     },
     {
@@ -43,16 +48,26 @@
     },
     {
       "name": "Claire Larkin",
-      "title": "Policy Advisor",
+      "title": "Director of State Policy",
       "leadership": false
     },
     {
-      "name": "Ben Snyder",
-      "title": "Policy Director",
+      "name": "Will Sherman",
+      "title": "Director of Operations",
       "leadership": false
     },
     {
       "name": "Jesse Rothman",
+      "title": "Policy Advisor",
+      "leadership": false
+    },
+    {
+      "name": "Vyshnavi Kosigi",
+      "title": "Policy Advisor",
+      "leadership": false
+    },
+    {
+      "name": "Ben Womsley",
       "title": "Policy Advisor",
       "leadership": false
     },

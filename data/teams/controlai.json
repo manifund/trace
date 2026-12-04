@@ -2,9 +2,9 @@
   "slug": "controlai",
   "website": "https://controlai.org/",
   "sourceUrl": "https://controlai.org/about",
-  "checkedAt": "2026-10-07",
-  "headcount": 18,
-  "headcountNote": "2 people under 'Our Leadership' plus 16 under 'Team' on the About page; 2 people under 'Our Advisors' (Des Browne, Gabriel Alfour) excluded.",
+  "checkedAt": "2026-12-04",
+  "headcount": 17,
+  "headcountNote": "3 people under 'Our Leadership' plus 14 under 'Team' on the About page; 1 person under 'Our Advisors' (Des Browne) excluded.",
   "people": [
     {
       "name": "Andrea Miotti",
@@ -14,6 +14,11 @@
     {
       "name": "Connor Leahy",
       "title": "US Executive Director",
+      "leadership": true
+    },
+    {
+      "name": "Gabriel Alfour",
+      "title": "Chief Strategy Officer",
       "leadership": true
     },
     {
@@ -34,11 +39,6 @@
     {
       "name": "Max Winga",
       "title": "Creator Outreach & Systems Lead",
-      "leadership": false
-    },
-    {
-      "name": "Max Salmon",
-      "title": "Citizen Engagement Lead",
       "leadership": false
     },
     {
@@ -74,11 +74,6 @@
     {
       "name": "Tolga Bilge",
       "title": "Policy Researcher",
-      "leadership": false
-    },
-    {
-      "name": "Benjamin Balde",
-      "title": "Program Officer (Germany)",
       "leadership": false
     },
     {

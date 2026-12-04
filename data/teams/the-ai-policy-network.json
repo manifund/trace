@@ -2,24 +2,19 @@
   "slug": "the-ai-policy-network",
   "website": "https://theaipn.org/",
   "sourceUrl": "https://theaipn.org/about/",
-  "checkedAt": "2026-10-07",
-  "headcount": 8,
-  "headcountNote": "8 staff listed under 'Our Team' on the About page (titles verbatim, including the site's inconsistent capitalisation). AIPN is a 501(c)(4); Daniel Colson is separately ED of the AI Policy Institute.",
+  "checkedAt": "2026-12-04",
+  "headcount": 17,
+  "headcountNote": "18 people listed under 'Our Team' on the About page, grouped Executive, Strategy, Government Affairs, Policy, Communications & Marketing and Operations; Drew Ferguson (Senior Advisor, a former congressman who advises on congressional strategy) excluded as an advisor. Severin Field (Research Fellow) is kept because his bio describes him leading AIPN's forecasting research. AIPN is a 501(c)(4); Daniel Colson is separately ED of the AI Policy Institute.",
   "people": [
-    {
-      "name": "Mark Beall, Jr.",
-      "title": "President",
-      "leadership": true
-    },
     {
       "name": "Daniel Colson",
       "title": "Executive Director",
       "leadership": true
     },
     {
-      "name": "Ethan Saxon",
-      "title": "Vice president of Legislative affairs",
-      "leadership": false
+      "name": "Mark Beall, Jr.",
+      "title": "President",
+      "leadership": true
     },
     {
       "name": "Jeff Starr",
@@ -28,12 +23,57 @@
     },
     {
       "name": "Daniel Eth",
-      "title": "Director of strategy",
+      "title": "Director of Strategy",
+      "leadership": false
+    },
+    {
+      "name": "Ethan Saxon",
+      "title": "Senior Vice President of Government Affairs",
+      "leadership": false
+    },
+    {
+      "name": "Leo Kowalski",
+      "title": "Vice President of Government Affairs",
+      "leadership": false
+    },
+    {
+      "name": "Felix Wu",
+      "title": "Associate Vice President of Government Affairs",
+      "leadership": false
+    },
+    {
+      "name": "Caleb Knapp",
+      "title": "Director of Government Affairs",
+      "leadership": false
+    },
+    {
+      "name": "Colin Timmerman",
+      "title": "Director of Government Affairs",
+      "leadership": false
+    },
+    {
+      "name": "Jack Dreesen",
+      "title": "Director of Government Affairs",
       "leadership": false
     },
     {
       "name": "Peter Wildeford",
-      "title": "HEAD OF POLICY",
+      "title": "Head of Policy",
+      "leadership": false
+    },
+    {
+      "name": "Severin Field",
+      "title": "Research Fellow",
+      "leadership": false
+    },
+    {
+      "name": "Philip Wieczorek",
+      "title": "Policy Analyst",
+      "leadership": false
+    },
+    {
+      "name": "Tyler Liggett",
+      "title": "Junior Associate",
       "leadership": false
     },
     {
@@ -42,8 +82,13 @@
       "leadership": false
     },
     {
-      "name": "Philip Wieczorek",
-      "title": "Junior Associate",
+      "name": "Josie Sawyer",
+      "title": "Press Secretary",
+      "leadership": false
+    },
+    {
+      "name": "Olivia Lee Fowler",
+      "title": "Executive Assistant",
       "leadership": false
     }
   ]

@@ -2,13 +2,18 @@
   "slug": "forethought",
   "website": "https://www.forethought.org/",
   "sourceUrl": "https://www.forethought.org/about",
-  "checkedAt": "2026-10-09",
-  "headcount": 13,
-  "headcountNote": "13 people listed under 'Team' on the About page; excluded: Affiliates (7), Visiting Scholars (3) and Board (6, two of whom are also staff).",
+  "checkedAt": "2026-12-04",
+  "headcount": 15,
+  "headcountNote": "15 people listed under 'Team' on the About page; excluded: Affiliates (9), Fellows (6) and Board (6, two of whom are also staff). Leadership = President, Director, Chief of Staff and the Head/Director-of roles.",
   "people": [
     {
       "name": "Max Dalton",
       "title": "Director",
+      "leadership": true
+    },
+    {
+      "name": "William MacAskill",
+      "title": "President and Senior Research Fellow",
       "leadership": true
     },
     {
@@ -22,6 +27,11 @@
       "leadership": true
     },
     {
+      "name": "Jessica McCurdy",
+      "title": "Head of Foundry",
+      "leadership": true
+    },
+    {
       "name": "Amrit Sidhu-Brar",
       "title": "Director of Operations",
       "leadership": true
@@ -32,22 +42,12 @@
       "leadership": false
     },
     {
-      "name": "William MacAskill",
-      "title": "Senior Research Fellow",
-      "leadership": false
-    },
-    {
       "name": "Mia Taylor",
       "title": "Research Fellow",
       "leadership": false
     },
     {
-      "name": "James Tillman",
-      "title": "Research Fellow",
-      "leadership": false
-    },
-    {
-      "name": "Hazel Browne",
+      "name": "Linch Zhang",
       "title": "Research Fellow",
       "leadership": false
     },
@@ -57,7 +57,12 @@
       "leadership": false
     },
     {
-      "name": "Avi Parrack",
+      "name": "Hazel Browne",
+      "title": "Research Fellow",
+      "leadership": false
+    },
+    {
+      "name": "James Tillman",
       "title": "Research Fellow",
       "leadership": false
     },
@@ -69,6 +74,11 @@
     {
       "name": "Rose Hadshar",
       "title": "Researcher",
+      "leadership": false
+    },
+    {
+      "name": "Ben Woden",
+      "title": "Operations Specialist",
       "leadership": false
     }
   ]

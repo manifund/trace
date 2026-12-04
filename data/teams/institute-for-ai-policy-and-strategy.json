@@ -2,9 +2,9 @@
   "slug": "institute-for-ai-policy-and-strategy",
   "website": "https://www.iaps.ai/",
   "sourceUrl": "https://www.iaps.ai/our-team",
-  "checkedAt": "2026-10-06",
-  "headcount": 35,
-  "headcountNote": "35 staff listed on the team page (Leadership, research area leads, researchers, policy/programs and operations staff); 4 board members, 1 advisor and 3 affiliates excluded.",
+  "checkedAt": "2026-12-04",
+  "headcount": 39,
+  "headcountNote": "39 staff listed on the team page (Leadership, Research Area Leads, Researchers, Policy and Programs, People and Operations); titles combine the role and the research area shown under it (e.g. 'Researcher, Frontier Security'); Fabio Garcia ('Senior Resident Scholar') is counted because he is listed under Policy and Programs; 4 board members and the 4 entries under Affiliates (1 advisor, 3 affiliates) excluded.",
   "people": [
     {
       "name": "Jennifer Marron",
@@ -23,7 +23,12 @@
     },
     {
       "name": "Matthew Fargo",
-      "title": "Head of Operations",
+      "title": "Director of Operations",
+      "leadership": true
+    },
+    {
+      "name": "Elizabeth Harless",
+      "title": "Vice President of Development",
       "leadership": true
     },
     {
@@ -38,17 +43,17 @@
     },
     {
       "name": "Onni Aarne",
-      "title": "Research Lead, Compute Policy",
-      "leadership": false
-    },
-    {
-      "name": "Diego Duchi",
-      "title": "Associate Director, Compute Policy",
+      "title": "Research Manager, Institutional Resilience",
       "leadership": false
     },
     {
       "name": "Karson Elmgren",
       "title": "Research Manager, International Strategy",
+      "leadership": false
+    },
+    {
+      "name": "Erich Grunewald",
+      "title": "Research Manager, Compute Policy",
       "leadership": false
     },
     {
@@ -68,7 +73,7 @@
     },
     {
       "name": "Dave Banerjee",
-      "title": "Researcher, Compute Policy",
+      "title": "Researcher, Institutional Resilience",
       "leadership": false
     },
     {
@@ -84,11 +89,6 @@
     {
       "name": "Sarah Godek",
       "title": "Researcher, International Strategy",
-      "leadership": false
-    },
-    {
-      "name": "Erich Grunewald",
-      "title": "Senior Researcher, Compute Policy",
       "leadership": false
     },
     {
@@ -113,12 +113,12 @@
     },
     {
       "name": "Hamish Low",
-      "title": "Research Associate, Compute Policy",
+      "title": "Researcher, Compute Policy",
       "leadership": false
     },
     {
       "name": "Sambhav Maheshwari",
-      "title": "Research Associate, Frontier Security",
+      "title": "Researcher, Frontier Security",
       "leadership": false
     },
     {
@@ -133,7 +133,7 @@
     },
     {
       "name": "Lara Thurnherr",
-      "title": "Researcher, Compute Policy",
+      "title": "Researcher, Institutional Resilience",
       "leadership": false
     },
     {
@@ -143,7 +143,12 @@
     },
     {
       "name": "Neena Dhillon",
-      "title": "Communications Manager",
+      "title": "Head of Communications",
+      "leadership": false
+    },
+    {
+      "name": "Fabio Garcia",
+      "title": "Senior Resident Scholar",
       "leadership": false
     },
     {
@@ -163,7 +168,12 @@
     },
     {
       "name": "Sam Robinson",
-      "title": "Senior Programs Associate",
+      "title": "Head of Talent Special Projects",
+      "leadership": false
+    },
+    {
+      "name": "Sebastian Schmidt",
+      "title": "Head of Fieldbuilding Special Projects",
       "leadership": false
     },
     {
@@ -179,6 +189,16 @@
     {
       "name": "Lydia Henning",
       "title": "Operations Coordinator",
+      "leadership": false
+    },
+    {
+      "name": "Akshay Minocha",
+      "title": "Finance Coordinator",
+      "leadership": false
+    },
+    {
+      "name": "Gwen Schaefer",
+      "title": "People Operations Manager",
       "leadership": false
     }
   ]

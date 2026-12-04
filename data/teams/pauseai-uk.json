@@ -1,0 +1,15 @@
+{
+  "slug": "pauseai-uk",
+  "website": "https://pauseai.uk/",
+  "sourceUrl": "https://pauseai.uk/governance",
+  "checkedAt": "2026-12-04",
+  "headcount": null,
+  "headcountNote": "The site has no staff page (/team and /about return 404; /people is a collection of volunteer and member stories). The only staff member named is Joseph Miller, 'Director of PauseAI UK', listed on the Governance page among the board and named as Director on the Jobs page (all roles report to him) and Track record page. The Governance page says that besides the Director no board member has ever been paid; the other three board members (David Wood, Joep Meindertsma, Jonathan Bostock) are excluded, as are the volunteers and local group organisers. Headcount is not stated.",
+  "people": [
+    {
+      "name": "Joseph Miller",
+      "title": "Director of PauseAI UK",
+      "leadership": true
+    }
+  ]
+}

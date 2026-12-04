@@ -2,9 +2,9 @@
   "slug": "redwood-research",
   "website": "https://www.redwoodresearch.org/",
   "sourceUrl": "https://www.redwoodresearch.org/team",
-  "checkedAt": "2026-10-06",
-  "headcount": 22,
-  "headcountNote": "22 people listed on the team page (executive, technical, and operations staff); board excluded. The staff lists are rendered client-side, so a plain HTML fetch misses them.",
+  "checkedAt": "2026-12-04",
+  "headcount": 24,
+  "headcountNote": "24 people listed as current on the team page: Executive Team (2), Technical Staff (21), Generalist and Operations Staff (1); titles other than the executives' are the section headings. Board (Buck Shlegeris, Nate Thomas, Ammon Bartram) excluded, and the page data's former members (Ryan Greenblatt, former Chief Scientist; Joshua Clymer) excluded. The staff lists are rendered client-side, so a plain HTML fetch misses them; read from the team page's JS bundle.",
   "people": [
     {
       "name": "Buck Shlegeris",
@@ -12,22 +12,42 @@
       "leadership": true
     },
     {
+      "name": "Aryan Bhatt",
+      "title": "Chief Scientist",
+      "leadership": true
+    },
+    {
+      "name": "Emery Cooper",
+      "title": "Technical Staff",
+      "leadership": false
+    },
+    {
+      "name": "Keshav Shenoy",
+      "title": "Technical Staff",
+      "leadership": false
+    },
+    {
+      "name": "Tyler Tracy",
+      "title": "Technical Staff",
+      "leadership": false
+    },
+    {
       "name": "Adam Kaufman",
       "title": "Technical Staff",
       "leadership": false
     },
     {
-      "name": "Aryan Bhatt",
-      "title": "Technical Staff",
-      "leadership": false
-    },
-    {
-      "name": "Oak Hu",
+      "name": "Vivek Hebbar",
       "title": "Technical Staff",
       "leadership": false
     },
     {
       "name": "Alex Mallen",
+      "title": "Technical Staff",
+      "leadership": false
+    },
+    {
+      "name": "Alex Kastner",
       "title": "Technical Staff",
       "leadership": false
     },
@@ -42,12 +62,12 @@
       "leadership": false
     },
     {
-      "name": "Caspar Oesterheld",
+      "name": "Linh Chi Nguyen",
       "title": "Technical Staff",
       "leadership": false
     },
     {
-      "name": "Vivek Hebbar",
+      "name": "Lukas Finnveden",
       "title": "Technical Staff",
       "leadership": false
     },
@@ -57,7 +77,7 @@
       "leadership": false
     },
     {
-      "name": "Keshav Shenoy",
+      "name": "Alek Westover",
       "title": "Technical Staff",
       "leadership": false
     },
@@ -72,17 +92,7 @@
       "leadership": false
     },
     {
-      "name": "Emery Cooper",
-      "title": "Technical Staff",
-      "leadership": false
-    },
-    {
-      "name": "Alex Kastner",
-      "title": "Technical Staff",
-      "leadership": false
-    },
-    {
-      "name": "Alek Westover",
+      "name": "Caspar Oesterheld",
       "title": "Technical Staff",
       "leadership": false
     },
@@ -97,17 +107,17 @@
       "leadership": false
     },
     {
-      "name": "Lukas Finnveden",
+      "name": "Oak Hu",
       "title": "Technical Staff",
       "leadership": false
     },
     {
-      "name": "Linh Chi Nguyen",
+      "name": "Girish Gupta",
       "title": "Technical Staff",
       "leadership": false
     },
     {
-      "name": "Tyler Tracy",
+      "name": "Jack Kaunismaa",
       "title": "Technical Staff",
       "leadership": false
     },

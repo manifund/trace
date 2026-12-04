@@ -2,28 +2,53 @@
   "slug": "bluedot-impact",
   "website": "https://bluedot.org/",
   "sourceUrl": "https://bluedot.org/about",
-  "checkedAt": "2026-10-06",
-  "headcount": 17,
-  "headcountNote": "17 team members in the About page's 'Our team' list (loaded client-side from /api/trpc/teamMembers.getAll); the page text says 'Our team of 16'. Leadership = the page's 'Leadership' subteam.",
+  "checkedAt": "2026-12-04",
+  "headcount": 22,
+  "headcountNote": "22 team members in the About page's 'Our team' list (also served by /api/trpc/teamMembers.getAll); the page text says 'a global team of 22'. Leadership = the page's 'Leadership' subteam.",
   "people": [
     {
+      "name": "Adash H-Moller",
+      "title": "Program Lead, Biosecurity Course",
+      "leadership": false
+    },
+    {
+      "name": "Agatha Duzan",
+      "title": "Program Lead, Technical AI Safety Course",
+      "leadership": false
+    },
+    {
       "name": "Alex Groth",
-      "title": "Head of Growth",
+      "title": "Interim Head of Campus, Special Projects",
+      "leadership": false
+    },
+    {
+      "name": "Andrew Wu",
+      "title": "Program Manager, Deep Field Fellowship",
       "leadership": false
     },
     {
       "name": "Ben Lukszys",
-      "title": "Talent Investor",
+      "title": "Head of Talent Investing",
       "leadership": false
     },
     {
-      "name": "Bilal Chughtai",
-      "title": "Program Lead",
+      "name": "Ben Norman",
+      "title": "Rapid Grants Lead",
+      "leadership": false
+    },
+    {
+      "name": "Caitlin Mah",
+      "title": "Program Lead, Frontier AI Governance Course",
       "leadership": false
     },
     {
       "name": "Chris Strahle",
       "title": "Biosecurity Specialist",
+      "leadership": false
+    },
+    {
+      "name": "Clarissa Lam",
+      "title": "Career Transition Grants Lead",
       "leadership": false
     },
     {
@@ -48,7 +73,7 @@
     },
     {
       "name": "Joshua Landes",
-      "title": "Head of Special Projects",
+      "title": "Head of Grants & Special Projects",
       "leadership": false
     },
     {
@@ -63,7 +88,7 @@
     },
     {
       "name": "Nixon Hanna",
-      "title": "AGI Strategy Program Manager",
+      "title": "Program Manager, AGI Strategy",
       "leadership": false
     },
     {
@@ -77,13 +102,13 @@
       "leadership": false
     },
     {
-      "name": "Tejas Subramaniam",
-      "title": "Field Strategist",
+      "name": "Tanglewest Douglas",
+      "title": "Operations and Community Lead",
       "leadership": false
     },
     {
-      "name": "Weronika Żurek",
-      "title": "Operations & Community Manager",
+      "name": "Tejas Subramaniam",
+      "title": "AI Safety Strategy & Curriculum",
       "leadership": false
     },
     {

@@ -2,9 +2,9 @@
   "slug": "sage",
   "website": "https://sage-future.org/",
   "sourceUrl": "https://sage-future.org/",
-  "checkedAt": "2026-10-06",
-  "headcount": 5,
-  "headcountNote": "5 staff listed on the home page (4 under 'AI Digest team', 1 under 'Epistemics team'); 4 advisors excluded; no stated staff count.",
+  "checkedAt": "2026-12-04",
+  "headcount": 6,
+  "headcountNote": "6 staff listed on the home page (5 under 'AI Digest team', 1 under 'Epistemics team'); 4 advisors excluded; no stated staff count.",
   "people": [
     {
       "name": "Adam Binksmith",
@@ -14,6 +14,11 @@
     {
       "name": "George Ingebretsen",
       "title": "Member of Technical Staff",
+      "leadership": false
+    },
+    {
+      "name": "Isabel Fang",
+      "title": "Shortform Video Creator",
       "leadership": false
     },
     {

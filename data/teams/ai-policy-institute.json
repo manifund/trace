@@ -2,9 +2,9 @@
   "slug": "ai-policy-institute",
   "website": "https://theaipi.org/",
   "sourceUrl": "https://theaipi.org/about/",
-  "checkedAt": "2026-10-07",
+  "checkedAt": "2026-12-04",
   "headcount": null,
-  "headcountNote": "The 'Our Team' section of the About page names only the founder and Executive Director; no other staff and no count are given.",
+  "headcountNote": "The 'Our Team' section of the About page names only the founder and Executive Director; no other staff and no count are given. The site has no separate team page (checked the sitemap, /team, /people, /staff, Contact).",
   "people": [
     {
       "name": "Daniel Colson",

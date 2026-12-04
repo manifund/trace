@@ -2,9 +2,9 @@
   "slug": "alignment-research-center",
   "website": "https://www.alignment.org/",
   "sourceUrl": "https://www.alignment.org/team/",
-  "checkedAt": "2026-10-07",
-  "headcount": 7,
-  "headcountNote": "Team page (dated April 30th 2024) lists 6 people under 'Full-time researchers' and 1 under 'Operations' with no individual titles, so titles here are the section headings; the governance paragraph names Paul Christiano as executive director. Board members (Paul Christiano, Buck Shlegeris, Ben Hoskin) and officer Kyle Scott (Treasurer, not listed as staff) excluded.",
+  "checkedAt": "2026-12-04",
+  "headcount": 9,
+  "headcountNote": "Team page (still headed 'Published on April 30th 2024' but content updated since) lists 7 people under 'Full-time researchers' and 2 under 'Operations' with no individual titles, so titles here are the section headings; the governance paragraph names Paul Christiano as executive director. Board members (Paul Christiano, Buck Shlegeris, Ben Hoskin) and officer Kyle Scott (Treasurer, not listed as staff) excluded; Harshita Khera is also Secretary. Blog co-authors not on the team page (e.g. Eric Neyman, George Robinson) not included.",
   "people": [
     {
       "name": "Paul Christiano",
@@ -34,6 +34,16 @@
     {
       "name": "James Brownlie",
       "title": "Full-time researcher",
+      "leadership": false
+    },
+    {
+      "name": "Ido Karshon",
+      "title": "Full-time researcher",
+      "leadership": false
+    },
+    {
+      "name": "Grace Horwitz",
+      "title": "Operations",
       "leadership": false
     },
     {

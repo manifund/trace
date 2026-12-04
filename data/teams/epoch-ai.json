@@ -2,9 +2,9 @@
   "slug": "epoch-ai",
   "website": "https://epoch.ai/",
   "sourceUrl": "https://epoch.ai/about/team",
-  "checkedAt": "2026-10-06",
-  "headcount": 54,
-  "headcountNote": "54 staff listed on the team page (Leadership, Senior Staff, Senior Researchers, Engineers, Researchers, Operations); Board of Directors (5) and Advisors (5) excluded; leadership = the explicit Leadership group (CEO/COO/CSO/CTO).",
+  "checkedAt": "2026-12-04",
+  "headcount": 63,
+  "headcountNote": "63 staff listed under 'Our team' on the team page (the page no longer splits staff into Leadership/Senior Staff/etc. groups); Board of directors (5, two of whom are also staff) and Advisors (5) excluded; leadership = the four C-level roles (CEO, COO, Chief Scientist, CTO), matching the former Leadership group.",
   "people": [
     {
       "name": "Jaime Sevilla",
@@ -18,7 +18,7 @@
     },
     {
       "name": "Yafah Edelman",
-      "title": "CSO",
+      "title": "Chief Scientist",
       "leadership": true
     },
     {
@@ -47,11 +47,6 @@
       "leadership": false
     },
     {
-      "name": "Jean-Stanislas Denain",
-      "title": "Senior Researcher",
-      "leadership": false
-    },
-    {
       "name": "Anson Ho",
       "title": "Senior Researcher",
       "leadership": false
@@ -67,8 +62,13 @@
       "leadership": false
     },
     {
+      "name": "Tom Adamczewski",
+      "title": "Senior Research Engineer",
+      "leadership": false
+    },
+    {
       "name": "Alexander Barry",
-      "title": "Senior Researcher",
+      "title": "Head of Capabilities Tracking",
       "leadership": false
     },
     {
@@ -87,8 +87,13 @@
       "leadership": false
     },
     {
-      "name": "Tom Adamczewski",
-      "title": "Senior Research Engineer",
+      "name": "Håvard Tveit Ihle",
+      "title": "Senior Researcher",
+      "leadership": false
+    },
+    {
+      "name": "Tudor Evans",
+      "title": "Senior Engineering Manager",
       "leadership": false
     },
     {
@@ -97,8 +102,38 @@
       "leadership": false
     },
     {
+      "name": "Bill Bateman",
+      "title": "Senior Software Engineer",
+      "leadership": false
+    },
+    {
       "name": "Giles Edkins",
-      "title": "Software Engineer",
+      "title": "Senior Software Engineer",
+      "leadership": false
+    },
+    {
+      "name": "Benjamin Ou",
+      "title": "Researcher",
+      "leadership": false
+    },
+    {
+      "name": "Josh You",
+      "title": "Researcher",
+      "leadership": false
+    },
+    {
+      "name": "Luke Emberson",
+      "title": "Researcher",
+      "leadership": false
+    },
+    {
+      "name": "Venkat Somala",
+      "title": "Researcher",
+      "leadership": false
+    },
+    {
+      "name": "Caroline Falkman Olsson",
+      "title": "Researcher",
       "leadership": false
     },
     {
@@ -142,31 +177,6 @@
       "leadership": false
     },
     {
-      "name": "Benjamin Ou",
-      "title": "Researcher",
-      "leadership": false
-    },
-    {
-      "name": "Josh You",
-      "title": "Researcher",
-      "leadership": false
-    },
-    {
-      "name": "Luke Emberson",
-      "title": "Researcher",
-      "leadership": false
-    },
-    {
-      "name": "Venkat Somala",
-      "title": "Researcher",
-      "leadership": false
-    },
-    {
-      "name": "Caroline Falkman Olsson",
-      "title": "Researcher, Polling",
-      "leadership": false
-    },
-    {
       "name": "Daniel Carey",
       "title": "Researcher",
       "leadership": false
@@ -178,11 +188,6 @@
     },
     {
       "name": "Tara Abrishami",
-      "title": "Researcher",
-      "leadership": false
-    },
-    {
-      "name": "Jaeho Lee",
       "title": "Researcher",
       "leadership": false
     },
@@ -217,23 +222,43 @@
       "leadership": false
     },
     {
+      "name": "Amreeta Das",
+      "title": "Researcher",
+      "leadership": false
+    },
+    {
+      "name": "Henry Mann",
+      "title": "Researcher",
+      "leadership": false
+    },
+    {
       "name": "Axel Campos",
       "title": "Data Center Analyst",
       "leadership": false
     },
     {
       "name": "Elliot Stewart",
-      "title": "Communications Manager",
+      "title": "Head of Communications",
       "leadership": false
     },
     {
-      "name": "Pablo Stafforini",
-      "title": "AI Enablement Manager",
+      "name": "Cathy Bogaart",
+      "title": "Communications",
       "leadership": false
     },
     {
-      "name": "Ricardo Pimentel",
-      "title": "Business Operations Manager",
+      "name": "Mike Mantell",
+      "title": "Communications",
+      "leadership": false
+    },
+    {
+      "name": "John Blakeslee",
+      "title": "Senior Editorial Strategist",
+      "leadership": false
+    },
+    {
+      "name": "Vijay Samtani",
+      "title": "Cybersecurity Specialist",
       "leadership": false
     },
     {
@@ -247,13 +272,18 @@
       "leadership": false
     },
     {
-      "name": "Isabel Johnson",
-      "title": "Recruiter",
+      "name": "Maria Jose Zabaleta",
+      "title": "Compliance and Finance Specialist",
       "leadership": false
     },
     {
       "name": "Jonah O'Connor",
       "title": "Recruiter",
+      "leadership": false
+    },
+    {
+      "name": "Rockwell Schwartz",
+      "title": "Events Lead",
       "leadership": false
     },
     {
@@ -272,7 +302,22 @@
       "leadership": false
     },
     {
+      "name": "Mónica Ulloa",
+      "title": "Executive Assistant",
+      "leadership": false
+    },
+    {
+      "name": "Sally Makaruk",
+      "title": "Senior People Operations Associate",
+      "leadership": false
+    },
+    {
       "name": "Matt Soens",
+      "title": "People Operations Associate",
+      "leadership": false
+    },
+    {
+      "name": "Anthony Lara",
       "title": "People Operations Associate",
       "leadership": false
     }

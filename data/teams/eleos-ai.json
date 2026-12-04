@@ -1,0 +1,50 @@
+{
+  "slug": "eleos-ai",
+  "website": "https://eleosai.org/",
+  "sourceUrl": "https://eleosai.org/about/#team",
+  "checkedAt": "2026-12-04",
+  "headcount": 8,
+  "headcountNote": "8 people listed under 'Team' on the About page (eleosai.org/team redirects there); Tim Duffy ('Research Fellow') is counted because he is listed in the Team section with a staff bio. The 4-person Board (Luisa Rodriguez, President; Steven Adler; plus Robert Long and Rosie Campbell, who are also on staff) excluded as board. No stated staff count.",
+  "people": [
+    {
+      "name": "Robert Long",
+      "title": "Executive Director",
+      "leadership": true
+    },
+    {
+      "name": "Rosie Campbell",
+      "title": "Managing Director",
+      "leadership": true
+    },
+    {
+      "name": "Patrick Butlin",
+      "title": "Senior Research Lead",
+      "leadership": false
+    },
+    {
+      "name": "Dillon Plunkett",
+      "title": "Chief Scientist",
+      "leadership": false
+    },
+    {
+      "name": "Derek Shiller",
+      "title": "Senior Researcher",
+      "leadership": false
+    },
+    {
+      "name": "Jack Carroll Rose",
+      "title": "Head of Operations",
+      "leadership": false
+    },
+    {
+      "name": "Carter Allen",
+      "title": "Research Scientist",
+      "leadership": false
+    },
+    {
+      "name": "Tim Duffy",
+      "title": "Research Fellow",
+      "leadership": false
+    }
+  ]
+}

@@ -2,9 +2,9 @@
   "slug": "80-000-hours",
   "website": "https://80000hours.org/",
   "sourceUrl": "https://80000hours.org/about/meet-the-team/",
-  "checkedAt": "2026-10-06",
-  "headcount": 56,
-  "headcountNote": "56 staff: 55 listed under Staff plus Benjamin Todd (President and Co-founder) from the Founders section; Will MacAskill (Co-founder, no operating title), board and external advisors excluded; 'Advisor' titles are career-advising staff; no stated staff count.",
+  "checkedAt": "2026-12-04",
+  "headcount": 66,
+  "headcountNote": "66 staff: 65 listed under Primary staff plus Benjamin Todd (President and Co-founder) from the Founders section; Will MacAskill (Co-founder, no operating title), the Board of Directors (5) and External Advisors (5) excluded; 'Advisor' titles are career-advising staff; no stated staff count.",
   "people": [
     {
       "name": "Niel Bowerman",
@@ -18,17 +18,22 @@
     },
     {
       "name": "Aaron Gertler",
-      "title": "Deputy Editor",
+      "title": "Deputy Editor (Web Team)",
       "leadership": false
     },
     {
       "name": "Ailbhe Treacy",
-      "title": "Outreach Coordinator",
+      "title": "Outreach Specialist",
       "leadership": false
     },
     {
       "name": "Alice De Gennaro",
-      "title": "Chief of Staff for the Finance & Governance Team",
+      "title": "Chief of Staff for Finance, Legal & Technical Operations",
+      "leadership": false
+    },
+    {
+      "name": "Anna Lopez",
+      "title": "Recruiting Associate",
       "leadership": false
     },
     {
@@ -87,18 +92,28 @@
       "leadership": false
     },
     {
+      "name": "David Nash",
+      "title": "Headhunting Associate",
+      "leadership": false
+    },
+    {
       "name": "Dominic Armstrong",
-      "title": "Production Coordinator",
+      "title": "Production Coordinator (Studio Team)",
       "leadership": false
     },
     {
       "name": "Eirin Evjen",
-      "title": "People Operations Specialist",
+      "title": "Chief of Staff for the Operations Team",
       "leadership": false
     },
     {
       "name": "Eli Nathan",
       "title": "Head of Business Operations",
+      "leadership": false
+    },
+    {
+      "name": "Emily Dardaman",
+      "title": "Advisor",
       "leadership": false
     },
     {
@@ -117,6 +132,11 @@
       "leadership": false
     },
     {
+      "name": "Kate Hart",
+      "title": "Content Associate",
+      "leadership": false
+    },
+    {
       "name": "Katy Moore",
       "title": "Studio Team Coordinator",
       "leadership": false
@@ -124,6 +144,11 @@
     {
       "name": "Inés Fernandez",
       "title": "Recruiting Lead",
+      "leadership": false
+    },
+    {
+      "name": "Jack Rafferty",
+      "title": "Advisor",
       "leadership": false
     },
     {
@@ -137,8 +162,13 @@
       "leadership": false
     },
     {
+      "name": "Joe Gelay",
+      "title": "Product Manager",
+      "leadership": false
+    },
+    {
       "name": "Jørgen Ljønes",
-      "title": "Head of Finance & Governance",
+      "title": "Group Head of Finance, Legal, & Technical Operations",
       "leadership": false
     },
     {
@@ -173,12 +203,12 @@
     },
     {
       "name": "Lucia De Santis",
-      "title": "Recruiting Associate",
+      "title": "Recruiting Specialist",
       "leadership": false
     },
     {
       "name": "Luisa Rodriguez",
-      "title": "Host",
+      "title": "Host (Studio Team)",
       "leadership": false
     },
     {
@@ -187,8 +217,13 @@
       "leadership": false
     },
     {
-      "name": "Matt Beard",
-      "title": "Writer",
+      "name": "Mateus de Sousa-Shields",
+      "title": "Associate Video Producer",
+      "leadership": false
+    },
+    {
+      "name": "Mia Shaw",
+      "title": "Recruiting Associate",
       "leadership": false
     },
     {
@@ -197,8 +232,13 @@
       "leadership": true
     },
     {
+      "name": "Mick Zijdel",
+      "title": "Headhunting Product Engineer",
+      "leadership": false
+    },
+    {
       "name": "Milo McGuire",
-      "title": "Production Associate",
+      "title": "Production Associate (Studio Team)",
       "leadership": false
     },
     {
@@ -208,12 +248,12 @@
     },
     {
       "name": "Nadia Montazeri",
-      "title": "Strategic Projects Specialist",
+      "title": "Strategic Projects Specialist (Office of the CEO)",
       "leadership": false
     },
     {
       "name": "Nick Stockton",
-      "title": "Producer",
+      "title": "Producer (Studio Team)",
       "leadership": false
     },
     {
@@ -223,12 +263,17 @@
     },
     {
       "name": "Phoebe Brooks",
-      "title": "Writer & Creative Producer",
+      "title": "Writer & Creative Producer (Video Team)",
       "leadership": false
     },
     {
       "name": "Rachel Villa",
       "title": "Content Associate",
+      "leadership": false
+    },
+    {
+      "name": "Rob Paine",
+      "title": "Job Board Associate",
       "leadership": false
     },
     {
@@ -247,8 +292,13 @@
       "leadership": false
     },
     {
-      "name": "Sarah Cheng",
-      "title": "Product Engineer",
+      "name": "Sam Pickering",
+      "title": "Business Operations Associate",
+      "leadership": false
+    },
+    {
+      "name": "Sara Recktenwald",
+      "title": "Business Operations Specialist",
       "leadership": false
     },
     {
@@ -263,7 +313,7 @@
     },
     {
       "name": "Tom Reed",
-      "title": "Host",
+      "title": "Host (Studio Team)",
       "leadership": false
     },
     {
@@ -278,7 +328,7 @@
     },
     {
       "name": "Zershaaneh Qureshi",
-      "title": "Host",
+      "title": "Host (Studio Team)",
       "leadership": false
     },
     {

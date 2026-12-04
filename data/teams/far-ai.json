@@ -2,9 +2,9 @@
   "slug": "far-ai",
   "website": "https://far.ai",
   "sourceUrl": "https://far.ai/team",
-  "checkedAt": "2026-10-06",
-  "headcount": 44,
-  "headcountNote": "44 staff listed under Leadership, Executive Office, Operations, Technical Staff, Communications and Events & Programs; external Collaborators, Advisors and Board excluded; no stated staff count.",
+  "checkedAt": "2026-12-04",
+  "headcount": 51,
+  "headcountNote": "51 staff listed under Leadership (6), Executive Office (2), Operations (6), Technical Staff (25), Communications (4) and Events & Programs (8); 7 external Collaborators, 1 Advisor and the Board excluded; no stated staff count. The page's embedded structured data still lists a few departed staff; only the visible cards were used.",
   "people": [
     {
       "name": "Adam Gleave",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Karl Berzins",
-      "title": "Co-Founder and President",
+      "title": "Co-founder and President",
       "leadership": true
     },
     {
@@ -47,13 +47,13 @@
       "leadership": false
     },
     {
-      "name": "Taylor Boyle",
-      "title": "Head of Finance",
+      "name": "Justin Joung",
+      "title": "Talent Partner",
       "leadership": false
     },
     {
-      "name": "Lauren Tuite",
-      "title": "Talent Partner",
+      "name": "Taylor Boyle",
+      "title": "Head of Finance",
       "leadership": false
     },
     {
@@ -74,6 +74,31 @@
     {
       "name": "Kenya Scott",
       "title": "People Partner",
+      "leadership": false
+    },
+    {
+      "name": "Tuomas Oikarinen",
+      "title": "Member of Technical Staff",
+      "leadership": false
+    },
+    {
+      "name": "Ben Plaut",
+      "title": "Member of Technical Staff",
+      "leadership": false
+    },
+    {
+      "name": "Owain Mogford",
+      "title": "Member of Technical Staff",
+      "leadership": false
+    },
+    {
+      "name": "Jeremy Ceballo",
+      "title": "Member of Technical Staff",
+      "leadership": false
+    },
+    {
+      "name": "Anna Aden",
+      "title": "Special Projects Director",
       "leadership": false
     },
     {
@@ -123,7 +148,7 @@
     },
     {
       "name": "Kellin Pelrine",
-      "title": "Member of Technical Staff",
+      "title": "Head of Technology, Frontier Safety",
       "leadership": false
     },
     {
@@ -177,6 +202,11 @@
       "leadership": false
     },
     {
+      "name": "Lauren Reid",
+      "title": "Communications Team Lead",
+      "leadership": false
+    },
+    {
       "name": "Heather McIntyre",
       "title": "Communications Principal",
       "leadership": false
@@ -197,6 +227,16 @@
       "leadership": false
     },
     {
+      "name": "Chloe Edwards",
+      "title": "Senior Project Manager, Events",
+      "leadership": false
+    },
+    {
+      "name": "Noelle Robbins",
+      "title": "Senior Project Manager, Events",
+      "leadership": false
+    },
+    {
       "name": "Annie Lehman-Ludwig",
       "title": "Senior Project Manager, Events",
       "leadership": false
@@ -204,11 +244,6 @@
     {
       "name": "Helen Moser",
       "title": "Programs & Partnerships Lead",
-      "leadership": false
-    },
-    {
-      "name": "Jessica Lim",
-      "title": "Project Manager, Events",
       "leadership": false
     },
     {

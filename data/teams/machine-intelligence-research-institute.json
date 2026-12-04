@@ -2,9 +2,9 @@
   "slug": "machine-intelligence-research-institute",
   "website": "https://intelligence.org",
   "sourceUrl": "https://intelligence.org/team/",
-  "checkedAt": "2026-10-06",
+  "checkedAt": "2026-12-04",
   "headcount": 27,
-  "headcountNote": "27 people listed: 5 under Leadership and 22 under Staff; Board excluded (Soares and Yudkowsky also sit on it); 'keltan' is shown mononymously; no stated staff count.",
+  "headcountNote": "27 people listed: 5 under Leadership and 22 under Staff; Board excluded (Soares and Yudkowsky also sit on it; Borgeson, Salamon, Evans board-only); 'keltan' is shown mononymously; no stated staff count.",
   "people": [
     {
       "name": "Malo Bourgon",
@@ -30,11 +30,6 @@
       "name": "Jimmy Rintjema",
       "title": "Chief Financial Officer",
       "leadership": true
-    },
-    {
-      "name": "Michelle Rintjema",
-      "title": "Donor Stewardship",
-      "leadership": false
     },
     {
       "name": "David Abecassis",
@@ -67,11 +62,6 @@
       "leadership": false
     },
     {
-      "name": "Sam Eisenstat",
-      "title": "Research",
-      "leadership": false
-    },
-    {
       "name": "Benya Fallenstein",
       "title": "Research",
       "leadership": false
@@ -79,6 +69,11 @@
     {
       "name": "Brittany Ferrero",
       "title": "Operations Generalist",
+      "leadership": false
+    },
+    {
+      "name": "Zac Hill",
+      "title": "Head of Advocacy",
       "leadership": false
     },
     {
@@ -124,6 +119,11 @@
     {
       "name": "Robi Rahman",
       "title": "Senior Data Scientist",
+      "leadership": false
+    },
+    {
+      "name": "Michelle Rintjema",
+      "title": "Operations Administrator",
       "leadership": false
     },
     {

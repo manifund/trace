@@ -2,18 +2,13 @@
   "slug": "transluce",
   "website": "https://transluce.org/",
   "sourceUrl": "https://transluce.org/about",
-  "checkedAt": "2026-10-07",
-  "headcount": 15,
-  "headcountNote": "17 people listed under 'Our Team' on the About page; 2 of them (Emma Pierson, Senior Research Fellow; Luke Hewitt, Research Fellow) excluded as fellows, leaving 15 staff. 7 advisors and 3 board members (one of whom, Jacob Steinhardt, is also CEO) excluded.",
+  "checkedAt": "2026-12-04",
+  "headcount": 19,
+  "headcountNote": "22 people listed under 'Our Team' on the About page; 3 of them excluded (Robin Jia, Scientific Advisor; Emma Pierson, Senior Research Fellow; Luke Hewitt, Research Fellow), leaving 19 staff. 8 advisors and 3 board members (one of whom, Jacob Steinhardt, is also CEO) excluded.",
   "people": [
     {
       "name": "Jacob Steinhardt",
       "title": "Co-Founder, CEO",
-      "leadership": true
-    },
-    {
-      "name": "Sarah Schwettmann",
-      "title": "Co-Founder, Chief Scientist",
       "leadership": true
     },
     {
@@ -24,6 +19,11 @@
     {
       "name": "Conrad Stosz",
       "title": "Head of Governance",
+      "leadership": true
+    },
+    {
+      "name": "Randi Michel",
+      "title": "Head of Global Affairs",
       "leadership": true
     },
     {
@@ -42,22 +42,12 @@
       "leadership": false
     },
     {
-      "name": "Daniel Johnson",
-      "title": "Member of Technical Staff",
-      "leadership": false
-    },
-    {
       "name": "Vincent Huang",
       "title": "Member of Technical Staff",
       "leadership": false
     },
     {
       "name": "Cassidy Laidlaw",
-      "title": "Member of Technical Staff",
-      "leadership": false
-    },
-    {
-      "name": "Rob Friel",
       "title": "Member of Technical Staff",
       "leadership": false
     },
@@ -78,6 +68,36 @@
     },
     {
       "name": "Nari Johnson",
+      "title": "Member of Technical Staff",
+      "leadership": false
+    },
+    {
+      "name": "Walter Tay",
+      "title": "Member of Technical Staff",
+      "leadership": false
+    },
+    {
+      "name": "Sarah Lucioni",
+      "title": "Member of Technical Staff",
+      "leadership": false
+    },
+    {
+      "name": "Francisco Pernice",
+      "title": "Member of Technical Staff",
+      "leadership": false
+    },
+    {
+      "name": "Amin Oueslati",
+      "title": "Technical Program Manager",
+      "leadership": false
+    },
+    {
+      "name": "Shuhan Bao",
+      "title": "Member of Technical Staff",
+      "leadership": false
+    },
+    {
+      "name": "Daniel Chiu",
       "title": "Member of Technical Staff",
       "leadership": false
     }

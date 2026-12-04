@@ -2,9 +2,9 @@
   "slug": "centre-for-the-governance-of-ai",
   "website": "https://www.governance.ai/",
   "sourceUrl": "https://www.governance.ai/team",
-  "checkedAt": "2026-10-06",
-  "headcount": 55,
-  "headcountNote": "55 people listed under Team (leadership, research fellows, 14 research scholars, one visiting fellow, and admin/support staff); Affiliates, Adjunct Fellows and Board excluded; 'Nathan T.' is shown that way on the site; no stated staff count.",
+  "checkedAt": "2026-12-04",
+  "headcount": 59,
+  "headcountNote": "59 people listed under Team (Leadership, Research, Talent Development, Operations), including 14 research scholars, one senior research scholar and one visiting fellow; leadership marks the six people in the Leadership section; the 24 Affiliates, 2 Adjunct Fellows and the 4-person Board of Directors excluded; 'Nathan T.' is shown that way on the site; no stated staff count.",
   "people": [
     {
       "name": "Ben Garfinkel",
@@ -17,24 +17,29 @@
       "leadership": true
     },
     {
-      "name": "Markus Anderljung",
-      "title": "Director of Policy and Research",
-      "leadership": true
-    },
-    {
       "name": "Valerie Belu",
       "title": "Director of Talent",
       "leadership": true
     },
     {
-      "name": "Abraham Rowe",
-      "title": "Director of Operations",
+      "name": "John Halstead",
+      "title": "Director of Research",
+      "leadership": true
+    },
+    {
+      "name": "Katherine Gilmore",
+      "title": "Head of Operations",
+      "leadership": true
+    },
+    {
+      "name": "Markus Anderljung",
+      "title": "Principal Researcher",
       "leadership": true
     },
     {
       "name": "Robert Trager",
       "title": "International Governance Lead",
-      "leadership": true
+      "leadership": false
     },
     {
       "name": "Noemi Dreksler",
@@ -52,23 +57,8 @@
       "leadership": false
     },
     {
-      "name": "John Halstead",
-      "title": "Senior Research Fellow",
-      "leadership": false
-    },
-    {
       "name": "Alan Chan",
-      "title": "Research Fellow",
-      "leadership": false
-    },
-    {
-      "name": "Sophie Williams",
-      "title": "Research Fellow",
-      "leadership": false
-    },
-    {
-      "name": "Matthew van der Merwe",
-      "title": "Research Fellow",
+      "title": "Senior Research Fellow",
       "leadership": false
     },
     {
@@ -77,12 +67,27 @@
       "leadership": false
     },
     {
-      "name": "Bhuvana Sudarshan",
-      "title": "Research Scholar",
+      "name": "Sophie Williams",
+      "title": "Research Fellow",
+      "leadership": false
+    },
+    {
+      "name": "Bharat Chandar",
+      "title": "Research Fellow",
       "leadership": false
     },
     {
       "name": "Zaheed Kara",
+      "title": "Research Fellow",
+      "leadership": false
+    },
+    {
+      "name": "Alex Leonidou",
+      "title": "Visiting Fellow",
+      "leadership": false
+    },
+    {
+      "name": "Bhuvana Sudarshan",
       "title": "Research Scholar",
       "leadership": false
     },
@@ -108,6 +113,11 @@
     },
     {
       "name": "Michela Barbieri",
+      "title": "Research Scholar",
+      "leadership": false
+    },
+    {
+      "name": "Jacob Charnock",
       "title": "Research Scholar",
       "leadership": false
     },
@@ -142,28 +152,8 @@
       "leadership": false
     },
     {
-      "name": "Alex Leonidou",
-      "title": "Visiting Fellow",
-      "leadership": false
-    },
-    {
-      "name": "Martin Fukui",
-      "title": "Head of DC Fellowship",
-      "leadership": false
-    },
-    {
-      "name": "Verena Heusser",
-      "title": "Research Manager",
-      "leadership": false
-    },
-    {
-      "name": "Michael Bennett",
-      "title": "Research Manager",
-      "leadership": false
-    },
-    {
-      "name": "Nicole Wong",
-      "title": "Research Manager Associate",
+      "name": "Arjun Ramani",
+      "title": "Research Scholar",
       "leadership": false
     },
     {
@@ -182,8 +172,33 @@
       "leadership": false
     },
     {
-      "name": "Miro Plueckebaum",
-      "title": "Program Specialist",
+      "name": "Charlie Giattino",
+      "title": "Communications Strategist",
+      "leadership": false
+    },
+    {
+      "name": "Mary Clare McMahon",
+      "title": "Policy Advisor",
+      "leadership": false
+    },
+    {
+      "name": "Martin Fukui",
+      "title": "Head of DC Fellowship",
+      "leadership": false
+    },
+    {
+      "name": "Verena Heusser",
+      "title": "Research Manager",
+      "leadership": false
+    },
+    {
+      "name": "Nicole Wong",
+      "title": "Research Manager",
+      "leadership": false
+    },
+    {
+      "name": "Michael Bennett",
+      "title": "Research Manager",
       "leadership": false
     },
     {
@@ -192,33 +207,13 @@
       "leadership": false
     },
     {
+      "name": "Rebecca Martin",
+      "title": "Head of Community and Partnerships",
+      "leadership": false
+    },
+    {
       "name": "Paul Harding",
       "title": "Operations Manager",
-      "leadership": false
-    },
-    {
-      "name": "Charlie Giattino",
-      "title": "Communications Strategist",
-      "leadership": false
-    },
-    {
-      "name": "Daniela Waldhorn",
-      "title": "Talent Systems Manager",
-      "leadership": false
-    },
-    {
-      "name": "John Drummond",
-      "title": "Talent Systems Specialist",
-      "leadership": false
-    },
-    {
-      "name": "Madeleine Ruwitch",
-      "title": "Hiring Specialist",
-      "leadership": false
-    },
-    {
-      "name": "Natasha Martemianova",
-      "title": "Hiring Specialist",
       "leadership": false
     },
     {
@@ -227,8 +222,8 @@
       "leadership": false
     },
     {
-      "name": "Joelle Lewis",
-      "title": "People Operations Associate",
+      "name": "Daniela Waldhorn",
+      "title": "Talent Systems Manager",
       "leadership": false
     },
     {
@@ -237,8 +232,23 @@
       "leadership": false
     },
     {
-      "name": "Leia Wang",
-      "title": "Project Management Associate",
+      "name": "John Drummond",
+      "title": "Talent Systems Specialist",
+      "leadership": false
+    },
+    {
+      "name": "Natasha Martemianova",
+      "title": "Hiring Specialist",
+      "leadership": false
+    },
+    {
+      "name": "Ashley Zebro",
+      "title": "Hiring Associate",
+      "leadership": false
+    },
+    {
+      "name": "Emily Sharp",
+      "title": "Hiring Specialist",
       "leadership": false
     },
     {
@@ -252,23 +262,13 @@
       "leadership": false
     },
     {
-      "name": "Robyn Seabrook",
-      "title": "Executive Assistant to the Director",
+      "name": "Joelle Lewis",
+      "title": "People Operations Associate",
       "leadership": false
     },
     {
-      "name": "Romina Wojcik",
-      "title": "Executive Operations Associate",
-      "leadership": false
-    },
-    {
-      "name": "Victoria Lloyd",
-      "title": "Executive Support Specialist",
-      "leadership": false
-    },
-    {
-      "name": "Anamaria Puscas",
-      "title": "Executive Assistant",
+      "name": "Frederike Westkamp",
+      "title": "People Operations Associate",
       "leadership": false
     },
     {
@@ -279,6 +279,26 @@
     {
       "name": "Jasmine Lever",
       "title": "Community Associate",
+      "leadership": false
+    },
+    {
+      "name": "Robyn Seabrook",
+      "title": "Executive Assistant to the Director",
+      "leadership": false
+    },
+    {
+      "name": "Romina Wojcik",
+      "title": "Executive Operations Specialist",
+      "leadership": false
+    },
+    {
+      "name": "Victoria Lloyd",
+      "title": "Executive Support Specialist",
+      "leadership": false
+    },
+    {
+      "name": "Anamaria Puscas",
+      "title": "Executive Assistant",
       "leadership": false
     }
   ]

@@ -2,9 +2,9 @@
   "slug": "palisade-research",
   "website": "https://palisaderesearch.org/",
   "sourceUrl": "https://palisaderesearch.org/about",
-  "checkedAt": "2026-10-06",
-  "headcount": 7,
-  "headcountNote": "7 staff listed under 'The Palisade Team' on the About page; 2 board members excluded.",
+  "checkedAt": "2026-12-04",
+  "headcount": 10,
+  "headcountNote": "10 staff listed under 'The Palisade Team' on the About page; 2 board members (Kyle Scott, Blake Borgeson) excluded.",
   "people": [
     {
       "name": "Jeffrey Ladish",
@@ -37,8 +37,23 @@
       "leadership": false
     },
     {
+      "name": "Julia Hurley",
+      "title": "Senior Policy Advisor",
+      "leadership": false
+    },
+    {
       "name": "Melynna Garcia",
       "title": "Operations Manager",
+      "leadership": false
+    },
+    {
+      "name": "Rudy Behrens",
+      "title": "Senior Video Producer",
+      "leadership": false
+    },
+    {
+      "name": "Omri-Shir Ramirez-Dallal",
+      "title": "Video Producer",
       "leadership": false
     }
   ]

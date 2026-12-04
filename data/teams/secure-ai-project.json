@@ -2,18 +2,13 @@
   "slug": "secure-ai-project",
   "website": "https://secureaiproject.org/",
   "sourceUrl": "https://secureaiproject.org/about/",
-  "checkedAt": "2026-10-06",
-  "headcount": 17,
-  "headcountNote": "17 people listed under 'Who We Are' on the About page (12 of them titled Policy Director); no board or advisors listed; no stated staff count.",
+  "checkedAt": "2026-12-04",
+  "headcount": 23,
+  "headcountNote": "23 people listed under 'Who We Are' on the About page, grouped into Office of the CEO, Policy Development, Advocacy, Implementation and Special Projects, and Operations (16 of them titled Policy Director); no board or advisors listed; no stated staff count.",
   "people": [
     {
       "name": "Nick Beckstead",
       "title": "Co-Founder & Chief Executive Officer",
-      "leadership": true
-    },
-    {
-      "name": "Thomas Woodside",
-      "title": "Co-Founder & Policy Director",
       "leadership": true
     },
     {
@@ -27,27 +22,22 @@
       "leadership": false
     },
     {
-      "name": "Rebecca McMahon",
-      "title": "Operations Director",
-      "leadership": false
-    },
-    {
-      "name": "Emily Soice",
-      "title": "Operations Director",
-      "leadership": false
-    },
-    {
-      "name": "Scott Wisor",
+      "name": "Manya Gupta",
       "title": "Policy Director",
       "leadership": false
     },
     {
-      "name": "Howie Lempel",
+      "name": "Meg Watkins",
       "title": "Policy Director",
       "leadership": false
     },
     {
-      "name": "Andrew Doris",
+      "name": "Thomas Woodside",
+      "title": "Co-Founder & Policy Director",
+      "leadership": true
+    },
+    {
+      "name": "Emily Liu",
       "title": "Policy Director",
       "leadership": false
     },
@@ -57,17 +47,12 @@
       "leadership": false
     },
     {
-      "name": "Skye Golann",
+      "name": "Leonie Koessler",
       "title": "Policy Director",
       "leadership": false
     },
     {
-      "name": "Juan Carlos Salamanca Vazquez",
-      "title": "Policy Director",
-      "leadership": false
-    },
-    {
-      "name": "Trevor Odelberg",
+      "name": "Andrew Doris",
       "title": "Policy Director",
       "leadership": false
     },
@@ -77,18 +62,63 @@
       "leadership": false
     },
     {
+      "name": "Troy Perry",
+      "title": "Policy Director",
+      "leadership": false
+    },
+    {
+      "name": "Becky White",
+      "title": "Policy Director",
+      "leadership": false
+    },
+    {
+      "name": "Juan Carlos Salamanca Vazquez",
+      "title": "Policy Director",
+      "leadership": false
+    },
+    {
+      "name": "Scott Wisor",
+      "title": "Policy Director",
+      "leadership": false
+    },
+    {
+      "name": "Trevor Odelberg",
+      "title": "Policy Director",
+      "leadership": false
+    },
+    {
+      "name": "Howie Lempel",
+      "title": "Policy Director",
+      "leadership": false
+    },
+    {
+      "name": "Skye Golann",
+      "title": "Policy Director",
+      "leadership": false
+    },
+    {
+      "name": "Steve Jozef",
+      "title": "Chief of Staff for Implementation and Special Projects",
+      "leadership": false
+    },
+    {
       "name": "Tristan Williams",
       "title": "Policy Director",
       "leadership": false
     },
     {
-      "name": "Leonie Koessler",
-      "title": "Policy Director",
+      "name": "Rebecca McMahon",
+      "title": "Operations Director",
       "leadership": false
     },
     {
-      "name": "Emily Liu",
-      "title": "Policy Director",
+      "name": "Dustin Miller",
+      "title": "Operations Director (Talent)",
+      "leadership": false
+    },
+    {
+      "name": "Emily Soice",
+      "title": "Operations Director",
       "leadership": false
     }
   ]

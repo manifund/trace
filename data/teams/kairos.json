@@ -2,9 +2,9 @@
   "slug": "kairos",
   "website": "https://kairos-project.org/",
   "sourceUrl": "https://kairos-project.org/about/",
-  "checkedAt": "2026-10-06",
-  "headcount": 16,
-  "headcountNote": "16 people listed under 'Our team' on the About page (no separate /team page; /team is 404), including two contractors shown as team members; no board listed; no stated staff count.",
+  "checkedAt": "2026-12-04",
+  "headcount": 18,
+  "headcountNote": "18 people listed under 'Our team' on the About page (no separate /team page), including one contractor (Contract Software Engineer) shown as a team member; no board listed; no stated staff count.",
   "people": [
     {
       "name": "Agustín Covarrubias",
@@ -33,7 +33,7 @@
     },
     {
       "name": "Jesse Gilbert",
-      "title": "Interim Chief of Staff",
+      "title": "Chief of Staff",
       "leadership": false
     },
     {
@@ -78,7 +78,17 @@
     },
     {
       "name": "Skye Yi-Hardie",
-      "title": "Contract Generalist",
+      "title": "Generalist (Generator)",
+      "leadership": false
+    },
+    {
+      "name": "Seth Lifland",
+      "title": "Generalist (Workshops)",
+      "leadership": false
+    },
+    {
+      "name": "Matt Brooks",
+      "title": "Grants Program Lead",
       "leadership": false
     },
     {
