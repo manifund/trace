@@ -353,6 +353,54 @@
       "estimateNote": "The source reports this donation in the 25,000–50,000 GBP tier; recorded at the geometric mean."
     },
     {
+      "recipient": "80,000 Hours",
+      "funder": "Various Donors",
+      "amount": 1414214,
+      "currency": "GBP",
+      "date": null,
+      "datePrecision": null,
+      "description": "An anonymous donor, named on 80,000 Hours' public list of donors",
+      "sourceUrl": "https://80000hours.org/about/donors/",
+      "amountEstimated": true,
+      "estimateNote": "The source reports this donation in the 1,000,000–2,000,000 GBP tier; recorded at the geometric mean."
+    },
+    {
+      "recipient": "80,000 Hours",
+      "funder": "Various Donors",
+      "amount": 632456,
+      "currency": "GBP",
+      "date": null,
+      "datePrecision": null,
+      "description": "80,000 Hours staff members, via salary sacrifice (2017–2025), named on 80,000 Hours' public list of donors",
+      "sourceUrl": "https://80000hours.org/about/donors/",
+      "amountEstimated": true,
+      "estimateNote": "The source reports this donation in the 400,000–1,000,000 GBP tier; recorded at the geometric mean."
+    },
+    {
+      "recipient": "80,000 Hours",
+      "funder": "Berkeley Existential Risk Initiative",
+      "amount": 200000,
+      "currency": "GBP",
+      "date": "2019",
+      "datePrecision": "year",
+      "description": "Named on 80,000 Hours' public list of donors (BERI Support Fund)",
+      "sourceUrl": "https://80000hours.org/about/donors/",
+      "amountEstimated": true,
+      "estimateNote": "The source reports this donation in the 100,000–400,000 GBP tier; recorded at the geometric mean."
+    },
+    {
+      "recipient": "80,000 Hours",
+      "funder": "Founders Pledge",
+      "amount": 70711,
+      "currency": "GBP",
+      "date": null,
+      "datePrecision": null,
+      "description": "Founders Pledge members (2020–2021), named on 80,000 Hours' public list of donors",
+      "sourceUrl": "https://80000hours.org/about/donors/",
+      "amountEstimated": true,
+      "estimateNote": "The source reports this donation in the 50,000–100,000 GBP tier; recorded at the geometric mean."
+    },
+    {
       "recipient": "Effective Ventures Foundation",
       "funder": "FTX Foundation",
       "amount": 26786503,
