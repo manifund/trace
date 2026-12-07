@@ -1,6 +1,6 @@
 {
  "_comment": "Coefficient Giving grants, fetched from their public Algolia index by scripts/fetch-coefficient.ts. Regenerate with `bun run scripts/fetch-coefficient.ts`, then re-ingest with --force.",
- "exported_at": "2026-11-30T23:29:36.911Z",
+ "exported_at": "2026-12-07T23:55:20.139Z",
  "grants": [
   {
    "id": "grants-36950-0",
@@ -15,6 +15,31 @@
    ],
    "title": "Malaria Vaccine Meeting at ASTMH Conference",
    "amount": 55000
+  },
+  {
+   "id": "grants-39032-0",
+   "org": "Friend of the Sea",
+   "date": 1796256000,
+   "slug": "wild-fish-welfare-standards-and-equipment-pilot-2",
+   "year": 2026,
+   "areas": [
+    "Farm Animal Welfare",
+    "Fish Welfare"
+   ],
+   "title": "Wild Fish Welfare Standards and Equipment Pilot",
+   "amount": 387188
+  },
+  {
+   "id": "grants-38939-0",
+   "org": "We Animals Media",
+   "date": 1796083200,
+   "slug": "content-for-farm-animal-welfare-advocacy-2",
+   "year": 2026,
+   "areas": [
+    "Farm Animal Welfare"
+   ],
+   "title": "Content for Farm Animal Welfare Advocacy",
+   "amount": 393823
   },
   {
    "id": "grants-38934-0",
@@ -56,6 +81,18 @@
    "amount": 2040000
   },
   {
+   "id": "grants-42332-0",
+   "org": "Grassroot Institute of Hawaii",
+   "date": 1792713600,
+   "slug": "research-on-economic-impacts-of-jones-act-waiver",
+   "year": 2026,
+   "areas": [
+    "Abundance & Growth"
+   ],
+   "title": "Research on Economic Impacts of Jones Act Waiver",
+   "amount": 250000
+  },
+  {
    "id": "grants-38944-0",
    "org": "Rethink Priorities",
    "date": 1792627200,
@@ -68,6 +105,43 @@
    "amount": 1275113
   },
   {
+   "id": "grants-42287-0",
+   "org": "Svalinn Biosecurity",
+   "date": 1792627200,
+   "slug": "scoping-a-new-biosecurity-organization",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Scoping a New Biosecurity Organization",
+   "amount": 53401
+  },
+  {
+   "id": "grants-42385-0",
+   "org": "University of Pittsburgh",
+   "date": 1792368000,
+   "slug": "experiments-clarifying-catastrophic-risks-of-mirror-life",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Experiments Clarifying Catastrophic Risks of Mirror Life",
+   "amount": 1810000
+  },
+  {
+   "id": "grants-42344-0",
+   "org": "The New Atlantis",
+   "date": 1792022400,
+   "slug": "operational-support-and-podcast-pilot",
+   "year": 2026,
+   "areas": [
+    "Abundance & Growth",
+    "Innovation Policy"
+   ],
+   "title": "Operational Support and Podcast Pilot",
+   "amount": 700000
+  },
+  {
    "id": "grants-41686-0",
    "org": "Consumer Power Initiative",
    "date": 1791763200,
@@ -78,6 +152,18 @@
    ],
    "title": "General Support for Project COA",
    "amount": 236000
+  },
+  {
+   "id": "grants-42285-0",
+   "org": "Global Health Security Network",
+   "date": 1791763200,
+   "slug": "convening-on-global-biological-threat-detection",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Convening on Global Biological Threat Detection",
+   "amount": 100000
   },
   {
    "id": "grants-41636-0",
@@ -188,6 +274,30 @@
    "amount": 479894
   },
   {
+   "id": "grants-42297-0",
+   "org": "World Animal Protection",
+   "date": 1790726400,
+   "slug": "farm-animal-welfare-in-southeast-asia-4",
+   "year": 2026,
+   "areas": [
+    "Farm Animal Welfare"
+   ],
+   "title": "Farm Animal Welfare in Southeast Asia",
+   "amount": 5000000
+  },
+  {
+   "id": "grants-42348-0",
+   "org": "People's Abundance",
+   "date": 1790726400,
+   "slug": "u-s-policy-community-building",
+   "year": 2026,
+   "areas": [
+    "Abundance & Growth"
+   ],
+   "title": "U.S. Policy Community Building",
+   "amount": 375000
+  },
+  {
    "id": "grants-41630-0",
    "org": "Effective Altruism Australia",
    "date": 1790640000,
@@ -224,6 +334,30 @@
    "amount": 500000
   },
   {
+   "id": "grants-42293-0",
+   "org": "The Navigation Fund",
+   "date": 1790553600,
+   "slug": "farm-animal-welfare-regrants-and-capacity-building",
+   "year": 2026,
+   "areas": [
+    "Farm Animal Welfare"
+   ],
+   "title": "Farm Animal Welfare Regrants and Capacity Building",
+   "amount": 25270000
+  },
+  {
+   "id": "grants-42291-0",
+   "org": "Halcyon Futures",
+   "date": 1790294400,
+   "slug": "biosecurity-talent-program",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Biosecurity Talent Program",
+   "amount": 5000000
+  },
+  {
    "id": "grants-41463-0",
    "org": "Evidence for Good",
    "date": 1790208000,
@@ -234,6 +368,43 @@
    ],
    "title": "PPE Research, Testing, and Advocacy in Nigeria",
    "amount": 211000
+  },
+  {
+   "id": "grants-42187-0",
+   "org": "Cures Within Reach",
+   "date": 1790208000,
+   "slug": "generic-repurposing-trials",
+   "year": 2026,
+   "areas": [
+    "Generic Drug Repurposing"
+   ],
+   "title": "Generic Repurposing Trials",
+   "amount": 7365000
+  },
+  {
+   "id": "grants-42339-0",
+   "org": "Speculative Technologies",
+   "date": 1790121600,
+   "slug": "research-training-program",
+   "year": 2026,
+   "areas": [
+    "Abundance & Growth",
+    "Innovation Policy"
+   ],
+   "title": "Research Training Program",
+   "amount": 750000
+  },
+  {
+   "id": "grants-42389-0",
+   "org": "Greenlight Action",
+   "date": 1790121600,
+   "slug": "renewable-energy-advocacy",
+   "year": 2026,
+   "areas": [
+    "Abundance & Growth"
+   ],
+   "title": "Renewable Energy Advocacy",
+   "amount": 1900000
   },
   {
    "id": "grants-41339-0",
@@ -272,6 +443,19 @@
    "amount": 1197725
   },
   {
+   "id": "grants-42341-0",
+   "org": "Renaissance Philanthropy",
+   "date": 1789603200,
+   "slug": "big-if-true-science-accelerator-and-arpa-network",
+   "year": 2026,
+   "areas": [
+    "Abundance & Growth",
+    "Innovation Policy"
+   ],
+   "title": "Big if True Science Accelerator and ARPA Network",
+   "amount": 1400000
+  },
+  {
    "id": "grants-41620-0",
    "org": "Network for Effective Evidence-based Development",
    "date": 1789084800,
@@ -294,6 +478,18 @@
    ],
    "title": "Talent Pipeline for Global Health Roles",
    "amount": 265285
+  },
+  {
+   "id": "grants-42295-0",
+   "org": "Johns Hopkins Center for Health Security",
+   "date": 1788998400,
+   "slug": "health-security-scholars-3",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Health Security Scholars",
+   "amount": 432404
   },
   {
    "id": "grants-41387-0",
@@ -320,6 +516,19 @@
    "amount": 1678500
   },
   {
+   "id": "grants-42335-0",
+   "org": "Carnegie Mellon University",
+   "date": 1788220800,
+   "slug": "evaluation-of-science-angels-program",
+   "year": 2026,
+   "areas": [
+    "Abundance & Growth",
+    "Innovation Policy"
+   ],
+   "title": "Evaluation of Science Angels Program",
+   "amount": 379989
+  },
+  {
    "id": "grants-41749-0",
    "org": "FTI Consulting",
    "date": 1787702400,
@@ -330,6 +539,30 @@
    ],
    "title": "Global Health R&D Public Communications on Behalf of the Health Dividend Campaign",
    "amount": 500000
+  },
+  {
+   "id": "grants-42289-0",
+   "org": "Harvard University",
+   "date": 1787702400,
+   "slug": "research-on-detecting-viral-dna-in-wastewater-dr-hannah-greenwald-healy",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Research on Detecting Viral DNA in Wastewater (Dr. Hannah Greenwald Healy)",
+   "amount": 200000
+  },
+  {
+   "id": "grants-42299-0",
+   "org": "Wild Animal Initiative",
+   "date": 1787702400,
+   "slug": "general-support-and-regranting",
+   "year": 2026,
+   "areas": [
+    "Farm Animal Welfare"
+   ],
+   "title": "General Support and Regranting",
+   "amount": 3333333
   },
   {
    "id": "grants-41739-0",
@@ -354,6 +587,44 @@
    ],
    "title": "Support for Coalition 2030 in France",
    "amount": 534721
+  },
+  {
+   "id": "grants-42237-0",
+   "org": "The Inflection Project",
+   "date": 1787616000,
+   "slug": "corporate-campaigning-in-canada-the-u-s-and-asia",
+   "year": 2026,
+   "areas": [
+    "Broiler Chicken Welfare",
+    "Cage-Free Reforms",
+    "Farm Animal Welfare"
+   ],
+   "title": "Corporate Campaigning in Canada, the U.S., and Asia",
+   "amount": 5500000
+  },
+  {
+   "id": "grants-42330-0",
+   "org": "Foundation for American Innovation",
+   "date": 1787616000,
+   "slug": "clinical-trial-reform-2",
+   "year": 2026,
+   "areas": [
+    "Abundance & Growth"
+   ],
+   "title": "Clinical Trial Reform",
+   "amount": 336000
+  },
+  {
+   "id": "grants-42391-0",
+   "org": "Clean Economy Project",
+   "date": 1787616000,
+   "slug": "electricity-grid-modernization-policy-work-in-the-u-s",
+   "year": 2026,
+   "areas": [
+    "Abundance & Growth"
+   ],
+   "title": "Electricity Grid Modernization Policy Work in the U.S.",
+   "amount": 1200000
   },
   {
    "id": "grants-41385-0",
@@ -450,6 +721,18 @@
    ],
    "title": "Support for the Launch of UK Global Health Alliance",
    "amount": 1200000
+  },
+  {
+   "id": "grants-42337-0",
+   "org": "University of Oxford",
+   "date": 1786924800,
+   "slug": "trialstracker",
+   "year": 2026,
+   "areas": [
+    "Abundance & Growth"
+   ],
+   "title": "TrialsTracker",
+   "amount": 390000
   },
   {
    "id": "grants-40904-0",
@@ -5049,10 +5332,9 @@
    "slug": "anti-malarial-trials-in-africa",
    "year": 2026,
    "areas": [
-    "Infectious Diseases",
-    "Science and Global Health R&D"
+    "Generic Drug Repurposing"
    ],
-   "title": "Anti-Malarial Trials in Africa",
+   "title": "Anti-Malarial Trials in Africa (Predates Fund)",
    "amount": 972000
   },
   {
@@ -8140,7 +8422,7 @@
     "Housing Policy Reform"
    ],
    "title": "Philanthropic Support for Land Use Reform",
-   "amount": 150000
+   "amount": 168900
   },
   {
    "id": "grants-35837-0",
@@ -8427,10 +8709,9 @@
    "slug": "rct-for-cryptosporidium-treatment",
    "year": 2025,
    "areas": [
-    "Infectious Diseases",
-    "Science and Global Health R&D"
+    "Generic Drug Repurposing"
    ],
-   "title": "RCT for Treatment of Cryptosporidiosis in Infants",
+   "title": "RCT for Treatment of Cryptosporidiosis in Infants (Predates Fund)",
    "amount": 2200000
   },
   {
@@ -13481,11 +13762,9 @@
    "slug": "cures-within-reach-generic-drug-trials-2024",
    "year": 2024,
    "areas": [
-    "Infectious Diseases",
-    "Noninfectious Diseases",
-    "Science and Global Health R&D"
+    "Generic Drug Repurposing"
    ],
-   "title": "Generic Drug Trials",
+   "title": "Generic Drug Trials (Predates Fund)",
    "amount": 1492040
   },
   {
@@ -13631,10 +13910,9 @@
    "slug": "sightsavers-trachoma-treatment-research",
    "year": 2024,
    "areas": [
-    "Infectious Diseases",
-    "Science and Global Health R&D"
+    "Generic Drug Repurposing"
    ],
-   "title": "Trachoma Treatment Research",
+   "title": "Trachoma Treatment Research (Predates Fund)",
    "amount": 1021953
   },
   {
@@ -14543,10 +14821,9 @@
    "slug": "london-school-of-hygiene-and-tropical-medicine-anemia-rct",
    "year": 2024,
    "areas": [
-    "Noninfectious Diseases",
-    "Science and Global Health R&D"
+    "Generic Drug Repurposing"
    ],
-   "title": "Anemia RCT",
+   "title": "Anemia RCT (Predates Fund)",
    "amount": 4667205
   },
   {
@@ -14592,11 +14869,9 @@
    "slug": "liverpool-school-of-tropical-medicine-snakebite-therapies",
    "year": 2024,
    "areas": [
-    "Noninfectious Diseases",
-    "Policy and Practice",
-    "Science and Global Health R&D"
+    "Generic Drug Repurposing"
    ],
-   "title": "Snakebite Therapies",
+   "title": "Snakebite Therapies (Predates Fund)",
    "amount": 6255785
   },
   {
@@ -15629,11 +15904,9 @@
    "slug": "world-health-organization-syphilis-treatment-for-pregnant-women",
    "year": 2024,
    "areas": [
-    "Infectious Diseases",
-    "Maternal and Newborn Health",
-    "Science and Global Health R&D"
+    "Generic Drug Repurposing"
    ],
-   "title": "Syphilis Treatment for Pregnant Women",
+   "title": "Syphilis Treatment for Pregnant Women (Predates Fund)",
    "amount": 583544
   },
   {
@@ -16619,10 +16892,9 @@
    "slug": "world-health-organization-syphilis-medication-trials",
    "year": 2024,
    "areas": [
-    "Infectious Diseases",
-    "Science and Global Health R&D"
+    "Generic Drug Repurposing"
    ],
-   "title": "Syphilis Medication Trials",
+   "title": "Syphilis Medication Trials (Predates Fund)",
    "amount": 395978
   },
   {
@@ -18817,11 +19089,10 @@
    "slug": "university-of-southern-california-linezolid-trial-for-syphilis",
    "year": 2023,
    "areas": [
-    "Human Health and Wellbeing",
-    "Infectious Diseases",
-    "Science and Global Health R&D"
+    "Generic Drug Repurposing",
+    "Infectious Diseases"
    ],
-   "title": "Linezolid Trial for Syphilis",
+   "title": "Linezolid Trial for Syphilis (Predates Fund)",
    "amount": 160000
   },
   {
@@ -19241,10 +19512,9 @@
    "slug": "obafemi-awolowo-university-atorvastatin-combination-trial-for-tuberculosis",
    "year": 2023,
    "areas": [
-    "Infectious Diseases",
-    "Science and Global Health R&D"
+    "Generic Drug Repurposing"
    ],
-   "title": "Atorvastatin Combination Trial for Tuberculosis",
+   "title": "Atorvastatin Combination Trial for Tuberculosis (Predates Fund)",
    "amount": 318450
   },
   {
@@ -19574,11 +19844,9 @@
    "slug": "purdue-university-imatinib-trial-for-drug-resistant-malaria-2023",
    "year": 2023,
    "areas": [
-    "Human Health and Wellbeing",
-    "Infectious Diseases",
-    "Science and Global Health R&D"
+    "Generic Drug Repurposing"
    ],
-   "title": "Imatinib Trial for Drug-Resistant Malaria",
+   "title": "Imatinib Trial for Drug-Resistant Malaria (Predates Fund)",
    "amount": 780000
   },
   {
@@ -20613,11 +20881,9 @@
    "slug": "cures-within-reach-generic-drug-trials",
    "year": 2023,
    "areas": [
-    "Infectious Diseases",
-    "Noninfectious Diseases",
-    "Science and Global Health R&D"
+    "Generic Drug Repurposing"
    ],
-   "title": "Generic Drug Trials",
+   "title": "Generic Drug Trials (Predates Fund)",
    "amount": 800000
   },
   {
@@ -24113,11 +24379,9 @@
    "slug": "purdue-university-imatinib-trial-for-drug-resistant-malaria",
    "year": 2022,
    "areas": [
-    "Human Health and Wellbeing",
-    "Infectious Diseases",
-    "Science and Global Health R&D"
+    "Generic Drug Repurposing"
    ],
-   "title": "Imatinib Trial for Drug-Resistant Malaria",
+   "title": "Imatinib Trial for Drug-Resistant Malaria (Predates Fund)",
    "amount": 600000
   },
   {
@@ -26242,11 +26506,9 @@
    "slug": "charak-foundation-ramatroban-clinical-trial",
    "year": 2022,
    "areas": [
-    "Human Health and Wellbeing",
-    "Infectious Diseases",
-    "Science and Global Health R&D"
+    "Generic Drug Repurposing"
    ],
-   "title": "Ramatroban Clinical Trial",
+   "title": "Ramatroban Clinical Trial (Predates Fund)",
    "amount": 1334349
   },
   {
