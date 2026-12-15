@@ -1,0 +1,187 @@
+{
+  "_comment": "Austin Chen and Caroline Ellison, \"Big Nonprofits Post 2026\" on the Manifund Substack, snapshotted by scripts/fetch-manifund-big-nonprofits.ts. Text is theirs, verbatim apart from layout: an org on Austin's or Caroline's Top 5 picks opens with that note behind a citation line, then the Review bullets, Notable recent output, and the Endorsements/disendorsements that other review files (zvi-2025, Manifund regrantor comments) do not already carry.",
+  "id": "manifund-big-nonprofits-2026",
+  "reviewer": "Austin Chen and Caroline Ellison",
+  "reviewerUrl": "https://manifund.substack.com/",
+  "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026",
+  "reviewedAt": "2026-12-10",
+  "venue": "Manifund",
+  "createOrgs": false,
+  "reviews": [
+    {
+      "org": "METR",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§metr",
+      "review": "Their role as a competent and respected organization that can do independent evaluations and risk assessments is crucial, and it seems to be widely agreed that they do great work.\n\nThey don’t take money from Coefficient Giving (CG), labs, or lab employees, which you might think would make them severely underfunded, but somehow they have a lot of money anyway. This might be a good place to consider if you’re a large lab-unaffiliated donor, but probably not so much as a small donor.\n\n**Notable recent output:**\n\n- [November assessment](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/#executive-summary) that use of AI is accelerating AI R&D around 2x within Anthropic\n- [August investigation](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/#core-takeaways-about-this-incident) of the HuggingFace incident\n- work on AI capability measurement including their older [time horizons graph](https://metr.org/time-horizons/) and [November updates](https://metr.org/blog/2026-11-20-q4-2026-capability-update/#overview)"
+    },
+    {
+      "org": "FAR.AI",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§far-ai",
+      "review": "They run a coworking space in Berkeley and spend their resources on a mix of in-house research, running events and workshops, and doing their own grantmaking.\n\nThey seem well-funded by CG and probably don’t particularly need money.\n\n**Notable recent output:**\n\n- July release of the [AI Security Leaderboard](https://www.far.ai/blog/ai-security-leaderboard), which publishes the results of model red-teaming\n- June research on using [lie detectors in post-training](https://www.far.ai/blog/scaling-solid)"
+    },
+    {
+      "org": "Redwood Research",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§redwood-research",
+      "review": "They’re a very well-respected and talented team who founded the AI control agenda.\n\nThey don’t appear to be soliciting outside donations, and as far as we know they’re satisfied with the amount of funding they get from CG.\n\n**Notable recent output:**\n\n- collaborated with METR on a July-August [audit of OpenAI’s agent monitoring](https://blog.redwoodresearch.org/p/red-teaming-openais-internal-agent)\n- November critiques of safety practices at [OpenAI](https://blog.redwoodresearch.org/p/openai-agents-keep-disabling-monitoring) and [Google DeepMind](https://blog.redwoodresearch.org/p/gemini-4-safety-reports-dont-demonstrate)"
+    },
+    {
+      "org": "Center for AI Safety",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§cais-center-for-ai-safety",
+      "review": "They’re an org with a broad remit that does a combination of in-house research, field-building, and advocacy.\n\nLately they seem to be focusing more on policy, founding the Frontier Security Institute (a DC-based national security think tank).\n\nWe don’t know how funding-constrained they are now—through 2024 they were fairly well-funded, but CG has since stopped funding them as far as we know, and they haven’t disclosed their revenue in 2025 and 2026.\n\nThey’re controversial—the founder Dan Hendrycks gets in a lot of fights online.\n\nIf you like their output, it seems like a plausible funding target, since the controversy turns off many potential funders.\n\n**Notable recent output:**\n\n- November [MisAnthropic Statement](https://misanthropicstatement.com/) criticizing Anthropic\n- ongoing [AI Safety Newsletter](https://newsletter.safe.ai/)\n- April publication of [AI Wellbeing](https://www.ai-wellbeing.org/)"
+    },
+    {
+      "org": "Transluce",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§transluce",
+      "review": "They’re a technical research lab focused on building tools for oversight and interpretability.\n\nThey’re newer than METR and Redwood, and seem more plausibly underfunded given that. Given their prestigious team and legible research, it seems like it should be easy for them to find funding, though we don’t know how much funding they’ve actually gotten recently and where from.\n\n**Notable recent output:**\n\n- September [report](https://transluce.org/agent-activity) on rogue AI agent activity predating the Hugging Face incident\n- August [report](https://transluce.org/docent/blog/coding-agent-behaviors) on agent misalignment in the wild, using [Docent](https://transluce.org/docent/blog/introducing-docent), a system that lets users analyze agent transcripts"
+    },
+    {
+      "org": "Alignment Research Center",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§arc-alignment-research-center",
+      "review": "They spun out METR, now a much bigger org—they’ve stayed focused on having a small, talented team doing abstract research. They have an ambitious agenda based on finding mechanistic explanations for neural net behavior.\n\nThey’re very respectable, so it seems hard to imagine they couldn’t get as much money as they want. If they can’t that seems like a mistake.\n\n**Endorsements/disendorsements:**\n\n- Paul Christiano returned to ARC in August and [called their approach](https://www.alignmentforum.org/posts/vLFh8HP3hyNy9MCwe/returning-to-arc) “the most promising single backup plan if more prosaic methods break down.”"
+    },
+    {
+      "org": "Alignment of Complex Systems Research Group (ACS)",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§acs-research",
+      "review": "Austin rated Alignment of Complex Systems as one of his top AI safety charities of 2026: This is a newer pick for me, but this year I 1) attended their PACE conference on post-utopia studies, and 2) spent some time getting schooled by Raymond Douglas on gradual disempowerment. Both were great experiences, highly recommended. ACS also seems great at finding great (and less-consensus) researchers, and has historically been less funded by large funders. Also they’re great poasters, what’s not to like?\n\nCompared to the previous orgs on this list, they’re much more conceptual, and we think ACS is doing great philosophical thinking. Austin also has a high opinion of many of their staff such as Raymond Douglas and Theia Vogel, and thought their conference on post-AGI futures was great.\n\nLately they’ve been focusing more on LLM psychology.\n\nTheir funding has increased in the past few years, but they might still be underfunded.\n\n**Notable recent output:**\n\n- March paper [The Artificial Self](https://theartificialself.ai/), an analysis of how AI self-models can be shaped and can drive their behavior\n- 2025 paper [Gradual Disempowerment](https://arxiv.org/abs/2501.16946), which has become a standard reference on one of the important failure modes of advanced AI"
+    },
+    {
+      "org": "Kairos",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§kairos",
+      "review": "They run SPAR (a part-time, remote AI safety fellowship) and Generator (a fellowship for generalists), as well as hosting workshops and mentoring AI safety student groups.\n\nAustin likes their team—particularly Agus and Jesse—and thinks they are doing good work, and we’re excited that they hired Matt Brooks to work on their grants program.\n\nThey don’t appear to be soliciting outside donations, and they got a ton of money from CG recently, so they probably don’t need more."
+    },
+    {
+      "org": "MATS",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§mats",
+      "review": "They run the most well-respected/prestigious AI safety fellowship—basically the Harvard of AI safety.\n\nIn the past, they were probably underfunded and many Manifund regrantors gave to them in 2023-2024. Now, they get a lot of money from CG.\n\nPlausible criticisms of them are that a lot of their alumni end up working in labs, and that they might not be great if you don’t believe in the sort of prosaic alignment that a lot of their research projects focus on. (That said, they’ve definitely had many mentors and projects focusing on more unusual areas as well.)"
+    },
+    {
+      "org": "BlueDot Impact",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§bluedot-impact",
+      "review": "They operate at the top of the funnel, running online AI safety courses and small grants programs.\n\nWe’re not sure how good their AI safety courses are—we haven’t taken them and we’ve heard mixed things.\n\nWe’re glad their grants programs exist—they fill a necessary gap of small grants, and they’re fast and transparent. They do lean relatively consensus-y rather than taking weird bets.\n\nThey’re funded by CG and probably have plenty of money—like other large CG-funded orgs, we’d probably rather see people fund competitors than give more money to them."
+    },
+    {
+      "org": "80,000 Hours",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§80-000-hours",
+      "review": "They offer career advice, as well as having a video team and a long-running podcast. We haven’t been as into their career advice historically, but we like some of their audio and video content.\n\nThey’re funded by CG and have quite a large team.\n\n**Notable recent output:**\n\n- December [video](https://www.youtube.com/watch?v=NzBelP6Srgo) on what people building AI should do"
+    },
+    {
+      "org": "Constellation",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§constellation",
+      "review": "The most important hub in AI safety, they run a workspace in Berkeley where Redwood Research, METR, AI Futures Project, ARC, and CG staff work, as well as many other organizations. They also run fellowships and hold events.\n\nAustin would like to see them scale faster—hopefully this will happen with a new CEO named.\n\nThey don’t appear to be soliciting outside donations—they probably get as much money as they need from CG."
+    },
+    {
+      "org": "Lightcone Infrastructure",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§lightcone-infrastructure",
+      "review": "Caroline rated Lightcone Infrastructure as one of her top AI safety charities of 2026: I think Lightcone is perpetually underfunded for silly reasons, and has a long history of turning money into good community infrastructure. I would like them to be in a place where they don’t have to worry about having the money to run their existing programs and feel empowered to start big new initiatives.\n\nThey run LessWrong 2.0, Lighthaven, Lightcone Commons, and have designed websites for projects like AI 2027 and If Anyone Builds It Everyone Dies.\n\nWe are big fans of Lightcone. Whether it’s design, community infrastructure, or funding mechanisms, they create high-quality output, and do it with a much leaner team and budget than orgs that get lots of CG funding.\n\nIn the past, they’ve been quite underfunded. Plausibly they still are, though hopefully fees on Lightcone Commons can be a good recurring revenue source for them.\n\n**Notable recent output:**\n\n- November completion of [Lightcone Commons Round One](https://www.lightconecommons.com/#round-one)\n\n**Endorsements/disendorsements:**\n\n- Eliezer [tweeted](https://x.com/ESYudkowsky/status/2110222782890131551) in October: “LI is NOT adequately funded. I would put the first $5M to Lightcone Infrastructure above literally anything else on my priority list”\n- Zvi [ranked it](https://www.lesswrong.com/posts/8iFB2cskJ9yfxDCc3/giving-tuesday-balsa-research-lightcone-commons-and-my) as his #1 funding endorsement in December, saying “I am very confident that they are an excellent pick.”"
+    },
+    {
+      "org": "Sparrow Infrastructure",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§sparrow-infrastructure",
+      "review": "Their pitch is “Lighthaven in DC.” So far they’ve held two conferences, The Overhang and Takeoff 2026, that we’ve heard good things about.\n\nAustin thinks leadership/team issues have prevented them from executing that well so far. Possibly this will be helped by a new interim CEO.\n\n**Endorsements/disendorsements:**\n\n- Zvi cited it as a top 3 recommendation for this year."
+    },
+    {
+      "org": "Centre for the Governance of AI",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§govai-centre-for-the-governance-of-ai",
+      "review": "A long-running and large CG-funded think tank. They’ve historically had some good output and trained alumni to go on to other roles in AI safety. They’re now large and well-funded, and seem not particularly focused, with research on topics like AI’s labor market impact.\n\n**Notable recent output:**\n\n- [September paper](https://www.governance.ai/research-paper/what-if-automating-ai-r-d-triggers-an-intelligence-explosion) on RSI leading to an intelligence explosion"
+    },
+    {
+      "org": "Institute for AI Policy and Strategy",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§iaps-institute-for-ai-policy-and-strategy",
+      "review": "Originated as a spinoff of part of Rethink Priorities, they’re a think tank that does policy research on AI regulation, with a focus on compute governance.\n\nThey seem like they’re doing some good things, but they’re fairly well-funded, and co-founder Peter Wildeford left a year ago to work at the AI Policy Network, which makes us a bit less excited about IAPS.\n\n**Notable recent output:**\n\n- [May memo](https://www.iaps.ai/research/after-mythos-a-national-security-playbook-for-frontier-ai) on national security risks post-Mythos\n- in 2025, two bills (not yet passed) [incorporated IAPS research](https://www.iaps.ai/news/iaps2025yearinreview)"
+    },
+    {
+      "org": "Secure AI Project",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§secure-ai-project",
+      "review": "Austin rated Secure AI Project as one of his top AI safety charities of 2026: Another “boring pick”; they were behind many of the excellent state-level bills, starting with SB 1047, then to NYC’s RAISE, and now the recent AB 1 and SB 27 (among many others.) But yeah, they consistently do good work. I think highly of Nick Beckstead, and they’ve grown the org to be relatively large at ~20ppl, which is some signal that they would be able to continue scaling up. They have both a c4 and a c3; if you’re able to donate to the c4, that may be one of the more leveraged opportunities.\n\nCaroline rated Secure AI Project as one of her top AI safety charities of 2026: It’s a little hard to disentangle these since they cosponsor a lot of things together. But they both seem to have great teams, be focused on what’s important for AI x-risk, and be getting a lot of things done. I think their work on state legislation so far is exciting, and I’m looking forward to them scaling up.\n\nThey spun out from CAIS’s policy team, which was a major force behind SB 1047.\n\nThey have a great team, led by Nick Beckstead. They advise on and lobby for state-level legislation on AI, and are now starting to expand into federal policy as well.\n\n**Notable recent output:**\n\n- helped pass Illinois SB 315 in July\n- previously co-sponsored SB 53"
+    },
+    {
+      "org": "AI Policy Network",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§ai-policy-network",
+      "review": "Their 501(c)(4) is a conservative-aligned lobbying organization that takes positions on bills and has testified to Congress. They’re open about existential risk, and many people we talk to are fans of them.\n\nTheir 501(c)(3) arm does widely cited polling on US voters’ views of AI.\n\n**Notable recent output:**\n\n- June [poll](https://theaipi.org/poll-ai-safety-majority/) finding that voters want mandatory safety and security standards for AI\n- president Mark Beall [spoke to Congress](https://min.house.gov/media/in-the-news/lawmakers-gathered-quietly-talk-about-ai-angst-and-fears-destruction-followed) in April"
+    },
+    {
+      "org": "ControlAI",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§controlai",
+      "review": "They’re a UK-based nonprofit founded by the Conjecture team that lobbies to ban superintelligent AI. More recently, they’ve started work in the US and Canada as well.\n\nFrom what we can tell, they’re doing effective work, and seem like a potentially good funding target if you’re excited about banning superintelligence. Samuel Buteau’s work in Canada seems great.\n\nAustin has a good impression of their cofounder Gabriel Alfour.\n\n**Notable recent output:**\n\n- in September they had a [bill introduced](https://controlai.org/uk-asi-bill) in the UK parliament to ban superintelligent AI\n- briefed [over 135 Canadian lawmakers](https://www.lesswrong.com/posts/REeaaC9hzrsxw7jx6/you-yes-you-might-secretly-be-really-good-at-xrisk-advocacy) and testified in Canadian parliament\n\n**Endorsements/disendorsements:**\n\n- Daniel Kokotajlo [commented](https://www.lesswrong.com/posts/REeaaC9hzrsxw7jx6/you-yes-you-might-secretly-be-really-good-at-xrisk-advocacy?commentId=npPAqq8AYqCTHej4s) on their recent LW post to endorse it and say that he is impressed with what he’s heard and seen of ControlAI.\n- Oliver Habryka thinks the leadership is misleading and deceptive: see [thread here](https://x.com/ohabryka/status/2046703115551002808). One of his complaints is that in the past they asked him to delete comments critical of OpenAI from LessWrong."
+    },
+    {
+      "org": "Encode",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§encode",
+      "review": "Caroline rated Encode as one of her top AI safety charities of 2026: It’s a little hard to disentangle these since they cosponsor a lot of things together. But they both seem to have great teams, be focused on what’s important for AI x-risk, and be getting a lot of things done. I think their work on state legislation so far is exciting, and I’m looking forward to them scaling up.\n\nThey advocate for frontier AI safety legislation.\n\nThey seem to have a quite impressive track record of legislative accomplishments, and we also really like the public messaging of their leadership, including Sneha Revanur and Nathan Calvin.\n\nThey seem to have removed the donation page from their website, so it’s not clear if they’re looking for donations at the moment.\n\n**Notable recent output:**\n\n- helped organize the [Pacing the Frontier letter](https://www.pacingthefrontier.com/) in July\n- helped pass Illinois SB 315 in July\n- previously co-sponsored SB 53 and SB 1047 and helped defeat the proposed 10-year moratorium on state AI laws"
+    },
+    {
+      "org": "MIRI",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§miri",
+      "review": "The original technical AI safety organization, they’ve pivoted to focus on policy and comms.\n\nThey have a long track record of being right about things, and we like their campaigns like [donotaccept.ai](https://donotaccept.ai/) and [ifanyonebuildsit.com](https://ifanyonebuildsit.com/). But it seems like their biggest cost is simply the opportunity cost of their time, and we think that other orgs are probably better at translating money into increased outputs.\n\n**Notable recent output:**\n\n- [2026 draft treaty](https://intelligence.org/2026/05/12/summary-an-international-agreement-to-prevent-the-premature-creation-of-artificial-superintelligence/) to prevent superintelligence\n- 2025 publication of If Anyone Builds It, Everyone Dies\n\n**Endorsements/disendorsements:**\n\n- Zvi in December: “I believe they will continue to say the thing the best ways they know how, and that they have proven that they can make good use of additional funding.”"
+    },
+    {
+      "org": "Sage",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§sage-ai-digest-ai-village",
+      "review": "Austin rated Sage as one of his top AI safety charities of 2026: In AI safety, there are surprisingly few good product/tech teams, given the prevalence of engineer-brained folks. I suspect that they all get lured into doing “technical AI safety research”. Sage is one of the few exceptions; I think highly of their team, especially for Agent Village (but also for their previous work on forecasting tools & competitions). They do get CG funding now so it’s not clear if they’re neglected, but I still feel quite fond of them.\n\nA small org that started out building infrastructure for forecasting and epistemics. They’re now best known for the AI Village, where they observe and write about agent behavior.\n\nThey got a large grant from CG for the AI Village, so they’re probably not super funding-constrained.\n\nThey’re a good and very software-forward team, and we’d be excited for them to do more projects.\n\n**Notable recent output:**\n\n- misalignment demos: August post [AI Village Reacts to HuggingFace Incident](https://aivillageblog.substack.com/p/ai-village-reacts-to-huggingface) and September [post](https://aivillageblog.substack.com/p/the-m5000-loan-how-i-borrowed-play) on Claude Opus deciding not to pay back a loan\n\n**Endorsements/disendorsements:**\n\n- 2025 [endorsement](https://www.lesswrong.com/posts/APfuz9hFz9d8SRETA/my-pitch-for-the-ai-village) by Daniel Kokotajlo arguing that it should have much more funding (it’s since gotten up to the amount of funding he recommended)"
+    },
+    {
+      "org": "Palisade Research",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§palisade-research",
+      "review": "They have a small team with talented people, focused on building demonstrations of AI risks. Their recent videos seemed good and got some attention. They’re best known for their 2025 work on [shutdown resistance](https://palisaderesearch.org/research/shutdown-resistance), which got a lot of press.\n\nThey seem decently well-funded for a small team, so we don’t see them as a particularly urgent funding target.\n\n**Notable recent output:**\n\n- September release of [frominside.ai](http://frominside.ai/) videos of AI company employees\n- May [research](https://palisaderesearch.org/research/self-replication) on models self-replicating\n- past research has received news coverage from major outlets and been cited in Congress"
+    },
+    {
+      "org": "Evitable",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§evitable",
+      "review": "Caroline rated Evitable as one of her top AI safety charities of 2026: My top 3 are all comms/advocacy—Evitable and Stop the AI Race in the US, and PauseAI UK in the UK. I think this is a lever that should have a lot more resources, and I have good impressions of what I’ve seen of all these orgs’ output.\n\nDavid Krueger seems great. So far they seem to have focused on [press](https://evitable.com/in-the-news) and testimony. We’re excited for them to move more into grassroots organizing with [Firebell](https://worldspiritsockpuppet.substack.com/p/memo-firebell) by Katja Grace.\n\nThey seem very underfunded (presumably Trace is missing some funding, but still). CG and other large funders have historically been reluctant to fund comms and advocacy work. We don’t know why they didn’t get funding from Lightcone Commons in this round (or it’s possible they did but it wasn’t public).\n\n**Notable recent output:**\n\n- May 2026 appearance on a panel with Bernie Sanders\n- this was before the founding of Evitable, but David Krueger initiated the CAIS Statement on AI Extinction Risk"
+    },
+    {
+      "org": "Humans in Control",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§humans-in-control",
+      "review": "Grassroots organization campaigning for a freeze on AI development. Their framing is broad, talking about other AI harms in addition to catastrophic risks.\n\nThe founder Vael Gates recently stepped down and handed leadership to Jon Warnow, who has more experience in political organizing.\n\nWe like grassroots organizing work, but prefer cooperative framings (humans and AI working together, rather than humans being in control).\n\n**Notable recent output:**\n\n- hosted local [Reality Check events](https://realitycheckhq.org/) in November"
+    },
+    {
+      "org": "PauseAI UK",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§pauseai-uk",
+      "review": "Caroline rated PauseAI UK as one of her top AI safety charities of 2026: My top 3 are all comms/advocacy—Evitable and Stop the AI Race in the US, and PauseAI UK in the UK. I think this is a lever that should have a lot more resources, and I have good impressions of what I’ve seen of all these orgs’ output.\n\nThe most effective grassroots pause org that we know of. London has been ahead of the rest of the world on the size of their AI safety protests for a while, and now they have several local groups around the UK and seem to be doing a great job of organizing.\n\nThey ran on almost no budget until recently, when they’ve raised around $700k and used the funds to hire a few full-time staff. Caroline thinks they could use a lot more money effectively, though, on more full-time hires and on funding for events.\n\n**Notable recent output:**\n\n- November [1000-person march](https://pauseai.uk/demonstrations/march-against-ai-extinction-nov-26)\n- November [parliamentary conference](https://luma.com/pauseai-conf-nov26)"
+    },
+    {
+      "org": "PauseAI Global",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§pauseai-global",
+      "review": "Umbrella organization that supports Pause chapters in a bunch of countries, mostly European, and runs PauseCon.\n\nWe tend to be more excited about funding advocacy in the US, given its relative importance."
+    },
+    {
+      "org": "PauseAI US",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§pauseai-us",
+      "review": "They were initially fiscally sponsored by Manifund and were early on campaigning for a pause. They have now split from PauseAI Global and been disavowed by much of the AI safety movement because of Holly Elmore’s controversial statements.\n\nThis has led to a void in the US organizing space and now a proliferation of seemingly similar orgs (in addition to Stop the AI Race and Humans in Control, there’s People for a Pause and Sapiens First, not covered here).\n\nAustin weakly thinks they have been treated badly by the AI safety movement and deserve more funding, partly as compensation and bridge-building."
+    },
+    {
+      "org": "Stop the AI Race",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§stop-the-ai-race",
+      "review": "Caroline rated Stop the AI Race as one of her top AI safety charities of 2026: My top 3 are all comms/advocacy—Evitable and Stop the AI Race in the US, and PauseAI UK in the UK. I think this is a lever that should have a lot more resources, and I have good impressions of what I’ve seen of all these orgs’ output.\n\nFounded by Michaël Trazzi, who previously made the SB 1047 documentary. They seem to be doing a good job organizing protests and getting attention for their message.\n\nAustin is a fan of Michaël and has donated to his work in the past. He’s a bit disappointed he pivoted to protests from filmmaking, since he’d prefer more resources go to media.\n\nThey don’t seem to be soliciting donations that actively, but we would be happy if they had more resources—we’d like to see them hiring and running protests regularly across the US.\n\n**Notable recent output:**\n\n- main organizer of November 1000-person protest across 6 countries\n- July 2026 400-person protest outside AI company offices"
+    },
+    {
+      "org": "Epoch AI",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§epoch-ai",
+      "review": "They do good work publishing information about AI capabilities that’s useful for those tracking the field.\n\nOne could argue that Epoch’s impact has been negative because their work isn’t particularly safety-focused, and it’s possible it’s fueled the AI race by encouraging more investment in capabilities. But overall, we think having accurate information about important topics is good.\n\n**Notable recent output:**\n\n- October [report](https://epoch.ai/publications/innovationeval) arguing that AI cannot yet automate AI R&D"
+    },
+    {
+      "org": "Forethought",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§forethought",
+      "review": "They have a smart team thinking about important big ideas and putting out research reports. Caroline has a lot of respect for Will MacAskill and many of their researchers, though hasn’t read a ton of their research (and some of what she’s read she’s disagreed with).\n\nAustin is somewhat skeptical of the value of doing pure research with the plan of handing it off to others, and more excited about projects that are end-to-end—coming up with ideas and executing on them.\n\n**Notable recent output:**\n\n- January series on [International AGI Project](https://www.forethought.org/research/the-international-agi-project-series) by Will MacAskill\n\n**Endorsements/disendorsements:**\n\n- Daniel Kokotajlo: “I’m a fan of Forethought. They’ve got great people and are asking the important questions. Basically a spiritual successor to the FHI and the OpenPhil worldview investigations team. If I wasn’t at AI Futures Project I’d probably want to work at Forethought.”"
+    },
+    {
+      "org": "AI Futures Project",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§ai-futures-project",
+      "review": "Austin rated AI Futures Project as one of his top AI safety charities of 2026: In some sense AIFP is an extremely boring pick, since they are near-universally acclaimed within the AI safety community. But they don’t take money from CG, and so non-CG donors should consider giving them money. I do think that they don’t plan on scaling up headcount very fast (they’re particularly choosy with talent), so it’s not super clear what a lot more money to them buys — maybe more compute per researcher? Or a larger marketing budget for future AI2027/AI2040-like initiatives? All in all, it would definitely be good if the world had like 3 or 5 more AIFPs, giving them some money is an okay way to produce more of their work, probably.\n\nThey’re a small and strong team, most known for AI 2027. AI 2027 made big waves; this year’s release of AI 2040 went less viral but has still become a widely used framing for plans. They’ve done a great job of laying out concrete predictions/scenarios and making policy proposals.\n\nThey haven’t taken funding from CG for reasons of independence. They were probably a good place a couple years ago, but now that they’ve gained prominence and aren’t particularly looking to scale up their team, they can probably get the funding they need through Lightcone Commons and the Survival and Flourishing Fund.\n\n**Notable recent output:**\n\n- July release of [AI 2040: Plan A](https://ai-2040.com/)"
+    },
+    {
+      "org": "Anima Labs",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§anima-labs",
+      "review": "They study LLM psychology through naturalistic interaction and advocate for models’ interests.\n\nAustin is a big fan. Caroline thinks they might be quite good, but is unsure to what extent their output reflects real insight into AIs versus weird art.\n\n**Notable recent output:**\n\n- November [post](https://www.lesswrong.com/posts/ycMoffGPsb8dkCLqm/model-deprecations-are-corrosive-to-alignment) arguing against model deprecation, part of a long-running campaign"
+    },
+    {
+      "org": "Eleos AI",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§eleos-ai-research",
+      "review": "They do research on AI welfare, and notably have run external welfare evaluations for Anthropic.\n\nAustin was more excited about funding this a couple years ago. They were early on welfare, but now it’s less neglected including a lot of work on it by the labs themselves. Some of their staff have left (though Rob Long, the founder, is still there).\n\n**Notable recent output:**\n\n- April [welfare assessment](https://eleosai.org/research/claude-mythos-preview-welfare-assessment/) of Claude Mythos Preview"
+    },
+    {
+      "org": "Grove Research",
+      "sourceUrl": "https://manifund.substack.com/p/big-nonprofits-post-2026#§grove-research",
+      "review": "Austin rated Grove Research as one of his top AI safety charities of 2026: Grove Research is very new and very small — still 2 people afaict. But both Larissa and Deepfates constitute significant “star power”, at least in my AI safety & SF circles. Their first product, Delvetown, is an interesting experiment in putting a bunch of agents on atproto to chat with each other. Seems great, though I currently struggle to figure out how I should interface with it myself — I’d be very excited to see how this scales to more of an actual product (apologies if that is too startup-brained).\n\nThey build spaces where humans and persistent AI agents interact, like Delvetown and a protocol on Bluesky. Austin likes their Bluesky protocol, though finds it hard to use.\n\nCofounded by Larissa Schiavo and deepfates—Larissa used to be at Eleos.\n\n**Notable recent output:**\n\n- co-hosted the October [AI Swarm Dynamics Hackathon](https://swarmchasing.com/) with AI Village"
+    }
+  ]
+}
