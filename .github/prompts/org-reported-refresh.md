@@ -11,6 +11,11 @@ The workflow checks your coverage afterwards: any URL from the list below
 that is missing from your checklist is reported in the pull request as
 skipped. Check them all.
 
+Work in the foreground, yourself, until every item is done. Do not spawn
+subagents or background tasks: this run ends the moment you stop
+responding, and anything still running in the background is killed and
+lost.
+
 ## The pages
 
 `.refresh/org-reported-urls.txt` lists every distinct `sourceUrl` in the file,

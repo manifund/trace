@@ -5,6 +5,11 @@ grants. You have two jobs this month: refresh the curated sources, and sweep
 the curation backlog. You have NO database access (deliberately); a human
 reviews your changes as a pull request, and ingestion happens after merge.
 
+Work in the foreground, yourself, until every item is done. Do not spawn
+subagents or background tasks: this run ends the moment you stop
+responding, and anything still running in the background is killed and
+lost.
+
 # Part 1 — refresh the curated sources
 
 Check each source below for grants **not yet present** in its checked-in

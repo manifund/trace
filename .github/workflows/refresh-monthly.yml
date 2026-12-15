@@ -67,7 +67,9 @@ jobs:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
           prompt: Follow the instructions in .github/prompts/monthly-refresh.md
-          claude_args: '--model claude-opus-5-5 --allowedTools "Bash,Read,Edit,Write,Glob,Grep,WebFetch,WebSearch"'
+          claude_args: '--model claude-opus-5-5 --allowedTools "Bash,Read,Edit,Write,Glob,Grep,WebFetch,WebSearch" --disallowedTools "Agent,Task"'
+      - if: always()
+        run: cp "${{ steps.curated.outputs.execution_file }}" .refresh/curated-execution.json || true
       # Its own step so it cannot be crowded out by the other sources: every
       # sourceUrl in org-reported.json is checked every month.
       - name: List recipient-disclosure pages
@@ -82,14 +84,16 @@ jobs:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
           prompt: Follow the instructions in .github/prompts/org-reported-refresh.md
-          claude_args: '--model claude-opus-5-5 --max-turns 400 --allowedTools "Bash,Read,Edit,Write,Glob,Grep,WebFetch,WebSearch"'
+          claude_args: '--model claude-opus-5-5 --max-turns 400 --allowedTools "Bash,Read,Edit,Write,Glob,Grep,WebFetch,WebSearch" --disallowedTools "Agent,Task"'
+      - if: always()
+        run: cp "${{ steps.disclosures.outputs.execution_file }}" .refresh/disclosures-execution.json || true
       # Only each agent's closing message: the repo is public, so full
       # transcripts stay out of the logs.
       - name: Agents' final messages
         if: always()
         run: |
-          for f in "${{ steps.curated.outputs.execution_file }}" "${{ steps.disclosures.outputs.execution_file }}"; do
-            [ -f "$f" ] && jq -r '.[-1] | "turns: \(.num_turns)  subtype: \(.subtype)\n\(.result)"' "$f" || true
+          for f in .refresh/curated-execution.json .refresh/disclosures-execution.json; do
+            echo "$f"; [ -f "$f" ] && jq -r '.[-1] | "turns: \(.num_turns)  subtype: \(.subtype)\n\(.result)"' "$f" || true
             echo ----
           done
       - name: Check recipient-disclosure coverage
