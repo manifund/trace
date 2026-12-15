@@ -13,7 +13,7 @@ skipped. Check them all.
 
 ## The pages
 
-`/tmp/org-reported-urls.txt` lists every distinct `sourceUrl` in the file,
+`.refresh/org-reported-urls.txt` lists every distinct `sourceUrl` in the file,
 one per line. Fetch every one of them. Do not sample, batch-skip, or decide a
 page is not worth checking.
 
@@ -47,11 +47,11 @@ page is not worth checking.
 
 ## Output
 
-1. `/tmp/org-reported-checked.txt`: one line per URL from the list, as
+1. `.refresh/org-reported-checked.txt`: one line per URL from the list, as
    `<url><TAB><outcome>`, where outcome is one of `new rows: N`,
    `nothing new`, `newer edition: <url>, new rows: N`, or `failed: <reason>`.
    Write each line as soon as you finish that page, so the file is complete
    even if you run out of time.
-2. `/tmp/org-reported-summary.md`: a `## Recipient disclosures` section with
+2. `.refresh/org-reported-summary.md`: a `## Recipient disclosures` section with
    a table of the new rows (recipient, funder, amount, date, source URL) and
    any pairs you skipped because the database already had them.

@@ -26,7 +26,7 @@ conventions exactly.
 - Do not edit `fund-estimates.json` (generated) or `ftx-future-fund.json`
   (dead source).
 - Validate every file you touch parses: `python3 -m json.tool <file>`.
-- Write a markdown summary to `/tmp/refresh-summary.md`: one section per
+- Write a markdown summary to `.refresh/refresh-summary.md`: one section per
   source with a table of new grants (recipient, amount, date, source URL),
   or "no new grants found"; then a section for the curation sweep listing
   what you aliased, what you marked reviewed, and what you left undecided
@@ -59,9 +59,9 @@ Ingestion auto-creates an org whenever it meets a name it doesn't know, and
 flags it `needs_review`. The backlog never reaches zero, which is why it is
 swept here once a month instead of being reported every week.
 
-Read `/tmp/queue/unmatched.txt` — flagged orgs ranked by dollars affected,
-each with near-miss suggestions after `~`. Also read `/tmp/queue/dedup.txt`
-(pending duplicate-grant pairs) and `/tmp/queue/untagged.txt` (grants that
+Read `.refresh/queue/unmatched.txt` — flagged orgs ranked by dollars affected,
+each with near-miss suggestions after `~`. Also read `.refresh/queue/dedup.txt`
+(pending duplicate-grant pairs) and `.refresh/queue/untagged.txt` (grants that
 fell through to the 'other' cause).
 
 Work top-down by dollars; that ordering is the whole point. For each flagged
