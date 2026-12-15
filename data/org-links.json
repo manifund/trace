@@ -2856,6 +2856,12 @@
       "url": "https://www.yimbylaw.org/",
       "via": "wikidata",
       "note": "Q135676011: no description"
+    },
+    "miri-action": {
+      "name": "MIRI Action",
+      "url": "https://miriaction.org/",
+      "via": "manual",
+      "note": "supplied by Caroline 2026-12-15; the site names it MIRI's 501(c)(4), legal name Machine Intelligence Research Institute Action Fund, EIN 43-3077759"
     }
   }
 }

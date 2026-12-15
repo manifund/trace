@@ -2891,6 +2891,19 @@
       "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/920692207",
       "amountEstimated": true,
       "estimateNote": "FAR.AI's Form 990s report $32,410,701 in contributions across 2022–2024 ($1,507,686, $7,648,387 and $23,254,628); the $29,349,223 recorded individually in this database for those three years is subtracted. The years are netted together because grants recorded at their award date evidently reached FAR.AI's books a year later (2022's recorded grants exceed its 990)."
+    },
+    {
+      "recipient": "MIRI Action",
+      "funder": "Various Donors",
+      "amount": 275000,
+      "currency": "USD",
+      "date": "2025-12",
+      "datePrecision": "month",
+      "description": "Donations to MIRI Action, MIRI's 501(c)(4) affiliate, raised so far as of December 2025; donors not itemized",
+      "sourceUrl": null,
+      "causes": [
+        "ai-advocacy"
+      ]
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "slug": "miri-action",
+  "website": "https://miriaction.org/",
+  "sourceUrl": null,
+  "checkedAt": "2026-12-15",
+  "headcount": 10,
+  "headcountNote": "10 staff per Caroline (2026-12-15); miriaction.org has no team page yet. Only the Executive Director is named.",
+  "people": [
+    {
+      "name": "Zac Hill",
+      "title": "Executive Director",
+      "leadership": true
+    }
+  ]
+}
