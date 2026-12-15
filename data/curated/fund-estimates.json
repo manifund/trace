@@ -304,7 +304,7 @@
     {
       "recipient": "Various Recipients",
       "funder": "Longview Philanthropy",
-      "amount": 24400000,
+      "amount": 23400000,
       "currency": "USD",
       "date": "2026",
       "description": null,
@@ -616,7 +616,7 @@
     {
       "recipient": "Various Recipients",
       "funder": "AI Safety Tactical Opportunities Fund",
-      "amount": 4984000,
+      "amount": 4952377,
       "currency": "USD",
       "date": "2024",
       "description": null,
@@ -892,14 +892,14 @@
     {
       "recipient": "Coefficient Giving",
       "funder": "Good Ventures Foundation",
-      "amount": 990940438,
+      "amount": 998693372,
       "currency": "USD",
       "date": "2026",
       "description": null,
       "program": "Aggregate estimate — Coefficient Giving grantmaking",
       "sourceUrl": null,
       "amountEstimated": true,
-      "estimateNote": "Coefficient Giving (then Open Philanthropy) granted $1,190,940,438 in 2026 per this database, including estimated giving. Good Ventures is assumed to have funded all but $200m of it."
+      "estimateNote": "Coefficient Giving (then Open Philanthropy) granted $1,198,693,372 in 2026 per this database, including estimated giving. Good Ventures is assumed to have funded all but $200m of it."
     },
     {
       "recipient": "Coefficient Giving",
@@ -911,7 +911,7 @@
       "program": "Aggregate estimate — Coefficient Giving grantmaking",
       "sourceUrl": null,
       "amountEstimated": true,
-      "estimateNote": "Coefficient Giving (then Open Philanthropy) granted $1,190,940,438 in 2026 per this database, including estimated giving. Funding beyond Good Ventures' assumed share is attributed to various donors."
+      "estimateNote": "Coefficient Giving (then Open Philanthropy) granted $1,198,693,372 in 2026 per this database, including estimated giving. Funding beyond Good Ventures' assumed share is attributed to various donors."
     },
     {
       "recipient": "Various Recipients",

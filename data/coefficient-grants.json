@@ -1,6 +1,6 @@
 {
  "_comment": "Coefficient Giving grants, fetched from their public Algolia index by scripts/fetch-coefficient.ts. Regenerate with `bun run scripts/fetch-coefficient.ts`, then re-ingest with --force.",
- "exported_at": "2026-12-07T23:55:20.139Z",
+ "exported_at": "2026-12-15T07:49:09.255Z",
  "grants": [
   {
    "id": "grants-36950-0",
@@ -68,6 +68,78 @@
    "amount": 690800
   },
   {
+   "id": "grants-42467-0",
+   "org": "Effective Altruism South Africa",
+   "date": 1794528000,
+   "slug": "regranting-request-for-proposals",
+   "year": 2026,
+   "areas": [
+    "Effective Giving & Careers"
+   ],
+   "title": "Regranting Request for Proposals",
+   "amount": 367000
+  },
+  {
+   "id": "grants-42465-0",
+   "org": "Two Point Five",
+   "date": 1794355200,
+   "slug": "philanthropic-advisory-services",
+   "year": 2026,
+   "areas": [
+    "Effective Giving & Careers"
+   ],
+   "title": "Philanthropic Advisory Services",
+   "amount": 500000
+  },
+  {
+   "id": "grants-42473-0",
+   "org": "Eido Research",
+   "date": 1794355200,
+   "slug": "high-impact-christian-philanthropy-project",
+   "year": 2026,
+   "areas": [
+    "Effective Giving & Careers"
+   ],
+   "title": "High Impact Christian Philanthropy Project",
+   "amount": 192000
+  },
+  {
+   "id": "grants-42463-0",
+   "org": "Effektiv Spenden",
+   "date": 1794182400,
+   "slug": "general-support-116",
+   "year": 2026,
+   "areas": [
+    "Effective Giving & Careers"
+   ],
+   "title": "General Support",
+   "amount": 273153
+  },
+  {
+   "id": "grants-42469-0",
+   "org": "Tien Procent Club",
+   "date": 1793923200,
+   "slug": "general-support-117",
+   "year": 2026,
+   "areas": [
+    "Effective Giving & Careers"
+   ],
+   "title": "General Support",
+   "amount": 601945
+  },
+  {
+   "id": "grants-42471-0",
+   "org": "Etkili Bağış",
+   "date": 1793577600,
+   "slug": "donor-education-on-cost-effective-charities-in-turkey",
+   "year": 2026,
+   "areas": [
+    "Effective Giving & Careers"
+   ],
+   "title": "Donor Education on Cost-Effective Charities in Turkey",
+   "amount": 59726
+  },
+  {
    "id": "grants-38949-0",
    "org": "FishEthoGroup",
    "date": 1793404800,
@@ -129,6 +201,30 @@
    "amount": 1810000
   },
   {
+   "id": "grants-42459-0",
+   "org": "International Vaccine Institute",
+   "date": 1792368000,
+   "slug": "global-health-innovation",
+   "year": 2026,
+   "areas": [
+    "Effective Giving & Careers"
+   ],
+   "title": "Global Health Innovation",
+   "amount": 1200000
+  },
+  {
+   "id": "grants-42447-0",
+   "org": "Giving Green",
+   "date": 1792281600,
+   "slug": "general-support-111",
+   "year": 2026,
+   "areas": [
+    "Effective Giving & Careers"
+   ],
+   "title": "General Support",
+   "amount": 500000
+  },
+  {
    "id": "grants-42344-0",
    "org": "The New Atlantis",
    "date": 1792022400,
@@ -140,6 +236,18 @@
    ],
    "title": "Operational Support and Podcast Pilot",
    "amount": 700000
+  },
+  {
+   "id": "grants-42457-0",
+   "org": "Fundacja Więcej Dobra",
+   "date": 1792022400,
+   "slug": "general-support-114",
+   "year": 2026,
+   "areas": [
+    "Effective Giving & Careers"
+   ],
+   "title": "General Support",
+   "amount": 21400
   },
   {
    "id": "grants-41686-0",
@@ -200,6 +308,18 @@
    ],
    "title": "General Support",
    "amount": 2000000
+  },
+  {
+   "id": "grants-42455-0",
+   "org": "Ge Effektivt",
+   "date": 1791417600,
+   "slug": "general-support-113",
+   "year": 2026,
+   "areas": [
+    "Effective Giving & Careers"
+   ],
+   "title": "General Support",
+   "amount": 72000
   },
   {
    "id": "grants-41682-0",
@@ -298,6 +418,30 @@
    "amount": 375000
   },
   {
+   "id": "grants-42445-0",
+   "org": "Tien Procent Club",
+   "date": 1790726400,
+   "slug": "workplace-giving-program",
+   "year": 2026,
+   "areas": [
+    "Effective Giving & Careers"
+   ],
+   "title": "Workplace Giving Program",
+   "amount": 185000
+  },
+  {
+   "id": "grants-42453-0",
+   "org": "Effective Altruism New Zealand",
+   "date": 1790726400,
+   "slug": "general-support-112",
+   "year": 2026,
+   "areas": [
+    "Effective Giving & Careers"
+   ],
+   "title": "General Support",
+   "amount": 217000
+  },
+  {
    "id": "grants-41630-0",
    "org": "Effective Altruism Australia",
    "date": 1790640000,
@@ -320,6 +464,30 @@
    ],
    "title": "Effective Giving Outreach in Belgium",
    "amount": 295000
+  },
+  {
+   "id": "grants-42443-0",
+   "org": "Ayuda Efectiva",
+   "date": 1790640000,
+   "slug": "general-support-110",
+   "year": 2026,
+   "areas": [
+    "Effective Giving & Careers"
+   ],
+   "title": "General Support",
+   "amount": 440000
+  },
+  {
+   "id": "grants-42451-0",
+   "org": "Giv Effektivt",
+   "date": 1790640000,
+   "slug": "effective-giving-outreach-donor-education-and-philanthropic-advising",
+   "year": 2026,
+   "areas": [
+    "Effective Giving & Careers"
+   ],
+   "title": "Effective Giving Outreach, Donor Education, and Philanthropic Advising",
+   "amount": 209000
   },
   {
    "id": "grants-41674-0",
@@ -380,6 +548,18 @@
    ],
    "title": "Generic Repurposing Trials",
    "amount": 7365000
+  },
+  {
+   "id": "grants-42449-0",
+   "org": "University of York",
+   "date": 1790208000,
+   "slug": "health-economics-scholarships-for-african-health-ministry-professionals",
+   "year": 2026,
+   "areas": [
+    "Effective Giving & Careers"
+   ],
+   "title": "Health Economics Scholarships for African Health-Ministry Professionals",
+   "amount": 531580
   },
   {
    "id": "grants-42339-0",
@@ -454,6 +634,18 @@
    ],
    "title": "Big if True Science Accelerator and ARPA Network",
    "amount": 1400000
+  },
+  {
+   "id": "grants-42439-0",
+   "org": "Effective Altruism South Africa",
+   "date": 1789430400,
+   "slug": "general-support-109",
+   "year": 2026,
+   "areas": [
+    "Effective Giving & Careers"
+   ],
+   "title": "General Support",
+   "amount": 484136
   },
   {
    "id": "grants-41620-0",
@@ -831,6 +1023,18 @@
    ],
    "title": "Support for Careers Program",
    "amount": 23130
+  },
+  {
+   "id": "grants-42437-0",
+   "org": "Third Wave Venture Studio",
+   "date": 1785974400,
+   "slug": "general-support-108",
+   "year": 2026,
+   "areas": [
+    "Effective Giving & Careers"
+   ],
+   "title": "General Support",
+   "amount": 1880000
   },
   {
    "id": "grants-41245-0",
@@ -3714,6 +3918,18 @@
    ],
    "title": "Health Technical Assistance in Cote d'Ivoire and Zambia (Predates Fund)",
    "amount": 3062488
+  },
+  {
+   "id": "grants-42441-0",
+   "org": "Rethink Priorities",
+   "date": 1774483200,
+   "slug": "strategy-forum-on-ai-for-global-health-and-development",
+   "year": 2026,
+   "areas": [
+    "Effective Giving & Careers"
+   ],
+   "title": "Strategy Forum on AI for Global Health and Development",
+   "amount": 18994
   },
   {
    "id": "grants-39399-0",
