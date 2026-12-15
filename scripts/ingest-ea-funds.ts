@@ -74,6 +74,9 @@ async function main() {
         datePrecision: precision,
         description: row.description || null,
         round: row.round ? `${row.fund}: ${row.round}` : null,
+        // EA Funds has no per-grant pages, and its grants page keeps its
+        // search in component state, not the URL: link the full list.
+        url: 'https://funds.effectivealtruism.org/grants',
         causeSlugs: classifyCauses({
           fund: row.fund,
           text: `${row.description ?? ''} ${row.grantee ?? ''}`,
