@@ -2643,6 +2643,75 @@
       "sourceUrl": "https://www.tarbellcenter.org/about",
       "amountEstimated": true,
       "estimateNote": "The source reports lifetime giving in the $10k–$100k tier; recorded at the geometric mean."
+    },
+    {
+      "recipient": "Centre for the Governance of AI, Inc.",
+      "funder": "Giving What We Can",
+      "amount": null,
+      "currency": "USD",
+      "date": "2025",
+      "datePrecision": "year",
+      "description": "received commitments and donations from...many donors on the Giving What We Can and Every.org platforms",
+      "sourceUrl": "https://cdn.governance.ai/GovAI_Annual_Report_2025.pdf"
+    },
+    {
+      "recipient": "LawZero",
+      "funder": "Government of Canada",
+      "amount": null,
+      "currency": "CAD",
+      "date": "2026-09-16",
+      "datePrecision": "day",
+      "description": "Canada and Germany announced funding of up to CAD $300 million for LawZero to develop a fundamentally new form of advanced, safe and capable AI",
+      "sourceUrl": "https://lawzero.org/en/news/lawzero-receives-commitment-300m-joint-funding-canada-and-germany",
+      "causes": [
+        "technical-ai-safety"
+      ]
+    },
+    {
+      "recipient": "LawZero",
+      "funder": "Government of Germany",
+      "amount": null,
+      "currency": "CAD",
+      "date": "2026-09-16",
+      "datePrecision": "day",
+      "description": "Canada and Germany announced funding of up to CAD $300 million for LawZero to develop a fundamentally new form of advanced, safe and capable AI",
+      "sourceUrl": "https://lawzero.org/en/news/lawzero-receives-commitment-300m-joint-funding-canada-and-germany",
+      "causes": [
+        "technical-ai-safety"
+      ]
+    },
+    {
+      "recipient": "LawZero",
+      "funder": "NVIDIA",
+      "amount": null,
+      "currency": "USD",
+      "date": null,
+      "datePrecision": null,
+      "description": "LawZero's work is backed by catalytic funding from philanthropy, including...NVIDIA",
+      "sourceUrl": "https://lawzero.org/en/news/lawzero-receives-commitment-300m-joint-funding-canada-and-germany",
+      "causes": [
+        "technical-ai-safety"
+      ]
+    },
+    {
+      "recipient": "OpenMined",
+      "funder": "pc polypoly coop SCE mbH",
+      "amount": 25410.42,
+      "currency": "USD",
+      "date": "2021",
+      "datePrecision": "year",
+      "description": "Financial contributions to OpenMined from pc polypoly coop SCE mbH (three payments, Jan–Mar 2021)",
+      "sourceUrl": "https://opencollective.com/openmined/transactions?searchTerm=polypoly"
+    },
+    {
+      "recipient": "Institute for AI Policy and Strategy",
+      "funder": "Longview Philanthropy",
+      "amount": null,
+      "currency": "USD",
+      "date": null,
+      "datePrecision": null,
+      "description": "support to date from Coefficient Giving, Hewlett Foundation, Longview...",
+      "sourceUrl": "https://www.iaps.ai/governance-history-independence-funding"
     }
   ]
 }

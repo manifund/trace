@@ -232,6 +232,15 @@
       "description": "Field-building for digital minds: supporting research, raising awareness, developing talent, and organizing events and workshops",
       "program": "AI welfare & sentience",
       "sourceUrl": "https://macroscopic.org/grants"
+    },
+    {
+      "recipient": "Leverhulme Centre for the Future of Intelligence",
+      "amount": null,
+      "currency": "USD",
+      "date": null,
+      "description": "Support for Dan Williams' work at the Leverhulme Centre for the Future of Intelligence, on the intersections of philosophy, politics, social science, and AI",
+      "program": "General",
+      "sourceUrl": "https://macroscopic.org/grants"
     }
   ]
 }
