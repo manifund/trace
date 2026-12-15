@@ -13,6 +13,7 @@
 // export the index via the page's own Algolia client, and overwrite
 // data/coefficient-grants.json — then re-run this script.
 import snapshot from '@/data/coefficient-grants.json'
+import multiYear from '@/data/multi-year-grants.json'
 import { classifyCauses } from './lib/causes'
 import { runIngest, type SourceRecordInput } from './lib/ingest'
 
@@ -70,6 +71,33 @@ function fundUrl(areas: string[]): string {
   return 'https://coefficientgiving.org/funds/'
 }
 
+const SPLITS = (multiYear as { grants: Record<string, { years: number }> }).grants
+
+// A grant listed in data/multi-year-grants.json becomes one record per year:
+// year 1 keeps the original key and award date (so dedup resolutions and
+// overrides keyed on it still apply), later years get '<key>:yN' and the
+// following calendar years. Parts are equal; the last absorbs rounding.
+function splitYears(record: SourceRecordInput): SourceRecordInput[] {
+  const years = SPLITS[`coefficient_giving:${record.key}`]?.years
+  const { amount, date } = record.parsed
+  if (!years || years < 2 || amount == null || !date) return [record]
+  const part = Math.round(amount / years)
+  const startYear = Number(date.slice(0, 4))
+  const note = `Coefficient Giving's $${amount.toLocaleString('en-US')} grant covers ${years} years with no published per-year split; recorded as ${years} equal parts, the later ones dated to the following years.`
+  return Array.from({ length: years }, (_, i) => ({
+    key: i === 0 ? record.key : `${record.key}:y${i + 1}`,
+    raw: { ...(record.raw as object), split_year: i + 1, split_of: years },
+    parsed: {
+      ...record.parsed,
+      amount: i === years - 1 ? amount - part * (years - 1) : part,
+      amountEstimated: true,
+      estimateNote: note,
+      description: `${record.parsed.description ?? 'Grant'} (year ${i + 1} of ${years})`,
+      ...(i === 0 ? {} : { date: `${startYear + i}-01-01`, datePrecision: 'year' as const }),
+    },
+  }))
+}
+
 async function main() {
   const grants = (snapshot as never as { grants: SnapshotGrant[] }).grants
   if (grants.length < 2500) throw new Error(`Suspiciously few rows: ${grants.length}`)
@@ -83,7 +111,7 @@ async function main() {
     const postId = grant.id.match(/grants-(\d+)/)?.[1] ?? grant.id
     const date = grant.date ? new Date(grant.date * 1000).toISOString().slice(0, 10) : null
 
-    records.push({
+    const record: SourceRecordInput = {
       key: postId,
       raw: {
         id: grant.id,
@@ -110,7 +138,8 @@ async function main() {
           text: `${recipient} ${grant.title ?? ''} ${grant.areas.join(' ')}`,
         }),
       },
-    })
+    }
+    records.push(...splitYears(record))
   }
   await runIngest('coefficient_giving', records)
 }

@@ -1,0 +1,15 @@
+{
+  "_comment": "Grants awarded as one sum for several years, keyed 'source_id:source_record_key'. The ingester splits each into equal yearly parts: year 1 keeps the original record and award date, later years become extra records keyed '<key>:y2', '<key>:y3' dated to the following years. Coefficient Giving only for now (scripts/ingest-coefficient.ts); curated rows are split in their own files.",
+  "grants": {
+    "coefficient_giving:24202": { "years": 2, "label": "AMF, insecticide-treated bednets, Jun 2024" },
+    "coefficient_giving:40218": { "years": 3, "label": "AMF, ITN campaigns in DRC 2027-2029, Jul 2026" },
+    "coefficient_giving:37058": { "years": 2, "label": "Redwood Research, general support, Nov 2025" },
+    "coefficient_giving:40827": { "years": 2, "label": "Epoch AI, general support, Aug 2026" },
+    "coefficient_giving:14909": { "years": 2, "label": "CEA, general support, Mar 2022" },
+    "coefficient_giving:21911": { "years": 2, "label": "CEA, general support, May 2024" },
+    "coefficient_giving:38499": { "years": 2, "label": "CEA, general support, Feb 2026" },
+    "coefficient_giving:28370": { "years": 2, "label": "FAR AI, AI safety research and field-building, Sep 2025" },
+    "coefficient_giving:38729": { "years": 2, "label": "MATS Research, AI safety fellowships, May 2025" },
+    "coefficient_giving:26440": { "years": 2, "label": "BlueDot Impact, general support, Jun 2025" }
+  }
+}
