@@ -197,6 +197,13 @@ const SOURCES: CuratedSource[] = [
     },
   },
   {
+    sourceId: 'aria',
+    file: 'aria.json',
+    defaultFunder: 'Advanced Research + Invention Agency',
+    funderType: 'government',
+    programCauses: (program) => (/safeguarded ai/i.test(program) ? ['technical-ai-safety'] : null),
+  },
+  {
     sourceId: 'grantmaking_ai',
     file: 'grantmaking-ai.json',
     // Every row names its own funder; there is no house default.

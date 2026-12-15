@@ -371,6 +371,22 @@
       ]
     },
     {
+      "slug": "advanced-research-invention-agency",
+      "name": "Advanced Research + Invention Agency",
+      "org_type": "government",
+      "website": "https://aria.org.uk/",
+      "aliases": [
+        {
+          "name": "ARIA",
+          "kind": "abbreviation"
+        },
+        {
+          "name": "Advanced Research and Invention Agency",
+          "kind": "alias"
+        }
+      ]
+    },
+    {
       "slug": "uk-aisi",
       "name": "UK AI Security Institute",
       "org_type": "government",

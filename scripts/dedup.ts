@@ -23,6 +23,7 @@ const PRIORITY = [
   'acx_grants',
   'jefftk',
   'uk_aisi',
+  'aria',
   'irs_990',
   'ftx_future_fund',
   'jaan_online',

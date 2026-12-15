@@ -149,6 +149,12 @@ const SOURCES = [
   },
   { id: 'uk_aisi', name: 'UK AISI', url: 'https://www.aisi.gov.uk/', tier: 3 },
   {
+    id: 'aria',
+    name: 'ARIA spend disclosures',
+    url: 'https://aria.org.uk/opportunity-spaces/trust-everything-everywhere/safeguarded-ai/funded-projects',
+    tier: 2,
+  },
+  {
     id: 'grantmaking_ai',
     name: 'grantmaking.ai',
     url: 'https://grantmaking.ai/',
