@@ -9,6 +9,7 @@ import { classifyCauses } from './lib/causes'
 import { runIngest, type SourceRecordInput } from './lib/ingest'
 import { parseInserts, type SqlValue } from './lib/mysqldump-parse'
 import { sha256 } from './lib/normalize'
+import keptFile from '@/data/vipul-kept.json'
 
 const REPO = 'vipulnaik/donations'
 const KEEP =
@@ -27,6 +28,8 @@ async function githubJson(url: string): Promise<unknown> {
   if (!res.ok) throw new Error(`GitHub API ${res.status}: ${url}`)
   return res.json()
 }
+
+const KEPT = (keptFile as never as { rows: Record<string, Record<string, SqlValue>[]> }).rows
 
 async function main() {
   const pinnedSha = process.argv.slice(2).find((arg) => !arg.startsWith('--'))
@@ -84,6 +87,18 @@ async function main() {
       const res = await fetch(`https://raw.githubusercontent.com/${REPO}/${sha}/${path}`)
       if (!res.ok) throw new Error(`raw fetch ${res.status}: ${path}`)
       const rows = parseInserts(await res.text(), 'donations')
+      // Rows removed upstream that Trace keeps (data/vipul-kept.json), unless
+      // upstream has them again.
+      for (const keptRow of KEPT[path] ?? []) {
+        const back = rows.some(
+          (r) =>
+            r.donor === keptRow.donor &&
+            r.donee === keptRow.donee &&
+            r.amount === keptRow.amount &&
+            r.donation_date === keptRow.donation_date
+        )
+        if (!back) rows.push(keptRow)
+      }
       total += rows.length
       for (const row of rows) {
         const str = (v: SqlValue) => (v === null || v === undefined ? '' : String(v))

@@ -1,0 +1,22 @@
+{
+  "_comment": "Rows Vipul removed from vipulnaik/donations that Trace keeps, keyed by their SQL file, with every non-null column of the original row. scripts/ingest-vipul.ts adds them back to that file's rows when upstream no longer has them, so they keep their original record key. Jade Leung's EA Grants award was removed upstream on 2026-08-23 ('Remove Jade Leung', 'Fully remove', no reason given); it is in CEA's published 2017 EA Grants spreadsheet, and Caroline chose to keep it.",
+  "rows": {
+    "sql/donations/subsidiaries/ea-grants.sql": [
+      {
+        "donor": "Effective Altruism Grants",
+        "donee": "Jade Leung",
+        "amount": 10718.4,
+        "donation_date": "2017-09-29",
+        "donation_date_precision": "day",
+        "donation_date_basis": "date of donation announcement",
+        "cause_area": "Global catastrophic risks",
+        "url": "https://docs.google.com/spreadsheets/d/1iBy--zMyIiTgybYRUQZIm11WKGQZcixaCmIaysRmGvk",
+        "notes": "Accelerated learning experiences to fill personal knowledge gaps, specifically in global governance, international cooperation theory, and the necessary interactive expertise in AI safety research. See http://effective-altruism.com/ea/1fc/effective_altruism_grants_project_update/ for more context about the grant program.",
+        "amount_original_currency": 8000,
+        "original_currency": "GBP",
+        "currency_conversion_date": "2017-09-29",
+        "currency_conversion_basis": "Bloomberg"
+      }
+    ]
+  }
+}
