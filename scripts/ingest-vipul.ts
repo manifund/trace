@@ -29,7 +29,7 @@ async function githubJson(url: string): Promise<unknown> {
 }
 
 async function main() {
-  const pinnedSha = process.argv[2]
+  const pinnedSha = process.argv.slice(2).find((arg) => !arg.startsWith('--'))
   const sha =
     pinnedSha ??
     (
@@ -123,7 +123,11 @@ async function main() {
             datePrecision: date ? (PRECISION[str(row.donation_date_precision)] ?? 'day') : null,
             description: str(row.intended_use_of_funds) || str(row.notes) || null,
             round: null,
-            url: str(row.url) || null,
+            // Donations reported privately to Vipul carry no url; his donee
+            // page lists them.
+            url:
+              str(row.url) ||
+              `https://donations.vipulnaik.com/donee.php?donee=${encodeURIComponent(donee).replace(/%20/g, '+')}`,
             causeSlugs: classifyCauses({
               labels: causeArea ? [causeArea] : [],
               text: searchable,

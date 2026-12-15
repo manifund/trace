@@ -2179,13 +2179,13 @@
     {
       "recipient": "Transluce",
       "funder": "Various Donors",
-      "amount": 6880000,
+      "amount": 6850000,
       "currency": "USD",
       "date": "2024",
       "description": "Donations not itemized individually",
-      "sourceUrl": null,
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/993262331",
       "amountEstimated": true,
-      "estimateNote": "Estimated total donations to Transluce of $6,900,000 in 2024; the $20,000 recorded individually in this database is subtracted."
+      "estimateNote": "Transluce's 2024 Form 990 (filed as Clarity AI Research Inc.) reports $6,870,000 in contributions; the $20,000 recorded individually in this database for that year is subtracted."
     },
     {
       "recipient": "Transluce",
