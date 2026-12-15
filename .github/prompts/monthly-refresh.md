@@ -52,6 +52,17 @@ conventions exactly.
   program pages.
 - **Foresight Institute** (`foresight.json`): foresight.org AI safety
   grants (their WordPress REST API at foresight.org/wp-json is pollable).
+- **Jeff Kaufman and Julia Wise** (`jefftk.json`): the donation table at
+  jefftk.com/donations (`<tr class=donation-row>`, newest first). Compare
+  every row against the file by date, amount and recipient, not just the
+  newest ones: Jeff edits older rows too (a refunded campaign donation was
+  halved in place). Include political donations, like the existing rows.
+  Split donations ("25%: X ... 25%: Y") become one row per recipient with
+  the share as amount and "25% of $42,172 donation" in the description;
+  grey italic rows (`class="donation-row partial"`) are kept with
+  "(grey/italic row: not counted in Jeff's donation totals)" appended.
+  Funder is always "Jeff Kaufman", program "Personal donations". Update
+  the date in `_comment`.
 Recipient disclosures (`org-reported.json`) are handled by a separate
 step with its own prompt — do not edit that file.
 

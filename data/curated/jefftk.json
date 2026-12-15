@@ -1,6 +1,72 @@
 {
-  "_comment": "Jeff Kaufman personal donations from jefftk.com/donations, 2026-08-19.",
+  "_comment": "Jeff Kaufman personal donations from jefftk.com/donations, 2026-12-15.",
   "grants": [
+    {
+      "recipient": "State Senator Karen Spilka",
+      "funder": "Jeff Kaufman",
+      "amount": 2000,
+      "currency": "USD",
+      "date": "2026-12-09",
+      "datePrecision": "day",
+      "description": "",
+      "program": "Personal donations",
+      "sourceUrl": "https://www.jefftk.com/donations"
+    },
+    {
+      "recipient": "Adam Hamilton for Senate",
+      "funder": "Jeff Kaufman",
+      "amount": 5500,
+      "currency": "USD",
+      "date": "2026-11-30",
+      "datePrecision": "day",
+      "description": "",
+      "program": "Personal donations",
+      "sourceUrl": "https://www.jefftk.com/donations"
+    },
+    {
+      "recipient": "Milat Kiros for Congress",
+      "funder": "Jeff Kaufman",
+      "amount": 7000,
+      "currency": "USD",
+      "date": "2026-10-27",
+      "datePrecision": "day",
+      "description": "",
+      "program": "Personal donations",
+      "sourceUrl": "https://www.jefftk.com/donations"
+    },
+    {
+      "recipient": "Yassamin Ansari for Congress",
+      "funder": "Jeff Kaufman",
+      "amount": 3500,
+      "currency": "USD",
+      "date": "2026-10-26",
+      "datePrecision": "day",
+      "description": "",
+      "program": "Personal donations",
+      "sourceUrl": "https://www.jefftk.com/donations"
+    },
+    {
+      "recipient": "Yassamin Ansari for Congress",
+      "funder": "Jeff Kaufman",
+      "amount": 3500,
+      "currency": "USD",
+      "date": "2026-10-24",
+      "datePrecision": "day",
+      "description": "",
+      "program": "Personal donations",
+      "sourceUrl": "https://www.jefftk.com/donations"
+    },
+    {
+      "recipient": "Ro Khanna for Congress",
+      "funder": "Jeff Kaufman",
+      "amount": 3500,
+      "currency": "USD",
+      "date": "2026-09-18",
+      "datePrecision": "day",
+      "description": "",
+      "program": "Personal donations",
+      "sourceUrl": "https://www.jefftk.com/donations"
+    },
     {
       "recipient": "Doug Fiefia for State Senate",
       "funder": "Jeff Kaufman",
@@ -191,11 +257,11 @@
     {
       "recipient": "Alex Bores for Congress",
       "funder": "Jeff Kaufman",
-      "amount": 14000,
+      "amount": 7000,
       "currency": "USD",
       "date": "2025-10-20",
       "datePrecision": "day",
-      "description": "",
+      "description": "Originally twice this, but $3,500 each was returned when he lost the primary.",
       "program": "Personal donations",
       "sourceUrl": "https://www.jefftk.com/donations"
     },
