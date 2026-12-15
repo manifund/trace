@@ -119,6 +119,33 @@ const FILERS: Filer[] = [
     causes: () => ['ea-infrastructure'],
   },
   {
+    // Schedule I is mostly its grants to Constellation (Constellation Research
+    // Center Inc), which it incubated; the in-kind leasehold and equipment
+    // transfers listed beside them are not counted (cash only).
+    ein: '871702255',
+    funderName: 'Redwood Research',
+    funderType: 'organization',
+    form: '990',
+    objectIds: [
+      '202203149349303980', // 2021
+      '202323199349304867', // 2022
+      '202413209349327491', // 2023
+      '202503199349302920', // 2024
+    ],
+  },
+  {
+    // Schedule F only: research grants abroad, reported by region.
+    ein: '920692207',
+    funderName: 'FAR AI',
+    funderType: 'organization',
+    form: '990',
+    objectIds: [
+      '202302869349301745', // 2022
+      '202403209349306365', // 2023
+      '202543189349316054', // 2024
+    ],
+  },
+  {
     // Longview's US entity (ruling 2024). Schedule I names US grantees, often
     // a fiscal sponsor rather than the project (Rethink Priorities for Apollo
     // Research); Schedule F foreign grants are region-only.
