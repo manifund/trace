@@ -2,10 +2,15 @@
 // back bluedot.org/grants. Both procedures are named "...Public..." upstream —
 // they return the grantees who agreed to be listed, and nothing else.
 //
-// Rapid Grants carry a name, amount and month. Career Transition Grants are
-// listed by name and plan only; BlueDot publishes no amounts or dates for
-// them, so those land as grants with an undisclosed amount, which records who
-// was funded without inventing a figure.
+// Rapid Grants carry a name, amount and month. The other programmes (Career
+// Transition, Seed and Media Grants) are listed by name and plan only;
+// BlueDot publishes no amounts or dates for them, so those land as grants
+// with an undisclosed amount, which records who was funded without inventing
+// a figure. A grantee shown with a logo is an organisation, with a photo a person.
+//
+// Every call must succeed: tombstoning means an empty or failed programme
+// would reject all of its grants, so a programme that errors or comes back
+// near-empty stops the run instead.
 import { classifyCauses } from './lib/causes'
 import { runIngest, type SourceRecordInput } from './lib/ingest'
 import { sha256 } from './lib/normalize'
@@ -23,11 +28,20 @@ type RapidGrantee = {
   link?: string | null
 }
 
-type CareerGrantee = {
-  granteeName: string
+type ProgrammeGrantee = {
+  name: string
   bio?: string | null
   grantPlan?: string | null
+  imageKind?: 'photo' | 'logo' | null
+  profileUrl?: string | null
 }
+
+// slug -> round label, key prefix and the fewest grantees a healthy feed has.
+const PROGRAMMES = [
+  { slug: 'career-transition', round: 'Career Transition Grants', min: 20 },
+  { slug: 'seed', round: 'Seed Grants', min: 3 },
+  { slug: 'media', round: 'Media Grants', min: 3 },
+] as const
 
 // "Aug 2026" -> "2026-08-01", carried at month precision.
 function monthToDate(label: string | null | undefined): string | null {
@@ -49,8 +63,29 @@ async function batch<T>(procedures: string[]): Promise<T[]> {
     headers: { 'user-agent': 'trace-grantbook (+https://trace.manifund.org)' },
   })
   if (!res.ok) throw new Error(`bluedot tRPC: HTTP ${res.status}`)
-  const body = (await res.json()) as { result?: { data?: unknown } }[]
-  return body.map((entry) => entry?.result?.data as T)
+  const body = (await res.json()) as { result?: { data?: unknown }; error?: unknown }[]
+  return body.map((entry, i) => {
+    if (!entry?.result)
+      throw new Error(
+        `bluedot tRPC ${procedures[i]}: ${JSON.stringify(entry?.error).slice(0, 300)}`
+      )
+    return entry.result.data as T
+  })
+}
+
+// grants.getPublicGrantees takes a plain { slug } input (no superjson).
+async function programmeGrantees(slug: string): Promise<ProgrammeGrantee[]> {
+  const input = encodeURIComponent(JSON.stringify({ 0: { slug } }))
+  const res = await fetch(`${TRPC}/grants.getPublicGrantees?batch=1&input=${input}`, {
+    headers: { 'user-agent': 'trace-grantbook (+https://trace.manifund.org)' },
+  })
+  if (!res.ok) throw new Error(`bluedot tRPC getPublicGrantees(${slug}): HTTP ${res.status}`)
+  const [entry] = (await res.json()) as { result?: { data?: unknown }; error?: unknown }[]
+  if (!Array.isArray(entry?.result?.data))
+    throw new Error(
+      `bluedot getPublicGrantees(${slug}): ${JSON.stringify(entry?.error).slice(0, 300)}`
+    )
+  return entry.result.data as ProgrammeGrantee[]
 }
 
 async function main() {
@@ -58,13 +93,16 @@ async function main() {
     'grants.getAllPublicRapidGrantees',
     'grants.getRapidGrantStats',
   ])
-  const [career] = await batch<never>([
-    'grants.getAllPublicCareerTransitionGrantees',
-    'grants.getCareerTransitionGrantStats',
-  ])
+  const programmes = await Promise.all(
+    PROGRAMMES.map(async (p) => {
+      const rows = await programmeGrantees(p.slug)
+      if (rows.length < p.min)
+        throw new Error(`only ${rows.length} ${p.slug} grantees — feed changed?`)
+      return { ...p, rows }
+    })
+  )
 
   const rapidRows = (rapid ?? []) as never as RapidGrantee[]
-  const careerRows = (career ?? []) as never as CareerGrantee[]
   const stats = (rapidStats ?? {}) as never as { count?: number; totalAmountUsd?: number }
   if (rapidRows.length < 100)
     throw new Error(`only ${rapidRows.length} rapid grantees — feed changed?`)
@@ -102,33 +140,39 @@ async function main() {
     })
   }
 
-  for (const row of careerRows) {
-    records.push({
-      key: `career-transition:${(await sha256([row.granteeName, row.grantPlan ?? ''].join('|'))).slice(0, 24)}`,
-      raw: row as never,
-      parsed: {
-        funderName: FUNDER,
-        funderType: 'organization',
-        recipientName: row.granteeName.trim(),
-        recipientType: 'individual',
-        // BlueDot publishes no amount or date for this programme.
-        amount: null,
-        currency: 'USD',
-        date: null,
-        datePrecision: null,
-        description: row.grantPlan?.trim() || row.bio?.trim() || null,
-        round: 'Career Transition Grants',
-        url: 'https://bluedot.org/grants/career-transition',
-        causeSlugs: classifyCauses({ text: `${row.grantPlan ?? ''} ${row.bio ?? ''}` }),
-      },
-    })
+  for (const p of programmes) {
+    for (const row of p.rows) {
+      const plan = row.grantPlan?.trim() || null
+      records.push({
+        // Career Transition keys predate the getPublicGrantees endpoint and
+        // keep the same name|plan hash so existing records carry over.
+        key: `${p.slug}:${(await sha256([row.name, row.grantPlan ?? ''].join('|'))).slice(0, 24)}`,
+        raw: row as never,
+        parsed: {
+          funderName: FUNDER,
+          funderType: 'organization',
+          recipientName: row.name.trim(),
+          recipientType: row.imageKind === 'logo' ? 'organization' : 'individual',
+          // BlueDot publishes no amount or date for these programmes.
+          amount: null,
+          currency: 'USD',
+          date: null,
+          datePrecision: null,
+          description: plan || row.bio?.trim() || null,
+          round: p.round,
+          url: `https://bluedot.org/grants/${p.slug}`,
+          causeSlugs: classifyCauses({ text: `${plan ?? ''} ${row.bio ?? ''}` }),
+        },
+      })
+    }
   }
 
   const listed = rapidRows.reduce((total, row) => total + (row.amountUsd ?? 0), 0)
   console.log(
     `BlueDot: ${rapidRows.length} rapid ($${Math.round(listed).toLocaleString()} listed of ` +
       `$${Math.round(stats.totalAmountUsd ?? 0).toLocaleString()} across ${stats.count ?? '?'} made), ` +
-      `${careerRows.length} career-transition (no amounts published)`
+      programmes.map((p) => `${p.rows.length} ${p.slug}`).join(', ') +
+      ' (no amounts published)'
   )
   await runIngest('bluedot', records, { tombstone: true })
 }
