@@ -64,7 +64,11 @@ posts via `fetch-mdickens-reviews`; `ltff-<yyyy-mm>.json` from LTFF payout repor
 on the EA Forum via `fetch-ltff-reviews`, one review per grant write-up;
 `manifund-<username>.json` from each Manifund regrantor's comments on
 projects Trace holds grants for, via `fetch-manifund-comments`, Manifund
-staff excluded); `bun run ingest-reviews` resolves org names through the
+staff excluded; `manifund-big-nonprofits-2026.json`, Manifund's own Big
+Nonprofits Post, via `fetch-manifund-big-nonprofits`; hand-excerpted
+endorsements that post cites, filed under each endorser: `zvi-2026`,
+`christiano-2026`, `kokotajlo`, `habryka-2026`, `yudkowsky-2026`, verbatim
+from the linked source); `bun run ingest-reviews` resolves org names through the
 usual crosswalk and upserts. Files with `createOrgs: false` (the LTFF and
 Manifund ones, which name hundreds of individuals) skip names the crosswalk
 does not know instead of creating stub orgs. The body's first paragraph is

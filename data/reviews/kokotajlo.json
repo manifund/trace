@@ -1,0 +1,28 @@
+{
+  "_comment": "Daniel Kokotajlo's endorsements cited in Manifund's Big Nonprofits Post 2026, each from its own source: his LessWrong post \"My pitch for the AI Village\" (Jun 2025; excerpts, footnote markers dropped, his footnote on his bias kept), his LessWrong comment on ControlAI (Nov 2026), and his testimonial on forethought.org/donate (undated; reviewedAt is when it was read). Text is his, verbatim.",
+  "id": "kokotajlo",
+  "reviewer": "Daniel Kokotajlo",
+  "reviewerUrl": null,
+  "sourceUrl": null,
+  "reviewedAt": "2026-12-15",
+  "createOrgs": false,
+  "reviews": [
+    {
+      "org": "Sage",
+      "sourceUrl": "https://www.lesswrong.com/posts/APfuz9hFz9d8SRETA/my-pitch-for-the-ai-village",
+      "reviewedAt": "2025-06-24",
+      "review": "I think the [AI Village](https://theaidigest.org/village) should [be funded](https://manifund.org/projects/ai-digest) much more than it currently is; I’d wildly guess that the AI safety ecosystem should be funding it to the tune of $4M/year. I have decided to donate $100k. Here is why.\n\nMy one-sentence pitch: The AI Village is a qualitative benchmark for real-world autonomous agent capabilities and propensities.\n\nAnyhow, that’s my pitch. Here’s [the Manifund page.](https://manifund.org/projects/ai-digest) I’m sending them $100k. This will allow them to go from 2 hr/day to about 8 hr/day. We are hoping other donors will pitch in too; in addition to compute, the Village needs full-time human engineers right now to maintain the infra and add features. Currently there are 3 such humans: Zak, Shoshannah, and Adam, of Sage / AI Digest. So I’m hoping that they’ll be funded enough to keep doing what they are doing + run at least 4 agents continuously. Ideally though I think they’d have more than that, enough to run dozens of AIs in parallel continuously, and to continually add new features. I think I’d still recommend donating to them unless they had e.g. $4M/yr annual budget already.\n\nI’m a bit biased towards the Village because it was in significant part my idea; I pitched Sage on doing it in August ‘24. 🙂"
+    },
+    {
+      "org": "ControlAI",
+      "sourceUrl": "https://www.lesswrong.com/posts/REeaaC9hzrsxw7jx6/you-yes-you-might-secretly-be-really-good-at-xrisk-advocacy?commentId=npPAqq8AYqCTHej4s",
+      "reviewedAt": "2026-11-27",
+      "review": "Just jumping in to say that I've talked to Samuel a few times and like him both as a person and as a thinker. While I haven't been following him closely, I've been impressed by his subsequent successful pivot to advocacy and how much he's accomplished. So yeah I basically endorse this post -- again I haven't evaluated ControlAI in detail but I've been impressed by what I've heard and seen over the last few years."
+    },
+    {
+      "org": "Forethought",
+      "sourceUrl": "https://forethought.org/donate",
+      "review": "I'm a fan of Forethought. They've got great people and are asking the important questions. Basically a spiritual successor to the FHI and the OpenPhil worldview investigations team. If I wasn't at AI Futures Project I'd probably want to work at Forethought."
+    }
+  ]
+}

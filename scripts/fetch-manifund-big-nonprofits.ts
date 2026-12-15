@@ -1,12 +1,13 @@
 // Snapshots Manifund's "Big Nonprofits Post 2026" (Austin Chen and Caroline
 // Ellison, manifund.substack.com) into data/reviews/manifund-big-nonprofits-2026.json,
-// one review per org section. A body is the post's own words, lightly laid
-// out: a "Top 5 picks" note when the org made Austin's or Caroline's shortlist
-// (opened with a citation line, so it reads as the verdict), then the Review
-// bullets as paragraphs, then Notable recent output and the
-// Endorsements/disendorsements that other Trace reviews do not already carry.
-// The org facts (founded, team size, funding) are left out: the funding comes
-// from Trace itself. Usage: bun run scripts/fetch-manifund-big-nonprofits.ts
+// one review per org section, bylined Manifund. A body is the post's own
+// words, lightly laid out: the Review bullets as paragraphs, Notable recent
+// output, then the "Top 5 picks" note when the org made Austin's or
+// Caroline's shortlist. Left out: the org facts (founded, team size, funding;
+// the funding comes from Trace itself) and Endorsements/disendorsements,
+// which are filed as the endorsers' own reviews instead (zvi-2025, zvi-2026,
+// christiano-2026, kokotajlo, habryka-2026, yudkowsky-2026, Manifund
+// regrantor comments). Usage: bun run scripts/fetch-manifund-big-nonprofits.ts
 import { writeFileSync } from 'node:fs'
 import * as cheerio from 'cheerio'
 import type { CheerioAPI } from 'cheerio'
@@ -28,26 +29,10 @@ const RENAME: Record<string, string> = {
   'Eleos AI Research': 'Eleos AI',
 }
 
-// Endorsement bullets another Trace review file already carries in full,
-// matched by a prefix of the bullet: Zvi's 2025 post (zvi-2025) and Neel
-// Nanda's and Ethan Perez's Manifund comments (manifund-NeelNanda,
-// manifund-ethanjperez).
-const COVERED = [
-  'In 2025 Zvi said',
-  'In 2025, Zvi wrote',
-  'In 2025, Zvi said',
-  'in 2025 Zvi wrote',
-  'In 2025, Neel Nanda and Ethan Perez funded Transluce',
-  'In 2025 Neel Nanda endorsed it',
-]
+// Who wrote each shortlist, for the pick heading.
+const PICKERS: Record<string, string> = { 'Austin:': 'Austin', 'Caroline:': 'Caroline' }
 
-// Who wrote each shortlist, for the citation line.
-const PICKERS: Record<string, { name: string; pronoun: string }> = {
-  'Austin:': { name: 'Austin', pronoun: 'his' },
-  'Caroline:': { name: 'Caroline', pronoun: 'her' },
-}
-
-type Pick = { picker: string; label: string; note: string }
+type Pick = { picker: string; note: string }
 
 function liText($: CheerioAPI, li: AnyNode, base: string): string {
   return $(li)
@@ -87,22 +72,19 @@ function shortlist($: CheerioAPI): Map<string, Pick[]> {
   while (cur.length > 0 && !cur.is('h2')) {
     if (cur.is('h4')) picker = textOf(cur)
     if (cur.is('ul')) {
-      let pending: { anchor: string; label: string }[] = []
+      let pending: string[] = []
       for (const li of cur.children('li').toArray()) {
         const links = $(li)
           .children('p')
           .find('a[href^="#"]')
           .toArray()
-          .map((a) => ({
-            anchor: decodeURIComponent($(a).attr('href')!.slice(1)),
-            label: textOf($(a)),
-          }))
+          .map((a) => decodeURIComponent($(a).attr('href')!.slice(1)))
         pending.push(...links)
         const note = subItems($, li, URL_).join('\n\n')
         if (!note) continue
-        for (const { anchor, label } of pending) {
+        for (const anchor of pending) {
           const list = picks.get(anchor) ?? []
-          list.push({ picker, label, note })
+          list.push({ picker, note })
           picks.set(anchor, list)
         }
         pending = []
@@ -136,28 +118,19 @@ for (const h4 of $('h4').toArray()) {
   const sections = new Map<string, string[]>()
   for (const li of ul.children('li').toArray()) {
     const label = textOf($(li).children('p').first()).replace(/:$/, '')
-    if (label === 'Review' || label === 'Notable recent output' || label === 'Endorsements/disendorsements')
+    if (label === 'Review' || label === 'Notable recent output')
       sections.set(label, subItems($, li, URL_))
   }
   const review = sections.get('Review') ?? []
   if (review.length === 0) throw new Error(`${title}: no Review bullets`)
   const output = sections.get('Notable recent output') ?? []
-  const endorsements = (sections.get('Endorsements/disendorsements') ?? []).filter(
-    (e) => !COVERED.some((c) => e.startsWith(c))
-  )
-  const parts: string[] = []
-  for (const pick of picks.get(anchor) ?? []) {
-    const who = PICKERS[pick.picker]!
-    parts.push(
-      `${who.name} rated ${pick.label} as one of ${who.pronoun} top AI safety charities of 2026: ${pick.note}`
-    )
-    usedPicks.add(anchor)
-  }
-  parts.push(...review)
+  const parts: string[] = [...review]
   if (output.length > 0)
     parts.push('**Notable recent output:**', output.map((o) => `- ${o}`).join('\n'))
-  if (endorsements.length > 0)
-    parts.push('**Endorsements/disendorsements:**', endorsements.map((e) => `- ${e}`).join('\n'))
+  for (const pick of picks.get(anchor) ?? []) {
+    parts.push(`**One of ${PICKERS[pick.picker]}’s top 2026 picks:**`, pick.note)
+    usedPicks.add(anchor)
+  }
   reviews.push({
     org: RENAME[title] ?? title,
     sourceUrl: `${URL_}#${anchor}`,
@@ -170,13 +143,12 @@ if (reviews.length < 30) throw new Error(`only ${reviews.length} reviews parsed`
 
 const file = {
   _comment:
-    'Austin Chen and Caroline Ellison, "Big Nonprofits Post 2026" on the Manifund Substack, snapshotted by scripts/fetch-manifund-big-nonprofits.ts. Text is theirs, verbatim apart from layout: an org on Austin\'s or Caroline\'s Top 5 picks opens with that note behind a citation line, then the Review bullets, Notable recent output, and the Endorsements/disendorsements that other review files (zvi-2025, Manifund regrantor comments) do not already carry.',
+    "Manifund's \"Big Nonprofits Post 2026\" (Austin Chen and Caroline Ellison, Manifund Substack), snapshotted by scripts/fetch-manifund-big-nonprofits.ts. Text is theirs, verbatim apart from layout: the Review bullets, Notable recent output, then Austin's or Caroline's Top 5 picks note where the org made one. The post's Endorsements/disendorsements are filed as the endorsers' own reviews.",
   id: ID,
-  reviewer: 'Austin Chen and Caroline Ellison',
+  reviewer: 'Manifund',
   reviewerUrl: 'https://manifund.substack.com/',
   sourceUrl: URL_,
   reviewedAt: post.post_date.slice(0, 10),
-  venue: 'Manifund',
   createOrgs: false,
   reviews,
 }

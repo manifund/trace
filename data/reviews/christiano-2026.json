@@ -1,0 +1,16 @@
+{
+  "_comment": "Paul Christiano, \"Returning to ARC\" (Alignment Forum, Aug 2026), cited as an endorsement in Manifund's Big Nonprofits Post 2026. Excerpts are his words, verbatim, footnote markers dropped.",
+  "id": "christiano-2026",
+  "reviewer": "Paul Christiano",
+  "reviewerUrl": null,
+  "sourceUrl": "https://www.alignmentforum.org/posts/vLFh8HP3hyNy9MCwe/returning-to-arc",
+  "reviewedAt": "2026-08-04",
+  "venue": "Alignment Forum",
+  "createOrgs": false,
+  "reviews": [
+    {
+      "org": "Alignment Research Center",
+      "review": "I'm excited about ARC because I think our alignment approach is the most promising single backup plan if more prosaic methods break down.\n\nThere are a lot of urgent things to do in alignment but I think ARC is a particularly promising opportunity. I feel the safety community is undervaluing this type of work, so I want to briefly explain why I'm passing up so many other options to lead ARC.\n\nI think ARC has a ~10% chance of achieving our most ambitious goals before broadly superhuman AI obsoletes our labor. I think that if we succeed it would cut takeover risk by a lot, and that ARC doing its work now significantly increases the probability of success. Together with other smaller paths to impact I think that nets out to ARC's work over the next few years reducing risk by a couple percent (e.g. cutting risk from 20% to 19.6%). And because ARC is now pursuing a specific and falsifiable technical bet I think that if we do fail there is a significant probability that we'll figure it out within the next 6-12 months.\n\nI think that means that the next few years at ARC are an exceptional opportunity that very few other options compete with. It's a gamble, but if every similarly-resourced safety project was equally promising then some of those gambles would pay off and we'd have greatly reduced risk."
+    }
+  ]
+}
