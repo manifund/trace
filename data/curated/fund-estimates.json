@@ -652,7 +652,7 @@
     {
       "recipient": "Various Recipients",
       "funder": "Coefficient Giving",
-      "amount": 90377976,
+      "amount": 82002976,
       "currency": "USD",
       "date": "2025",
       "description": null,
@@ -660,6 +660,18 @@
       "sourceUrl": null,
       "amountEstimated": true,
       "estimateNote": "Estimated total given to AI safety by Coefficient Giving in 2025; AI-safety grants recorded individually in this database are subtracted from the total."
+    },
+    {
+      "recipient": "Various Recipients",
+      "funder": "Coefficient Giving",
+      "amount": 91093121,
+      "currency": "USD",
+      "date": "2026",
+      "description": null,
+      "program": "Aggregate estimate — AI safety",
+      "sourceUrl": null,
+      "amountEstimated": true,
+      "estimateNote": "Estimated total given to AI safety by Coefficient Giving in 2026 so far; AI-safety grants recorded individually in this database are subtracted from the total."
     },
     {
       "recipient": "Various Recipients",
@@ -796,26 +808,26 @@
     {
       "recipient": "Coefficient Giving",
       "funder": "Good Ventures Foundation",
-      "amount": 460033851,
+      "amount": 442700982,
       "currency": "USD",
       "date": "2021",
       "description": null,
       "program": "Aggregate estimate — Coefficient Giving grantmaking",
       "sourceUrl": null,
       "amountEstimated": true,
-      "estimateNote": "Coefficient Giving (then Open Philanthropy) granted $460,033,851 in 2021 per this database, including estimated giving. Good Ventures is assumed to have funded all of it."
+      "estimateNote": "Coefficient Giving (then Open Philanthropy) granted $442,700,982 in 2021 per this database, including estimated giving. Good Ventures is assumed to have funded all of it."
     },
     {
       "recipient": "Coefficient Giving",
       "funder": "Good Ventures Foundation",
-      "amount": 650272149,
+      "amount": 656249772,
       "currency": "USD",
       "date": "2022",
       "description": null,
       "program": "Aggregate estimate — Coefficient Giving grantmaking",
       "sourceUrl": null,
       "amountEstimated": true,
-      "estimateNote": "Coefficient Giving (then Open Philanthropy) granted $650,272,149 in 2022 per this database, including estimated giving. Good Ventures is assumed to have funded all of it."
+      "estimateNote": "Coefficient Giving (then Open Philanthropy) granted $656,249,772 in 2022 per this database, including estimated giving. Good Ventures is assumed to have funded all of it."
     },
     {
       "recipient": "Coefficient Giving",
@@ -832,14 +844,14 @@
     {
       "recipient": "Coefficient Giving",
       "funder": "Good Ventures Foundation",
-      "amount": 468500959,
+      "amount": 460125959,
       "currency": "USD",
       "date": "2024",
       "description": null,
       "program": "Aggregate estimate — Coefficient Giving grantmaking",
       "sourceUrl": null,
       "amountEstimated": true,
-      "estimateNote": "Coefficient Giving (then Open Philanthropy) granted $568,500,959 in 2024 per this database, including estimated giving. Good Ventures is assumed to have funded all but $100m of it."
+      "estimateNote": "Coefficient Giving (then Open Philanthropy) granted $560,125,959 in 2024 per this database, including estimated giving. Good Ventures is assumed to have funded all but $100m of it."
     },
     {
       "recipient": "Coefficient Giving",
@@ -851,7 +863,7 @@
       "program": "Aggregate estimate — Coefficient Giving grantmaking",
       "sourceUrl": null,
       "amountEstimated": true,
-      "estimateNote": "Coefficient Giving (then Open Philanthropy) granted $568,500,959 in 2024 per this database, including estimated giving. Funding beyond Good Ventures' assumed share is attributed to various donors."
+      "estimateNote": "Coefficient Giving (then Open Philanthropy) granted $560,125,959 in 2024 per this database, including estimated giving. Funding beyond Good Ventures' assumed share is attributed to various donors."
     },
     {
       "recipient": "Coefficient Giving",
@@ -880,14 +892,14 @@
     {
       "recipient": "Coefficient Giving",
       "funder": "Good Ventures Foundation",
-      "amount": 856249204,
+      "amount": 852637325,
       "currency": "USD",
       "date": "2026",
       "description": null,
       "program": "Aggregate estimate — Coefficient Giving grantmaking",
       "sourceUrl": null,
       "amountEstimated": true,
-      "estimateNote": "Coefficient Giving (then Open Philanthropy) granted $1,056,249,204 in 2026 per this database, including estimated giving. Good Ventures is assumed to have funded all but $200m of it."
+      "estimateNote": "Coefficient Giving (then Open Philanthropy) granted $1,052,637,325 in 2026 per this database, including estimated giving. Good Ventures is assumed to have funded all but $200m of it."
     },
     {
       "recipient": "Coefficient Giving",
@@ -899,19 +911,31 @@
       "program": "Aggregate estimate — Coefficient Giving grantmaking",
       "sourceUrl": null,
       "amountEstimated": true,
-      "estimateNote": "Coefficient Giving (then Open Philanthropy) granted $1,056,249,204 in 2026 per this database, including estimated giving. Funding beyond Good Ventures' assumed share is attributed to various donors."
+      "estimateNote": "Coefficient Giving (then Open Philanthropy) granted $1,052,637,325 in 2026 per this database, including estimated giving. Funding beyond Good Ventures' assumed share is attributed to various donors."
     },
     {
       "recipient": "Coefficient Giving",
-      "funder": "Various Donors",
-      "amount": 134726166,
+      "funder": "Good Ventures Foundation",
+      "amount": 29431166,
       "currency": "USD",
       "date": "2027",
       "description": null,
       "program": "Aggregate estimate — Coefficient Giving grantmaking",
       "sourceUrl": null,
       "amountEstimated": true,
-      "estimateNote": "Coefficient Giving (then Open Philanthropy) granted $134,726,166 in 2027 per this database, including estimated giving. Funding beyond Good Ventures' assumed share is attributed to various donors."
+      "estimateNote": "Coefficient Giving (then Open Philanthropy) granted $229,431,166 in 2027 per this database, including estimated giving. Good Ventures is assumed to have funded all but $200m of it."
+    },
+    {
+      "recipient": "Coefficient Giving",
+      "funder": "Various Donors",
+      "amount": 200000000,
+      "currency": "USD",
+      "date": "2027",
+      "description": null,
+      "program": "Aggregate estimate — Coefficient Giving grantmaking",
+      "sourceUrl": null,
+      "amountEstimated": true,
+      "estimateNote": "Coefficient Giving (then Open Philanthropy) granted $229,431,166 in 2027 per this database, including estimated giving. Funding beyond Good Ventures' assumed share is attributed to various donors."
     },
     {
       "recipient": "Coefficient Giving",

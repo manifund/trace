@@ -2201,15 +2201,32 @@
     {
       "recipient": "Resolution",
       "funder": "Coefficient Giving",
-      "amount": 160000000,
+      "amount": 80000000,
       "currency": "USD",
       "date": "2026-07-07",
       "datePrecision": "day",
-      "description": "Alignment research, including semiautomated alignment theory and empirics; structured as a $108m base plus $52m conditional on hiring success and compute needs. Coefficient Giving is Resolution’s sole funder to start.",
+      "description": "Alignment research, including semiautomated alignment theory and empirics; structured as a $108m base plus $52m conditional on hiring success and compute needs. Coefficient Giving is Resolution’s sole funder to start. (year 1 of 2)",
       "sourceUrl": "https://resolution.org/post/funding",
       "causes": [
         "technical-ai-safety"
-      ]
+      ],
+      "amountEstimated": true,
+      "estimateNote": "Resolution announced $160,000,000 from Coefficient Giving ($108m base plus $52m conditional) without a per-year split; recorded as two equal halves, the second dated to the following year."
+    },
+    {
+      "recipient": "Resolution",
+      "funder": "Coefficient Giving",
+      "amount": 80000000,
+      "currency": "USD",
+      "date": "2027",
+      "datePrecision": "year",
+      "description": "Alignment research, including semiautomated alignment theory and empirics; structured as a $108m base plus $52m conditional on hiring success and compute needs. Coefficient Giving is Resolution’s sole funder to start. (year 2 of 2)",
+      "sourceUrl": "https://resolution.org/post/funding",
+      "causes": [
+        "technical-ai-safety"
+      ],
+      "amountEstimated": true,
+      "estimateNote": "Resolution announced $160,000,000 from Coefficient Giving ($108m base plus $52m conditional) without a per-year split; recorded as two equal halves, the second dated to the following year."
     },
     {
       "recipient": "Mathematical AI Safety Institute",
