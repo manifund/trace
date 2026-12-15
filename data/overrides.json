@@ -18,10 +18,9 @@
       "note": "BlueDot lists the applicant (Siobhan Ballan); the grant funds Modeling Cooperation's workshop software, which the org announced as its own on 2026-06-25 (modelingcooperation.com/news)."
     },
     "bluedot:rapid:40d0aee7e811da340b864fd0": {
-      "url": "https://thecommonsproblem.com",
       "grant_date": "2026-08-20",
       "date_precision": "day",
-      "note": "Community suggestion from philharker88@gmail.com, accepted by carol@manifund.org."
+      "note": "Community suggestion from philharker88@gmail.com, accepted by carol@manifund.org. The suggested url (thecommonsproblem.com, the grantee's site) was dropped so the grant links to BlueDot's page like the rest."
     },
     "coefficient_giving:10149": {
       "recipient_name": "Alassane Dicko",
