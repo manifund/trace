@@ -1,53 +1,53 @@
 {
-  "_comment": "ARIA Safeguarded AI awards from ARIA's end-of-Q2 FY24/25 spend disclosure (original award, GBP ex VAT), 2026-12-15. Project titles from aria.org.uk/.../safeguarded-ai/funded-projects (TA1.1 list), only where the institution has a single listed project.",
+  "_comment": "ARIA Safeguarded AI awards from ARIA's end-of-Q2 FY24/25 spend disclosure (original award, GBP ex VAT), 2026-12-15. PIs and project titles from aria.org.uk/.../safeguarded-ai/funded-projects (TA1.1 list), only where the institution has a single listed project.",
   "grants": [
     {
-      "recipient": "Glasgow Lab for AI Verification",
+      "recipient": "Jade Master and Zans Mihejevs",
       "amount": 334686,
       "currency": "GBP",
       "date": "2024-08-28",
       "datePrecision": "day",
-      "description": "True Categorical Programming for Composable Systems Total — led by Jade Master, Zans Mihejevs.",
+      "description": "True Categorical Programming for Composable Systems Total — Glasgow Lab for AI Verification",
       "program": "Safeguarded AI",
       "sourceUrl": "https://aria.org.uk/media/ikopiqfp/aria-end-of-q2-fy24-25.pdf#page=4"
     },
     {
-      "recipient": "University of Bristol",
+      "recipient": "Alex Kavvos",
       "amount": 136977,
       "currency": "GBP",
       "date": "2024-08-30",
       "datePrecision": "day",
-      "description": "Event Structures as World Models — led by Alex Kavvos.",
+      "description": "Event Structures as World Models — University of Bristol",
       "program": "Safeguarded AI",
       "sourceUrl": "https://aria.org.uk/media/ikopiqfp/aria-end-of-q2-fy24-25.pdf#page=4"
     },
     {
-      "recipient": "University of Strathclyde",
+      "recipient": "Ekaterina Komendantskaya and Robert Atkey",
       "amount": 257391,
       "currency": "GBP",
       "date": "2024-09-13",
       "datePrecision": "day",
-      "description": "Quantitative Predicate Logic as a Foundation for Verified ML — led by Ekaterina Komendantskaya, Robert Atkey.",
+      "description": "Quantitative Predicate Logic as a Foundation for Verified ML — University of Strathclyde",
       "program": "Safeguarded AI",
       "sourceUrl": "https://aria.org.uk/media/ikopiqfp/aria-end-of-q2-fy24-25.pdf#page=4"
     },
     {
-      "recipient": "University of Sussex",
+      "recipient": "Fernando Rosas",
       "amount": 230434,
       "currency": "GBP",
       "date": "2024-09-10",
       "datePrecision": "day",
-      "description": "A Computational Mechanics Approach to World Models via Multi-Scale Compositional Abstractions — led by Fernando Rosas.",
+      "description": "A Computational Mechanics Approach to World Models via Multi-Scale Compositional Abstractions — University of Sussex",
       "program": "Safeguarded AI",
       "sourceUrl": "https://aria.org.uk/media/ikopiqfp/aria-end-of-q2-fy24-25.pdf#page=4"
     },
     {
-      "recipient": "University of York",
+      "recipient": "Radu Calinescu",
       "amount": 306617,
       "currency": "GBP",
       "date": "2024-08-29",
       "datePrecision": "day",
-      "description": "ULTIMATE: Universal Stochastic Modelling, Verification and Synthesis Framework — led by Radu Calinescu.",
+      "description": "ULTIMATE: Universal Stochastic Modelling, Verification and Synthesis Framework — University of York",
       "program": "Safeguarded AI",
       "sourceUrl": "https://aria.org.uk/media/ikopiqfp/aria-end-of-q2-fy24-25.pdf#page=4"
     },
@@ -82,52 +82,52 @@
       "sourceUrl": "https://aria.org.uk/media/ikopiqfp/aria-end-of-q2-fy24-25.pdf#page=4"
     },
     {
-      "recipient": "University of Manchester",
+      "recipient": "Nicola Gambino",
       "amount": 97228,
       "currency": "GBP",
       "date": "2024-08-29",
       "datePrecision": "day",
-      "description": "Profunctors: A unified semantics for safeguarded AI — led by Nicola Gambino.",
+      "description": "Profunctors: A unified semantics for safeguarded AI — University of Manchester",
       "program": "Safeguarded AI",
       "sourceUrl": "https://aria.org.uk/media/ikopiqfp/aria-end-of-q2-fy24-25.pdf#page=4"
     },
     {
-      "recipient": "University of Birmingham",
+      "recipient": "Mirco Giacobbe",
       "amount": 596349,
       "currency": "GBP",
       "date": "2024-09-02",
       "datePrecision": "day",
-      "description": "Supermartingale Certificates for Temporal Logic — led by Mirco Giacobbe.",
+      "description": "Supermartingale Certificates for Temporal Logic — University of Birmingham",
       "program": "Safeguarded AI",
       "sourceUrl": "https://aria.org.uk/media/ikopiqfp/aria-end-of-q2-fy24-25.pdf#page=4"
     },
     {
-      "recipient": "University of Edinburgh",
+      "recipient": "Ohad Kammar",
       "amount": 225169,
       "currency": "GBP",
       "date": "2024-09-12",
       "datePrecision": "day",
-      "description": "Safety: Core representation underlying safeguarded AI — led by Ohad Kammar.",
+      "description": "Safety: Core representation underlying safeguarded AI — University of Edinburgh",
       "program": "Safeguarded AI",
       "sourceUrl": "https://aria.org.uk/media/ikopiqfp/aria-end-of-q2-fy24-25.pdf#page=5"
     },
     {
-      "recipient": "University of Kent",
+      "recipient": "Vineet Rajani and Dominic Orchard",
       "amount": 225508,
       "currency": "GBP",
       "date": "2024-09-20",
       "datePrecision": "day",
-      "description": "Modal Types for Quantitative Analysis of Higher-Order Probabilistic Programs — led by Vineet Rajani, Dominic Orchard.",
+      "description": "Modal Types for Quantitative Analysis of Higher-Order Probabilistic Programs — University of Kent",
       "program": "Safeguarded AI",
       "sourceUrl": "https://aria.org.uk/media/ikopiqfp/aria-end-of-q2-fy24-25.pdf#page=6"
     },
     {
-      "recipient": "Topos Research UK",
+      "recipient": "David Jaz Myers",
       "amount": 475116,
       "currency": "GBP",
       "date": "2024-09-19",
       "datePrecision": "day",
-      "description": "Double Categorical Systems Theory for Safeguarded AI — led by David Jaz Myers.",
+      "description": "Double Categorical Systems Theory for Safeguarded AI — Topos Research UK",
       "program": "Safeguarded AI",
       "sourceUrl": "https://aria.org.uk/media/ikopiqfp/aria-end-of-q2-fy24-25.pdf#page=6"
     },
@@ -162,12 +162,12 @@
       "sourceUrl": "https://aria.org.uk/media/ikopiqfp/aria-end-of-q2-fy24-25.pdf#page=6"
     },
     {
-      "recipient": "University of Pisa",
+      "recipient": "Filippo Bonchi",
       "amount": 64560,
       "currency": "GBP",
       "date": "2024-09-26",
       "datePrecision": "day",
-      "description": "Monoidal Coalgebraic Metrics — led by Filippo Bonchi.",
+      "description": "Monoidal Coalgebraic Metrics — University of Pisa",
       "program": "Safeguarded AI",
       "sourceUrl": "https://aria.org.uk/media/ikopiqfp/aria-end-of-q2-fy24-25.pdf#page=7"
     },
