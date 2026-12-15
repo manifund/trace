@@ -205,7 +205,7 @@ export default async function Page(props: { params: Promise<{ slug: string }> })
     <div>
       <div className="flex items-center gap-3">
         <OrgLogo slug={org.slug} className="rounded-sm" />
-        <h1 className="font-display text-2xl font-bold">{org.name}</h1>
+        <h1 className="font-display text-xl leading-tight font-bold sm:text-2xl">{org.name}</h1>
       </div>
       {jobs.length > 0 && (
         <p className="text-sm">

@@ -76,13 +76,13 @@ export function OverviewControls(props: {
 
 export function StatStrip(props: { stats: { label: string; value: string }[] }) {
   return (
-    <div className="mb-5 flex flex-wrap gap-x-10 gap-y-3 border-b border-rule pb-4">
+    <div className="mb-5 grid grid-cols-2 gap-x-6 gap-y-3 border-b border-rule pb-4 sm:flex sm:flex-wrap sm:gap-x-10">
       {props.stats.map((stat) => (
         <div key={stat.label}>
           <div className="font-sans text-[11.5px] font-semibold uppercase tracking-[0.07em] text-ink-muted">
             {stat.label}
           </div>
-          <div className="gb-num text-2xl font-semibold" style={{ textAlign: 'left' }}>
+          <div className="gb-num text-xl font-semibold sm:text-2xl" style={{ textAlign: 'left' }}>
             {stat.value}
           </div>
         </div>

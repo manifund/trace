@@ -90,16 +90,52 @@ const helper = createColumnHelper<typeof features, GrantRow>()
 
 const NUMERIC_COLUMNS = new Set(['amount'])
 // Fixed layout: the Purpose column absorbs the slack; others get set widths.
+// Three tiers. Below md (phones) the table is two columns, recipient (with
+// funder and date under it) and amount, and filters move to a toolbar above.
+// md to lg drops the narrow-value columns and tightens the rest so Purpose
+// keeps room. lg and up is the full table.
 const COLUMN_WIDTHS: Record<string, string> = {
-  date: 'w-28',
-  funder: 'w-44',
-  amount: 'w-28',
-  source: 'w-32',
-  recipient: 'w-44',
-  via: 'w-32',
-  cause: 'w-36',
-  actions: 'w-8',
+  date: 'max-md:hidden md:w-24 lg:w-28',
+  purpose: 'max-md:hidden',
+  funder: 'max-md:hidden md:w-36 lg:w-44',
+  amount: 'w-24 lg:w-28',
+  source: 'max-lg:hidden lg:w-32',
+  recipient: 'md:w-36 lg:w-44',
+  via: 'max-lg:hidden lg:w-32',
+  cause: 'max-lg:hidden lg:w-36',
+  actions: 'max-lg:hidden lg:w-8',
 }
+
+// Must match the max-md / max-lg classes above: the open-row detail cell spans
+// exactly the columns on screen, or a fixed-layout table grows phantom ones.
+const HIDDEN_BELOW_MD = new Set(['date', 'purpose', 'funder', 'source', 'via', 'cause', 'actions'])
+const HIDDEN_BELOW_LG = new Set(['source', 'via', 'cause', 'actions'])
+
+function useTier(): 'phone' | 'tablet' | 'desktop' {
+  const [tier, setTier] = useState<'phone' | 'tablet' | 'desktop'>('desktop')
+  useEffect(() => {
+    const md = window.matchMedia('(min-width: 48rem)')
+    const lg = window.matchMedia('(min-width: 64rem)')
+    const read = () => setTier(lg.matches ? 'desktop' : md.matches ? 'tablet' : 'phone')
+    read()
+    md.addEventListener('change', read)
+    lg.addEventListener('change', read)
+    return () => {
+      md.removeEventListener('change', read)
+      lg.removeEventListener('change', read)
+    }
+  }, [])
+  return tier
+}
+
+const SORT_CHOICES: { label: string; sort: GrantFilters['sort']; dir: 'asc' | 'desc' }[] = [
+  { label: 'Newest', sort: 'date', dir: 'desc' },
+  { label: 'Oldest', sort: 'date', dir: 'asc' },
+  { label: 'Largest', sort: 'amount', dir: 'desc' },
+  { label: 'Smallest', sort: 'amount', dir: 'asc' },
+  { label: 'Funder A–Z', sort: 'funder', dir: 'asc' },
+  { label: 'Recipient A–Z', sort: 'recipient', dir: 'asc' },
+]
 
 const SORT_KEYS: GrantFilters['sort'][] = ['date', 'amount', 'funder', 'recipient']
 const isSortKey = (id: string): id is GrantFilters['sort'] => (SORT_KEYS as string[]).includes(id)
@@ -314,7 +350,18 @@ export function GrantsTable(props: {
           id: 'recipient',
           header: 'Recipient',
           cell: ({ row }) => (
-            <OrgLink slug={row.original.recipientSlug} name={row.original.recipientName} />
+            <>
+              <OrgLink
+                slug={row.original.recipientSlug}
+                name={row.original.recipientName}
+                className="max-md:font-medium"
+              />
+              {/* Phones fold the hidden Funder and Date columns in here. */}
+              <span className="block truncate text-xs text-muted-foreground md:hidden">
+                {row.original.funderName} ·{' '}
+                {formatGrantDate(row.original.date, row.original.datePrecision)}
+              </span>
+            </>
           ),
         }),
         helper.accessor('amountUsd', {
@@ -461,12 +508,22 @@ export function GrantsTable(props: {
       }),
   })
 
-  const visibleCount = table.getVisibleLeafColumns().length
+  const tier = useTier()
+  const visibleCount = table
+    .getVisibleLeafColumns()
+    .filter(
+      (column) =>
+        !(tier === 'phone' && HIDDEN_BELOW_MD.has(column.id)) &&
+        !(tier === 'tablet' && HIDDEN_BELOW_LG.has(column.id))
+    ).length
+  const sortChoice = SORT_CHOICES.findIndex(
+    (choice) => choice.sort === filters.sort && choice.dir === filters.dir
+  )
   const csvHref = `/grants.csv?${filtersToParams(filters, cause).toString()}`
 
   return (
     <div>
-      <div className="mb-2 flex items-baseline gap-3">
+      <div className="mb-2 flex flex-wrap items-baseline gap-x-3 gap-y-1">
         <ListFilter
           options={causeOptions}
           selected={[cause]}
@@ -494,6 +551,92 @@ export function GrantsTable(props: {
         </a>
       </div>
 
+      {/* Phones: the per-column filter strip becomes a labelled grid. */}
+      <div className="mb-3 grid grid-cols-2 border-y border-rule bg-paper-alt text-[12px] md:hidden">
+        <div className="relative col-span-2 border-b border-rule">
+          <MagnifyingGlassIcon
+            aria-hidden="true"
+            strokeWidth={2.25}
+            className={cn(
+              'pointer-events-none absolute top-3 left-2.5 size-3.5',
+              filters.q ? 'text-brand' : 'text-ink/30'
+            )}
+          />
+          <Input
+            type="search"
+            placeholder="Search purpose, funder, recipient"
+            aria-label="Search grants"
+            value={filters.q}
+            onChange={(e) => update({ q: e.target.value })}
+            className={cn(
+              'h-10 rounded-none border-0 bg-transparent pl-8 text-base! shadow-none placeholder:text-muted-foreground focus-visible:ring-2 focus-visible:ring-ring/50 focus-visible:ring-inset',
+              filters.q && 'font-medium text-brand'
+            )}
+          />
+        </div>
+        <MobileFilter label="Funder">
+          <ListFilter
+            options={funderOptions}
+            selected={filters.funders}
+            onChange={(funders) => update({ funders })}
+            multi
+            searchPlaceholder="Search funders"
+          />
+        </MobileFilter>
+        <MobileFilter label="Recipient">
+          <ListFilter
+            options={recipientOptions}
+            selected={filters.recipients}
+            onChange={(recipients) => update({ recipients })}
+            multi
+            searchPlaceholder="Search recipients"
+          />
+        </MobileFilter>
+        <MobileFilter label="Date">
+          <DateFilter
+            dates={datePool}
+            min={filters.yearMin}
+            max={filters.yearMax}
+            onChange={update}
+          />
+        </MobileFilter>
+        <MobileFilter label="Amount">
+          <AmountFilter
+            amounts={amountPool}
+            min={filters.amountMin}
+            max={filters.amountMax}
+            onChange={update}
+          />
+        </MobileFilter>
+        <MobileFilter label="Source">
+          <ListFilter
+            options={sourceOptions}
+            selected={filters.sources}
+            onChange={(sources) => update({ sources })}
+            multi
+            searchPlaceholder="Search sources"
+          />
+        </MobileFilter>
+        <MobileFilter label="Sort">
+          <select
+            value={sortChoice}
+            onChange={(e) => {
+              const choice = SORT_CHOICES[Number(e.target.value)]
+              if (choice) update({ sort: choice.sort, dir: choice.dir })
+            }}
+            aria-label="Sort grants"
+            className="h-10 w-full min-w-0 bg-transparent px-2.5 text-[12px] font-medium text-ink outline-none focus-visible:ring-2 focus-visible:ring-ring/50 focus-visible:ring-inset"
+          >
+            {sortChoice === -1 && <option value={-1}>Custom</option>}
+            {SORT_CHOICES.map((choice, i) => (
+              <option key={choice.label} value={i}>
+                {choice.label}
+              </option>
+            ))}
+          </select>
+        </MobileFilter>
+      </div>
+
       <Table className="table-fixed border-y text-[13px]">
         <TableHeader>
           {table.getHeaderGroups().map((group) => (
@@ -506,7 +649,7 @@ export function GrantsTable(props: {
                   <TableHead
                     key={header.id}
                     className={cn(
-                      'caps-label h-8 border-l bg-paper-alt px-2.5 first:border-l-0',
+                      'caps-label h-8 border-l bg-paper-alt px-2.5 first:border-l-0 max-md:border-l-0',
                       numeric && 'text-right',
                       COLUMN_WIDTHS[header.column.id],
                       header.column.id === 'actions' && 'px-1 text-center',
@@ -532,7 +675,7 @@ export function GrantsTable(props: {
           ))}
           {/* The filter strip shares the header's fill and sits under it with
               no rule between, so the two rows read as one thick header. */}
-          <TableRow className="border-b border-ink/30 bg-paper-alt hover:bg-transparent">
+          <TableRow className="border-b border-ink/30 bg-paper-alt hover:bg-transparent max-md:hidden">
             {table.getVisibleLeafColumns().map((column) => (
               <TableHead
                 key={column.id}
@@ -631,8 +774,9 @@ export function GrantsTable(props: {
                       <TableCell
                         key={cell.id}
                         className={cn(
-                          'border-l px-2.5 py-1 first:border-l-0',
+                          'border-l px-2.5 py-1 first:border-l-0 max-md:border-l-0 max-md:py-2 max-md:align-top',
                           numeric && 'text-right',
+                          COLUMN_WIDTHS[cell.column.id],
                           cell.column.id === 'actions' && 'px-1'
                         )}
                       >
@@ -709,7 +853,7 @@ function GrantDetail(props: { grant: GrantRow; sourceName?: string }) {
     ),
   ])
   return (
-    <div className="flex flex-col gap-4 border-l-2 border-brand py-2 pl-4 md:flex-row md:gap-10">
+    <div className="flex flex-col gap-4 border-l-2 border-brand py-2 pl-3 md:flex-row md:gap-10 md:pl-4">
       <div className="min-w-0 flex-1">
         <div className="caps-label mb-1 text-[10px]">Purpose</div>
         <p className="max-w-prose text-sm leading-relaxed whitespace-pre-line">
@@ -721,14 +865,30 @@ function GrantDetail(props: { grant: GrantRow; sourceName?: string }) {
           </p>
         )}
       </div>
-      <dl className="grid shrink-0 grid-cols-2 gap-x-8 gap-y-2.5 self-start text-[13px] md:w-96">
+      <dl className="grid shrink-0 grid-cols-2 gap-x-6 gap-y-2.5 self-start text-[13px] md:w-96 md:gap-x-8">
         {facts.map(([label, value]) => (
           <div key={label} className="min-w-0">
             <dt className="caps-label text-[10px]">{label}</dt>
             <dd className="truncate">{value}</dd>
           </div>
         ))}
+        <div className="lg:hidden">
+          <dt className="caps-label text-[10px]">Wrong?</dt>
+          <dd>
+            <a href={`/suggest?grant=${grant.id}`}>Suggest an edit</a>
+          </dd>
+        </div>
       </dl>
+    </div>
+  )
+}
+
+// One labelled cell of the phone filter grid; the filter trigger fills the rest.
+function MobileFilter(props: { label: string; children: React.ReactNode }) {
+  return (
+    <div className="flex min-w-0 items-center border-b border-rule odd:border-r [&_button]:h-10 [&_button]:justify-start [&_button]:text-left">
+      <span className="caps-label shrink-0 pl-2.5 text-[10px]">{props.label}</span>
+      <div className="min-w-0 flex-1">{props.children}</div>
     </div>
   )
 }

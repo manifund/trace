@@ -62,7 +62,7 @@ export function OrgSearch() {
   }
 
   return (
-    <div ref={wrap} className="relative ml-auto">
+    <div ref={wrap} className="relative">
       <input
         type="search"
         value={query}
@@ -85,14 +85,14 @@ export function OrgSearch() {
           }
         }}
         placeholder="Search orgs"
-        className="w-44 rounded-sm border border-rule bg-paper-alt px-2 py-1 text-sm sm:w-56"
+        className="w-40 rounded-sm border border-rule bg-paper-alt px-2 py-1 text-base sm:w-56 sm:text-sm"
       />
       {open && results.length > 0 && (
-        <ul className="absolute right-0 z-20 mt-1 w-72 rounded-sm border border-rule bg-paper py-1 text-sm">
+        <ul className="absolute right-0 z-20 mt-1 w-72 max-w-[calc(100vw-1.5rem)] rounded-sm border border-rule bg-paper py-1 text-sm">
           {results.map((r, i) => (
             <li key={r.slug}>
               <button
-                className={`block w-full truncate px-3 py-1 text-left ${i === active ? 'bg-paper-alt' : ''}`}
+                className={`block w-full truncate px-3 py-2 text-left sm:py-1 ${i === active ? 'bg-paper-alt' : ''}`}
                 onMouseEnter={() => setActive(i)}
                 onClick={() => go(r.slug)}
               >

@@ -154,7 +154,7 @@ export function OrgIndex(props: {
             </option>
           ))}
         </select>
-        <span className="ml-auto text-ink-muted">
+        <span className="ml-auto text-ink-muted tabular-nums max-sm:ml-0 max-sm:w-full">
           {aggregates.length.toLocaleString()} orgs · {formatMoney(totalUsd)}
         </span>
       </div>
@@ -175,14 +175,14 @@ export function OrgIndex(props: {
               </th>
               {props.side === 'funder' && (
                 <th
-                  className={`gb-num ${sortable}`}
+                  className={`gb-num max-sm:hidden ${sortable}`}
                   onClick={() => toggle('coverage')}
                   title="Share of the total itemized as individual grants; aggregate and anonymous rows excluded"
                 >
                   Coverage{arrow('coverage')}
                 </th>
               )}
-              <th className={`gb-num ${sortable}`} onClick={() => toggle('years')}>
+              <th className={`gb-num max-sm:hidden ${sortable}`} onClick={() => toggle('years')}>
                 Years{arrow('years')}
               </th>
             </tr>
@@ -196,9 +196,11 @@ export function OrgIndex(props: {
                 <td className="gb-num">{row.grantCount.toLocaleString()}</td>
                 <td className="gb-num">{formatMoney(row.totalUsd)}</td>
                 {props.side === 'funder' && (
-                  <td className="gb-num">{formatCoverage(row.coveredUsd, row.totalUsd)}</td>
+                  <td className="gb-num max-sm:hidden">
+                    {formatCoverage(row.coveredUsd, row.totalUsd)}
+                  </td>
                 )}
-                <td className="gb-num whitespace-nowrap">
+                <td className="gb-num whitespace-nowrap max-sm:hidden">
                   {row.firstYear === null
                     ? '—'
                     : row.firstYear === row.lastYear

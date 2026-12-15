@@ -73,7 +73,7 @@ export function OrgGrantTable(props: {
             ) : (
               <th>{props.side === 'made' ? 'Recipient' : 'Funder'}</th>
             )}
-            <th>Via</th>
+            <th className="max-md:hidden">Via</th>
             <th
               className={`gb-num ${sortable}`}
               onClick={() => toggle('amount')}
@@ -81,9 +81,9 @@ export function OrgGrantTable(props: {
             >
               Amount{arrow('amount')}
             </th>
-            <th>Cause</th>
-            <th>Source</th>
-            <th>Purpose</th>
+            <th className="max-lg:hidden">Cause</th>
+            <th className="max-md:hidden">Source</th>
+            <th className="max-sm:hidden">Purpose</th>
           </tr>
         </thead>
         <tbody>
@@ -104,14 +104,16 @@ export function OrgGrantTable(props: {
                     </td>
                     <td>
                       <a href={`/orgs/${grant.recipientSlug}`}>{grant.recipientName}</a>
+                      <PhonePurpose text={grant.description} />
                     </td>
                   </>
                 ) : (
                   <td>
                     <a href={`/orgs/${other.slug}`}>{other.name}</a>
+                    <PhonePurpose text={grant.description} />
                   </td>
                 )}
-                <td>
+                <td className="max-md:hidden">
                   {grant.vias
                     .filter((via) => via.slug !== grant.funderSlug)
                     .map((via, i) => (
@@ -136,13 +138,13 @@ export function OrgGrantTable(props: {
                     </a>
                   )}
                 </td>
-                <td className="max-w-44 text-xs text-ink-muted">
+                <td className="max-w-44 text-xs text-ink-muted max-lg:hidden">
                   {displayCauses(grant.causes).join(', ')}
                 </td>
-                <td className="whitespace-nowrap">
+                <td className="whitespace-nowrap max-md:hidden">
                   {grant.url ? <a href={grant.url}>{grant.sourceId}</a> : grant.sourceId}
                 </td>
-                <td className="max-w-md">
+                <td className="max-w-md min-w-48 max-sm:hidden">
                   <span className="line-clamp-2">{grant.description}</span>
                 </td>
               </tr>
@@ -164,4 +166,10 @@ export function OrgGrantTable(props: {
       )}
     </div>
   )
+}
+
+// Phones drop the Purpose column; it rides under the name instead.
+function PhonePurpose(props: { text: string | null }) {
+  if (!props.text) return null
+  return <span className="mt-0.5 line-clamp-2 text-xs text-ink-muted sm:hidden">{props.text}</span>
 }

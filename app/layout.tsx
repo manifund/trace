@@ -30,16 +30,21 @@ export default function RootLayout(props: { children: React.ReactNode }) {
           stacking context. */}
       <body>
         <TooltipProvider>
-          <div className="isolate mx-auto max-w-7xl px-4 py-5">
-            <header className="mb-5 flex items-baseline gap-6 border-b border-rule pb-2">
+          <div className="isolate mx-auto max-w-7xl px-3 py-3 sm:px-4 sm:py-5">
+            {/* One row from lg up. Below that the nav drops to its own
+                full-width row (scrolling sideways on phones) so the logo and
+                search keep the first. */}
+            <header className="mb-4 flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-rule sm:mb-5 lg:flex-nowrap lg:items-baseline">
               <Link
                 href="/"
-                className="font-display text-lg font-semibold tracking-[0.12em] text-ink! uppercase hover:no-underline!"
+                className="font-display text-lg font-semibold tracking-[0.12em] text-ink! uppercase hover:no-underline! lg:pb-2"
               >
                 Trace
               </Link>
+              <div className="order-2 ml-auto lg:order-3 lg:pb-2">
+                <OrgSearch />
+              </div>
               <NavLinks />
-              <OrgSearch />
             </header>
             {props.children}
           </div>

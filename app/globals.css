@@ -164,3 +164,19 @@
 .gb-table thead th.gb-num {
   text-align: right;
 }
+
+/* Sideways-scrolling strips (the nav on phones) without a visible bar. */
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (max-width: 639px) {
+  .gb-table thead th,
+  .gb-table tbody td {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+}

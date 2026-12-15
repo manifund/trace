@@ -17,7 +17,7 @@ const LINKS = [
 export function NavLinks() {
   const pathname = usePathname()
   return (
-    <nav className="flex gap-5">
+    <nav className="no-scrollbar order-3 -mx-3 -mb-px flex w-[calc(100%+1.5rem)] gap-5 overflow-x-auto px-3 max-sm:mask-r-from-85% sm:mx-0 sm:w-full sm:px-0 lg:order-2 lg:w-auto lg:overflow-visible">
       {LINKS.map(([href, label]) => {
         const active = href === '/' ? pathname === '/' : pathname.startsWith(href)
         return (
@@ -25,7 +25,7 @@ export function NavLinks() {
             key={href}
             href={href}
             className={cn(
-              'caps-label pb-2 -mb-2.5 border-b-2 hover:no-underline!',
+              'caps-label shrink-0 border-b-2 pt-1 pb-2 hover:no-underline! lg:pt-0',
               active ? 'border-brand text-brand!' : 'border-transparent hover:text-ink!'
             )}
           >

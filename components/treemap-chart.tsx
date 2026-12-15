@@ -3,17 +3,16 @@
 // Wireframe 2a: area is dollars, nested two levels deep. Click a block to
 // zoom into it; click a block inside to open that org.
 //
-// Everything is laid out in one 1000x560 coordinate space and emitted as
-// percentages, so the whole map scales with the page instead of drifting
-// against fixed pixel sizes.
-import { useMemo, useRef, useState } from 'react'
+// Everything is laid out in one coordinate space and emitted as percentages,
+// so the whole map scales with the page. The space tracks the container's
+// real pixel size (1000x560 until measured), so the label thresholds below
+// are true pixels; narrow screens get a taller map instead of a sliver.
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { fmtCompact, SERIES, SERIES_OTHER } from '@/components/charts'
 import { squarify } from '@/utils/flow'
 import type { Rect, TreeBranch, TreeLeaf } from '@/utils/flow'
 
-const W = 1000
-const H = 560
 const HEADER = 22
 const INSET = 3
 
@@ -36,6 +35,19 @@ export function TreemapChart(props: { branches: TreeBranch[]; total: number }) {
   const [zoom, setZoom] = useState<string | null>(null)
   const [tip, setTip] = useState<{ x: number; y: number; lines: string[] } | null>(null)
   const wrap = useRef<HTMLDivElement>(null)
+  // The shape comes from CSS (aspect classes on the map), so first paint is
+  // already right; this just learns the size it ended up.
+  const [{ W, H }, setSize] = useState({ W: 1000, H: 560 })
+  useEffect(() => {
+    const el = wrap.current
+    if (!el) return
+    const observer = new ResizeObserver(([entry]) => {
+      const { width, height } = entry.contentRect
+      if (width > 0 && height > 0) setSize({ W: Math.round(width), H: Math.round(height) })
+    })
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [])
 
   const zoomed = zoom ? props.branches.find((branch) => branch.key === zoom) : undefined
   const colorOf = useMemo(() => {
@@ -48,7 +60,7 @@ export function TreemapChart(props: { branches: TreeBranch[]; total: number }) {
 
   const blocks = useMemo(
     () => squarify(props.branches, { x: 0, y: 0, w: W, h: H }),
-    [props.branches]
+    [props.branches, W, H]
   )
 
   const point = (event: React.MouseEvent, lines: string[]) => {
@@ -134,8 +146,8 @@ export function TreemapChart(props: { branches: TreeBranch[]; total: number }) {
       </div>
       <div
         ref={wrap}
-        className="relative w-full border border-rule"
-        style={{ aspectRatio: `${W} / ${H}`, background: 'var(--paper)' }}
+        className="relative aspect-[4/5] w-full border border-rule sm:aspect-[10/7] lg:aspect-[1000/560]"
+        style={{ background: 'var(--paper)' }}
         onMouseLeave={() => setTip(null)}
       >
         {zoomed
@@ -185,7 +197,7 @@ export function TreemapChart(props: { branches: TreeBranch[]; total: number }) {
         {tip && (
           <div
             className="pointer-events-none absolute z-10 max-w-xs rounded border border-rule bg-paper px-2 py-1 text-xs"
-            style={{ left: Math.min(tip.x + 12, 700), top: tip.y - 8 }}
+            style={{ left: Math.max(0, Math.min(tip.x + 12, W - 240)), top: tip.y - 8 }}
           >
             {tip.lines.map((line, i) => (
               <div key={line + i} className={i === 0 ? 'font-semibold' : 'text-ink-muted'}>
