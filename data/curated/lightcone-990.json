@@ -1,5 +1,5 @@
 {
-  "_comment": "Grants disclosed in the Lightcone Foundation's Form 990 filings (EIN 92-0636259), read from the IRS e-file XML in the Giving Tuesday data lake; 2024 figures supplied by Caroline (that filing is not yet mirrored). Donor-advised-fund grants are recorded as reaching Various Recipients via the Silicon Valley Community Foundation.",
+  "_comment": "Grants disclosed in the Lightcone Foundation's Form 990 filings (EIN 92-0636259), read from the IRS e-file XML in the Giving Tuesday data lake; the 2024 filing (not yet mirrored there) was read from the IRS batch zip, copy in data/irs-990/, and matches the figures Caroline supplied earlier. Donor-advised-fund grants are recorded as reaching Various Recipients via the Silicon Valley Community Foundation.",
   "grants": [
     {
       "recipient": "Various Recipients",
@@ -69,7 +69,7 @@
       "amount": 21050000,
       "currency": "USD",
       "date": "2024",
-      "description": "Grant reported in Lightcone Foundation’s 2024 Form 990",
+      "description": "Charitable work in support of the Future of Life Foundation",
       "program": "Form 990 (2024)",
       "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/920636259/202631259349302628/full"
     },
@@ -90,7 +90,7 @@
       "amount": 4158000,
       "currency": "USD",
       "date": "2024",
-      "description": "Grant reported in Lightcone Foundation’s 2024 Form 990",
+      "description": "Charitable work in support of the Future of Life Foundation",
       "program": "Form 990 (2024)",
       "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/920636259/202631259349302628/full"
     },
@@ -100,7 +100,7 @@
       "amount": 125000,
       "currency": "USD",
       "date": "2024",
-      "description": "Grant reported in Lightcone Foundation’s 2024 Form 990",
+      "description": "Charitable work in support of the Future of Life Foundation",
       "program": "Form 990 (2024)",
       "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/920636259/202631259349302628/full"
     }

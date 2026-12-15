@@ -2527,14 +2527,14 @@
     {
       "recipient": "Tarbell Center for AI Journalism",
       "funder": "The Casey & Family Foundation",
-      "amount": 316228,
+      "amount": 153728,
       "currency": "USD",
-      "date": null,
-      "datePrecision": null,
-      "description": "Named on Tarbell Center's list of supporters (2025, 2026)",
+      "date": "2026",
+      "datePrecision": "year",
+      "description": "Named on Tarbell Center's list of supporters (2025, 2026); the 2026 portion",
       "sourceUrl": "https://www.tarbellcenter.org/about",
       "amountEstimated": true,
-      "estimateNote": "The source reports lifetime giving in the $100k–$1M tier; recorded at the geometric mean."
+      "estimateNote": "The source reports lifetime giving in the $100k–$1M tier, estimated at the geometric mean ($316,228); the $162,500 2025 grant in the foundation's Form 990, recorded individually in this database, is subtracted."
     },
     {
       "recipient": "Tarbell Center for AI Journalism",

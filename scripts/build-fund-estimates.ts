@@ -369,7 +369,7 @@ async function main() {
       slug: 'lightcone-foundation',
       name: 'Lightcone Foundation',
       url: 'https://projects.propublica.org/nonprofits/organizations/920636259',
-      paid: { '2022': 10_000_000, '2023': 12_150_000 },
+      paid: { '2022': 10_000_000, '2023': 12_150_000, '2024': 33_833_000 },
     },
   ]
   for (const filer of FILINGS) {

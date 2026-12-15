@@ -11,6 +11,7 @@
 //   Schedule I Part III and Schedule F (grants to individuals / foreign orgs,
 //   which the form reports by region only) — the latter land on Various
 //   Recipients / Various Individuals so the dollars still count.
+import { existsSync, readFileSync } from 'node:fs'
 import { classifyCauses } from './lib/causes'
 import { runIngest, type SourceRecordInput } from './lib/ingest'
 
@@ -44,7 +45,7 @@ const FILERS: Filer[] = [
       '202301329349100225',
       '202401359349102510',
       '202501359349101480',
-      // 2025 tax year (object 202621349349102937) not yet in the data lake
+      '202621349349102937', // 2025, local copy in data/irs-990
     ],
   },
   {
@@ -61,7 +62,7 @@ const FILERS: Filer[] = [
       '202221539349100322',
       '202321359349100212',
       '202421359349100427',
-      // 2025 tax year (object 202631319349100533) not yet in the data lake
+      '202631319349100533', // 2025, local copy in data/irs-990
     ],
   },
   {
@@ -277,13 +278,24 @@ function describe(row: Row): string | null {
   return parts.join(' — ') || null
 }
 
+// A filing the data lake has not mirrored yet can be checked in under
+// data/irs-990/, taken from the IRS's own batch zip
+// (apps.irs.gov/pub/epostcard/990/xml/<year>/<XML_BATCH_ID>.zip; the
+// batch id is in that year's index_<year>.csv). Those zips use Deflate64,
+// which most unzip tools cannot read. A local copy wins over the data lake.
+async function loadXml(objectId: string): Promise<string> {
+  const local = `data/irs-990/${objectId}_public.xml`
+  if (existsSync(local)) return readFileSync(local, 'utf8')
+  const res = await fetch(`${XML_BASE}/${objectId}_public.xml`)
+  if (!res.ok) throw new Error(`${objectId}: HTTP ${res.status}`)
+  return res.text()
+}
+
 async function main() {
   const records: SourceRecordInput[] = []
   for (const filer of FILERS) {
     for (const objectId of filer.objectIds) {
-      const res = await fetch(`${XML_BASE}/${objectId}_public.xml`)
-      if (!res.ok) throw new Error(`${objectId}: HTTP ${res.status}`)
-      const xml = await res.text()
+      const xml = await loadXml(objectId)
       if (!xml.includes('<Return')) throw new Error(`${objectId}: not an e-file XML`)
       const returnType = tag(xml, 'ReturnTypeCd')
       if (returnType !== filer.form) {
