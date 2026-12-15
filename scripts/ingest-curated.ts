@@ -31,7 +31,7 @@ type CuratedRow = {
   key?: string | null
 }
 
-type CuratedSource = {
+export type CuratedSource = {
   sourceId: string
   file: string
   defaultFunder: string
@@ -122,13 +122,6 @@ const SOURCES: CuratedSource[] = [
     programCauses: () => null,
   },
   {
-    sourceId: 'fli_990',
-    file: 'fli-990.json',
-    defaultFunder: 'Future of Life Institute',
-    funderType: 'organization',
-    programCauses: () => ['ai-safety'],
-  },
-  {
     // Rows carry explicit causes (unknowns fall to the keyword classifier) and
     // keys from Lightcone's recipient ids, since amounts are lower bounds that
     // can move when another evaluator's order is made public.
@@ -137,13 +130,6 @@ const SOURCES: CuratedSource[] = [
     // A funding platform, not the funder: rows name Lightcone Commons as via.
     defaultFunder: 'Unknown Donors',
     funderType: 'organization',
-  },
-  {
-    sourceId: 'lightcone_990',
-    file: 'lightcone-990.json',
-    defaultFunder: 'Lightcone Foundation',
-    funderType: 'foundation',
-    programCauses: () => null,
   },
   {
     sourceId: 'macroscopic',
@@ -243,7 +229,10 @@ function parseDate(row: CuratedRow): {
   return year ? { date: `${year}-01-01`, precision: 'year' } : { date: null, precision: null }
 }
 
-async function ingestSource(source: CuratedSource) {
+// Builds source records from one curated file. Also used by ingest-990.ts,
+// which folds the hand-read Form 990 files (fli-990.json, lightcone-990.json)
+// into the irs_990 source.
+export async function curatedRecords(source: CuratedSource): Promise<SourceRecordInput[]> {
   const file = JSON.parse(readFileSync(`data/curated/${source.file}`, 'utf8')) as {
     grants: CuratedRow[]
   }
@@ -295,11 +284,14 @@ async function ingestSource(source: CuratedSource) {
       },
     })
   }
-  await runIngest(source.sourceId, records)
+  return records
 }
 
-const only = process.argv[2]
-for (const source of SOURCES) {
-  if (only && source.sourceId !== only) continue
-  await ingestSource(source)
+// Only when run directly, not when ingest-990.ts imports curatedRecords.
+if (process.argv[1]?.endsWith('ingest-curated.ts')) {
+  const only = process.argv[2]
+  for (const source of SOURCES) {
+    if (only && source.sourceId !== only) continue
+    await runIngest(source.sourceId, await curatedRecords(source))
+  }
 }

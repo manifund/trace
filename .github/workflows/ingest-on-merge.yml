@@ -56,6 +56,11 @@ jobs:
                 uk-aisi.json) S=uk_aisi ;;
                 macroscopic.json) S=macroscopic ;;
                 fund-estimates.json) S=fund_estimates ;;
+                # Hand-read Form 990s are part of the irs_990 source.
+                fli-990.json | lightcone-990.json)
+                  bun run scripts/ingest-990.ts 2>&1 | tail -2
+                  continue
+                  ;;
                 *) continue ;;
               esac
               bun run scripts/ingest-curated.ts "$S" --force 2>&1 | tail -2

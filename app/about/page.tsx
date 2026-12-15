@@ -1,3 +1,4 @@
+import { SourcesTable } from '@/components/sources-table'
 import { listSources } from '@/db/grant'
 
 export const revalidate = 600
@@ -32,24 +33,7 @@ export default async function Page() {
       </p>
       <h1 className="mb-4 font-display text-2xl font-bold">Sources</h1>
       <div className="overflow-x-auto">
-        <table className="gb-table">
-          <thead>
-            <tr>
-              <th>Source</th>
-              <th>Last updated</th>
-            </tr>
-          </thead>
-          <tbody>
-            {sources.map((source) => (
-              <tr key={source.id}>
-                <td>{source.url ? <a href={source.url}>{source.name}</a> : source.name}</td>
-                <td className="whitespace-nowrap">
-                  {source.last_ingested_at ? source.last_ingested_at.slice(0, 10) : 'planned'}
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+        <SourcesTable sources={sources} />
       </div>
     </div>
   )

@@ -13,6 +13,7 @@
 //   Recipients / Various Individuals so the dollars still count.
 import { existsSync, readFileSync } from 'node:fs'
 import { classifyCauses } from './lib/causes'
+import { curatedRecords, type CuratedSource } from './ingest-curated'
 import { runIngest, type SourceRecordInput } from './lib/ingest'
 
 const XML_BASE = 'https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles'
@@ -319,6 +320,29 @@ async function loadXml(objectId: string): Promise<string> {
   return res.text()
 }
 
+const HAND_READ: [string, CuratedSource][] = [
+  [
+    'fli',
+    {
+      sourceId: 'irs_990',
+      file: 'fli-990.json',
+      defaultFunder: 'Future of Life Institute',
+      funderType: 'organization',
+      programCauses: () => ['ai-safety'],
+    },
+  ],
+  [
+    'lightcone',
+    {
+      sourceId: 'irs_990',
+      file: 'lightcone-990.json',
+      defaultFunder: 'Lightcone Foundation',
+      funderType: 'foundation',
+      programCauses: () => null,
+    },
+  ],
+]
+
 async function main() {
   const records: SourceRecordInput[] = []
   for (const filer of FILERS) {
@@ -365,6 +389,13 @@ async function main() {
           },
         })
       }
+    }
+  }
+  // Filings read by hand, kept as curated rows: FLI's (it reports donors and
+  // grants the parser above does not handle) and the Lightcone Foundation's.
+  for (const [prefix, source] of HAND_READ) {
+    for (const record of await curatedRecords(source)) {
+      records.push({ ...record, key: `${prefix}:${record.key}` })
     }
   }
   await runIngest('irs_990', records, { tombstone: true })
