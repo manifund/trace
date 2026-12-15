@@ -66,7 +66,38 @@ jobs:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
           prompt: Follow the instructions in .github/prompts/monthly-refresh.md
-          claude_args: '--allowedTools "Bash,Read,Edit,Write,Glob,Grep,WebFetch,WebSearch"'
+          claude_args: '--model claude-opus-5-5 --allowedTools "Bash,Read,Edit,Write,Glob,Grep,WebFetch,WebSearch"'
+      # Its own step so it cannot be crowded out by the other sources: every
+      # sourceUrl in org-reported.json is checked every month.
+      - name: List recipient-disclosure pages
+        run: |
+          python3 -c "import json; print('\n'.join(sorted({g['sourceUrl'] for g in json.load(open('data/curated/org-reported.json'))['grants'] if g.get('sourceUrl')})))" > /tmp/org-reported-urls.txt
+          wc -l < /tmp/org-reported-urls.txt
+      - name: Agent pass over recipient disclosures
+        uses: anthropics/claude-code-action@v1
+        continue-on-error: true
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: Follow the instructions in .github/prompts/org-reported-refresh.md
+          claude_args: '--model claude-opus-5-5 --max-turns 400 --allowedTools "Bash,Read,Edit,Write,Glob,Grep,WebFetch,WebSearch"'
+      - name: Check recipient-disclosure coverage
+        run: |
+          touch /tmp/org-reported-checked.txt /tmp/org-reported-summary.md
+          cut -f1 /tmp/org-reported-checked.txt | LC_ALL=C sort -u > /tmp/checked-urls.txt
+          LC_ALL=C comm -23 /tmp/org-reported-urls.txt /tmp/checked-urls.txt > /tmp/unchecked-urls.txt
+          {
+            echo
+            cat /tmp/org-reported-summary.md
+            echo
+            echo "### Recipient-disclosure pages ($(wc -l < /tmp/checked-urls.txt) of $(wc -l < /tmp/org-reported-urls.txt) checked)"
+            echo
+            echo '| Page | Outcome |'
+            echo '|---|---|'
+            awk -F'\t' '{print "| " $1 " | " $2 " |"}' /tmp/org-reported-checked.txt
+            awk '{print "| " $0 " | **not checked** |"}' /tmp/unchecked-urls.txt
+          } > /tmp/org-reported-section.md
+          cat /tmp/org-reported-section.md >> "$GITHUB_STEP_SUMMARY"
       - name: Open pull request
         env:
           GH_TOKEN: ${{ github.token }}
@@ -89,6 +120,7 @@ jobs:
               echo '```'
             } > /tmp/refresh-summary.md
           fi
+          cat /tmp/org-reported-section.md >> /tmp/refresh-summary.md
           { echo; echo '---'; echo 'Merging this PR is the approval: ingest-on-merge will load the new rows into the database.'; } >> /tmp/refresh-summary.md
           if ! gh pr create --title "Monthly source refresh $(date +%Y-%m)" \
             --body-file /tmp/refresh-summary.md --base main --head "$BRANCH"; then
