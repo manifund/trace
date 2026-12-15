@@ -1,0 +1,60 @@
+{
+  "_comment": "Vael Gates's commentary on each organization in \"AI safety grassroots work needs funding and volunteers\" (EA Forum, 25 Nov 2026, https://forum.effectivealtruism.org/posts/d8daeGivrxrvqzJQa). The Forum post holds only the introduction; the roundup itself is in the linked Google Doc, cited here. Only Vael's own lines are excerpted, verbatim; the organization summaries around them were mostly written by the organizations and are not reviews. Orgs without a Vael comment (PauseAI US, Sapiens First, Torchbearer Community) and the unnamed conservative organization are left out; Vael's two ControlAI comments (US and outside the US) are one review.",
+  "id": "vaelgates-grassroots-2026",
+  "reviewer": "Vael Gates",
+  "reviewerUrl": "https://forum.effectivealtruism.org/users/vael-gates",
+  "sourceUrl": "https://docs.google.com/document/d/1LqaWCbiJnekKmgJCeSkI3ZYP1d0OXK8ArhRWqbsOv1g/edit?tab=t.0",
+  "reviewedAt": "2026-11-25",
+  "venue": "EA Forum",
+  "createOrgs": true,
+  "reviews": [
+    {
+      "org": "Humans in Control",
+      "review": "CoI: I founded Humans in Control, and remain on the board though no longer work there (I passed off to stronger leadership in August). Experienced team, bipartisan, clear loss of control focus. My first recommendation for an uncontentious grassroots organization to fund."
+    },
+    {
+      "org": "Irreplaceable",
+      "review": "Progressive AI safety grassroots organization, endorsed by many folks! Recommend supporting if it’s a good fit."
+    },
+    {
+      "org": "Firewall",
+      "review": "Strong track record in comms and advocacy (lots of people in a short amount of time), willing and able to very quickly mobilize for important policy fights. They don’t take employee money, so strong funding need. Would definitely like to support them."
+    },
+    {
+      "org": "Eko",
+      "review": "Very established digital organization with enormous digital lists worldwide, has a strong AI safety interest, has been working with FLI on AI safety work. Recommend donations to their AI safety work if it’s needed."
+    },
+    {
+      "org": "Stop the AI Race",
+      "review": "Michaël Trazzi does an excellent job running protests. Strong coalition builder, would love if were fully supported."
+    },
+    {
+      "org": "ControlAI",
+      "review": "I feel often underrated in the AI safety space – impressive and continued grassroots impact, comms track record, messaging focus and policy involvement.\n\nPeople especially appreciate ControlAI’s work in the UK."
+    },
+    {
+      "org": "AI Safety Awareness Project",
+      "review": "AISAP reaches a variety of communities that other groups don’t reach, and is impressively collaborative with other groups in the space in a way that feels like a force multiplier. Highly recommend if looking for uncontentious good donations."
+    },
+    {
+      "org": "American Shield",
+      "review": "Lauren Daugherty has been in the space for more than a year; she and Heather Fazio lead American Shield in Texas efforts, and lean right-of-center. Recommend supporting their efforts!"
+    },
+    {
+      "org": "People for a Pause",
+      "review": "Mirror of PauseAI Global for the US; would love to get them started."
+    },
+    {
+      "org": "Massachusetts AI Action Network",
+      "review": "Don’t know much about them, but have heard good things about their work in Massachusetts!"
+    },
+    {
+      "org": "PauseAI UK",
+      "review": "Top recommendation for UK folks; well-endorsed by UK folks I know!"
+    },
+    {
+      "org": "PauseAI Global",
+      "review": "My top recommendation for international folks."
+    }
+  ]
+}
