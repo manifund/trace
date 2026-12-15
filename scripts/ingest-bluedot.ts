@@ -122,7 +122,9 @@ async function rapidRecord(row: RapidGrantee): Promise<SourceRecordInput> {
       datePrecision: date ? 'month' : null,
       description: row.projectTitle?.trim() || null,
       round: 'Rapid Grants',
-      url: row.link || 'https://bluedot.org/grants/rapid',
+      // Always BlueDot's own page: `link` is the grantee's project or
+      // personal site, not a source for the grant.
+      url: 'https://bluedot.org/grants/rapid',
       causeSlugs: classifyCauses({ text: `${row.granteeName} ${row.projectTitle ?? ''}` }),
     },
   }

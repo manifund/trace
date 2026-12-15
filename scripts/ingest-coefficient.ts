@@ -28,9 +28,10 @@ type SnapshotGrant = {
   slug: string | null
 }
 
-// The per-grant pages died in the Nov 2025 rebrand; link the grant's fund
-// page instead. Sub-programs map to their parent fund; legacy Open Phil areas
-// with no current fund fall back to the funds index.
+// Each grant links to its own page, coefficientgiving.org/grants/<slug>/ (the
+// address the Algolia index gives for it). A grant without a slug links its
+// fund page instead: sub-programs map to their parent fund, and legacy Open
+// Phil areas with no current fund fall back to the funds index.
 const FUND_PAGES: Record<string, string> = {
   'Navigating Transformative AI': 'navigating-transformative-ai',
   'Farm Animal Welfare': 'farm-animal-welfare',
@@ -132,7 +133,9 @@ async function main() {
         datePrecision: date ? 'month' : null,
         description: grant.title || null,
         round: grant.areas[0] ?? null,
-        url: fundUrl(grant.areas),
+        url: grant.slug
+          ? `https://coefficientgiving.org/grants/${grant.slug}/`
+          : fundUrl(grant.areas),
         causeSlugs: classifyCauses({
           labels: grant.areas,
           text: `${recipient} ${grant.title ?? ''} ${grant.areas.join(' ')}`,
