@@ -673,6 +673,28 @@
       "sourceUrl": "https://futureoflife.org/grant-program/phd-fellowships/"
     },
     {
+      "recipient": "Lisa Thiergart",
+      "funder": "Future of Life Institute",
+      "amount": null,
+      "currency": "USD",
+      "date": "2026",
+      "datePrecision": "year",
+      "description": "PhD Fellow, Class of 2026 \u2014 University of Oxford. Per-fellow total not published.",
+      "program": "Vitalik Buterin PhD Fellowship",
+      "sourceUrl": "https://futureoflife.org/grant-program/phd-fellowships/"
+    },
+    {
+      "recipient": "Joie Zhang",
+      "funder": "Future of Life Institute",
+      "amount": null,
+      "currency": "USD",
+      "date": "2026",
+      "datePrecision": "year",
+      "description": "PhD Fellow, newest cohort (class year and institution not listed on FLI page; profile says she graduated Princeton in May 2026). Per-fellow total not published.",
+      "program": "Vitalik Buterin PhD Fellowship",
+      "sourceUrl": "https://futureoflife.org/grant-program/phd-fellowships/"
+    },
+    {
       "recipient": "Nisan Stiennon",
       "funder": "Future of Life Institute",
       "amount": null,
@@ -746,6 +768,28 @@
       "date": "2025",
       "datePrecision": "year",
       "description": "US-China AI Governance PhD Fellow, Class of 2025 \u2014 University of Oxford. Per-fellow total not published.",
+      "program": "US-China AI Governance PhD Fellowship",
+      "sourceUrl": "https://futureoflife.org/grant-program/us-china-ai-governance-phd-fellowship/"
+    },
+    {
+      "recipient": "Kristy Loke",
+      "funder": "Future of Life Institute",
+      "amount": null,
+      "currency": "USD",
+      "date": "2026",
+      "datePrecision": "year",
+      "description": "US-China AI Governance PhD Fellow, Class of 2026 \u2014 King's College London. Per-fellow total not published.",
+      "program": "US-China AI Governance PhD Fellowship",
+      "sourceUrl": "https://futureoflife.org/grant-program/us-china-ai-governance-phd-fellowship/"
+    },
+    {
+      "recipient": "Oskar Galeev",
+      "funder": "Future of Life Institute",
+      "amount": null,
+      "currency": "USD",
+      "date": "2026",
+      "datePrecision": "year",
+      "description": "US-China AI Governance PhD Fellow, Class of 2026 \u2014 Johns Hopkins University. Per-fellow total not published.",
       "program": "US-China AI Governance PhD Fellowship",
       "sourceUrl": "https://futureoflife.org/grant-program/us-china-ai-governance-phd-fellowship/"
     },
