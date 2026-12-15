@@ -47,8 +47,19 @@ conventions exactly.
   program pages.
 - **Foresight Institute** (`foresight.json`): foresight.org AI safety
   grants (their WordPress REST API at foresight.org/wp-json is pollable).
-- **Recipient disclosures** (`org-reported.json`): transparency/funders
-  pages of the recipient orgs already present in the file. STRICT RULE:
+- **Recipient disclosures** (`org-reported.json`): check **every** distinct
+  `sourceUrl` in the file, every month — do not sample or skip any. List them
+  with
+  `python3 -c "import json; print('\n'.join(sorted({g['sourceUrl'] for g in json.load(open('data/curated/org-reported.json'))['grants'] if g.get('sourceUrl')})))"`
+  and fetch each one. Living pages (funders/transparency/about pages, donor
+  lists, top-contributor lists) are checked for new donors. Fixed documents
+  (a dated blog post, a single year's annual report or Form 990) won't
+  change, so for those check whether the same org has published a newer
+  edition (next year's annual report, a later 990, a follow-up funding post)
+  and extract that. If a URL fails to load, say so in the summary rather than
+  dropping it. The summary's section for this source must list every URL
+  with its outcome (new rows, nothing new, newer edition found, or failed).
+  STRICT RULE:
   only add a row if the (funder, recipient) pair has no grant in the
   database — check with the public API, e.g.
   `https://trace.manifund.org/api/v0/grants?funder=<slug>&recipient=<slug>`
