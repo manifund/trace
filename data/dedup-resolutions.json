@@ -1,6 +1,7 @@
 {
   "_comment": "Human dedup decisions, keyed by the two grants' provenance keys sorted alphabetically and joined with ' || ' (each key is 'source_id:source_record_key'). Value: 'merged' or 'distinct'. Populated while reviewing `bun run dedup` output; survives full DB rebuilds.",
   "resolutions": {
+    "irs_990:laidir:8588f888934e011428661f119c89c5de87227f49acfa09c82f9921130cbd9ea0 || org_reported:0160cf02989082b7bbf89dd4fafb22b1738d4da4972f8667f204d7cabfaadd73": "merged",
     "org_reported:59048eb74a75d401001a94c469b32902ded764c6fcf1ef6dfd63bfbd15baa8f8 || sentinel_bio:epoch-ai": "merged",
     "org_reported:882e9e6eeaff07818173be998f3151bc81601d9e8f7d71b0c2220547e0fb29af || sentinel_bio:epoch-ai-2": "merged",
     "clr_fund:2018:d5d6fcf3f0d3f912bd6cc90f || vipul_donations:e688c704d7d94bf6e293acda209c3c25fd5da0096e06960144857064b1d1d579": "merged",

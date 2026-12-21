@@ -341,6 +341,15 @@ const HAND_READ: [string, CuratedSource][] = [
       programCauses: () => null,
     },
   ],
+  [
+    'laidir',
+    {
+      sourceId: 'irs_990',
+      file: 'laidir-990.json',
+      defaultFunder: 'Laidir Foundation',
+      funderType: 'foundation',
+    },
+  ],
 ]
 
 async function main() {
@@ -392,7 +401,8 @@ async function main() {
     }
   }
   // Filings read by hand, kept as curated rows: FLI's (it reports donors and
-  // grants the parser above does not handle) and the Lightcone Foundation's.
+  // grants the parser above does not handle), the Lightcone Foundation's and the
+  // Laidir Foundation's (bundled and fiscally sponsored grants).
   for (const [prefix, source] of HAND_READ) {
     for (const record of await curatedRecords(source)) {
       records.push({ ...record, key: `${prefix}:${record.key}` })

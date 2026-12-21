@@ -1,0 +1,1638 @@
+{
+  "_comment": "Grants paid per the Laidir Foundation's Form 990-PF filings (EIN 47-2519767), read by hand from the IRS e-file XML in the Giving Tuesday data lake. Every e-filed year, 2016-2025; each year sums to the filing's total. Lines that bundle several purposes are split using the amounts the form gives, and grants the form says are for a project at a sponsor or regrantor name that project as recipient. Left out: Matchwell LLC pass-through contributions on Schedule K-1 (2018 $3,662, 2019 $9,769, 2020 $7,393), whose recipients are not named, and the 2015 return ($50,000 paid), which has no e-file XML.",
+  "grants": [
+    {
+      "recipient": "Sightline Institute",
+      "funder": "Laidir Foundation",
+      "amount": 210957,
+      "currency": "USD",
+      "date": "2016",
+      "description": "Housing and urbanism program",
+      "program": "Form 990-PF (2016)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/201743179349100719/full",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "Centre for Effective Altruism",
+      "funder": "Laidir Foundation",
+      "amount": 200000,
+      "currency": "USD",
+      "date": "2016",
+      "description": "To further the mission of the Centre for Effective Altruism",
+      "program": "Form 990-PF (2016)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/201743179349100719/full",
+      "causes": [
+        "ea-infrastructure"
+      ]
+    },
+    {
+      "recipient": "Innovations for Poverty Action",
+      "funder": "Laidir Foundation",
+      "amount": 90000,
+      "currency": "USD",
+      "date": "2016",
+      "description": "To further the mission of Innovations for Poverty Action",
+      "program": "Form 990-PF (2016)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/201743179349100719/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Centre for Effective Altruism",
+      "funder": "Laidir Foundation",
+      "amount": 700000,
+      "currency": "USD",
+      "date": "2017",
+      "description": "To further the mission of the Centre for Effective Altruism",
+      "program": "Form 990-PF (2017)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/201843099349100544/full",
+      "causes": [
+        "ea-infrastructure"
+      ]
+    },
+    {
+      "recipient": "Sightline Institute",
+      "funder": "Laidir Foundation",
+      "amount": 625000,
+      "currency": "USD",
+      "date": "2017",
+      "description": "Housing and urbanism program",
+      "program": "Form 990-PF (2017)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/201843099349100544/full",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "Sightline Institute",
+      "funder": "Laidir Foundation",
+      "amount": 452000,
+      "currency": "USD",
+      "date": "2018",
+      "description": "Housing and urbanism program",
+      "program": "Form 990-PF (2018)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/201923169349100522/full",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "Innovations for Poverty Action",
+      "funder": "Laidir Foundation",
+      "amount": 450000,
+      "currency": "USD",
+      "date": "2018",
+      "description": "To further IPA's mission to discover and promote effective solutions to global poverty problems",
+      "program": "Form 990-PF (2018)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/201923169349100522/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "80,000 Hours",
+      "funder": "Laidir Foundation",
+      "amount": 400000,
+      "currency": "USD",
+      "date": "2018",
+      "description": "To further the mission of 80,000 Hours to solve the most pressing skill bottlenecks",
+      "program": "Form 990-PF (2018)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/201923169349100522/full",
+      "causes": [
+        "ea-infrastructure"
+      ]
+    },
+    {
+      "recipient": "Development Media International",
+      "funder": "Laidir Foundation",
+      "amount": 175000,
+      "currency": "USD",
+      "date": "2018",
+      "description": "To further the mission of GiveWell to support effective altruism",
+      "program": "Form 990-PF (2018)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/201923169349100522/full",
+      "causes": [
+        "global-health-development"
+      ],
+      "via": "GiveWell"
+    },
+    {
+      "recipient": "The Good Food Institute",
+      "funder": "Laidir Foundation",
+      "amount": 150000,
+      "currency": "USD",
+      "date": "2018",
+      "description": "To further the mission of the Good Food Institute to create a more sustainable and humane world",
+      "program": "Form 990-PF (2018)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/201923169349100522/full",
+      "causes": [
+        "animal-welfare"
+      ]
+    },
+    {
+      "recipient": "Village Enterprise",
+      "funder": "Laidir Foundation",
+      "amount": 100000,
+      "currency": "USD",
+      "date": "2018",
+      "description": "Tools and resources for East African women and men to start sustainable small businesses",
+      "program": "Form 990-PF (2018)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/201923169349100522/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "GiveWell",
+      "funder": "Laidir Foundation",
+      "amount": 100000,
+      "currency": "USD",
+      "date": "2018",
+      "description": "To further the mission of GiveWell to support effective altruism",
+      "program": "Form 990-PF (2018)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/201923169349100522/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Sightline Institute",
+      "funder": "Laidir Foundation",
+      "amount": 475000,
+      "currency": "USD",
+      "date": "2019",
+      "description": "Housing and urbanism program",
+      "program": "Form 990-PF (2019)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202013199349100901/full",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "Innovations for Poverty Action",
+      "funder": "Laidir Foundation",
+      "amount": 350000,
+      "currency": "USD",
+      "date": "2019",
+      "description": "To further IPA's mission to discover and promote effective solutions to global poverty problems",
+      "program": "Form 990-PF (2019)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202013199349100901/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "80,000 Hours",
+      "funder": "Laidir Foundation",
+      "amount": 300000,
+      "currency": "USD",
+      "date": "2019",
+      "description": "To further the mission of 80,000 Hours to solve the most pressing skill bottlenecks",
+      "program": "Form 990-PF (2019)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202013199349100901/full",
+      "causes": [
+        "ea-infrastructure"
+      ]
+    },
+    {
+      "recipient": "Development Media International",
+      "funder": "Laidir Foundation",
+      "amount": 200000,
+      "currency": "USD",
+      "date": "2019",
+      "description": "To improve lives in low-income countries",
+      "program": "Form 990-PF (2019)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202013199349100901/full",
+      "causes": [
+        "global-health-development"
+      ],
+      "via": "The Life You Can Save"
+    },
+    {
+      "recipient": "Forethought Foundation",
+      "funder": "Laidir Foundation",
+      "amount": 200000,
+      "currency": "USD",
+      "date": "2019",
+      "description": "To promote academic work addressing scarce resources",
+      "program": "Form 990-PF (2019)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202013199349100901/full",
+      "causes": [
+        "ea-infrastructure"
+      ]
+    },
+    {
+      "recipient": "The Good Food Institute",
+      "funder": "Laidir Foundation",
+      "amount": 125000,
+      "currency": "USD",
+      "date": "2019",
+      "description": "To further the mission of the Good Food Institute to create a more sustainable and humane world",
+      "program": "Form 990-PF (2019)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202013199349100901/full",
+      "causes": [
+        "animal-welfare"
+      ]
+    },
+    {
+      "recipient": "Village Enterprise",
+      "funder": "Laidir Foundation",
+      "amount": 100000,
+      "currency": "USD",
+      "date": "2019",
+      "description": "Tools and resources for East African women and men to start sustainable small businesses",
+      "program": "Form 990-PF (2019)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202013199349100901/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "GiveWell",
+      "funder": "Laidir Foundation",
+      "amount": 100000,
+      "currency": "USD",
+      "date": "2019",
+      "description": "To further the mission of GiveWell to support effective altruism",
+      "program": "Form 990-PF (2019)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202013199349100901/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Issue One",
+      "funder": "Laidir Foundation",
+      "amount": 100000,
+      "currency": "USD",
+      "date": "2019",
+      "description": "In support of restoring democracy",
+      "program": "Form 990-PF (2019)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202013199349100901/full",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "Open Philanthropy Project",
+      "funder": "Laidir Foundation",
+      "amount": 75000,
+      "currency": "USD",
+      "date": "2019",
+      "description": "To further the mission of the Open Philanthropy Project to research maximizing the impact of giving",
+      "program": "Form 990-PF (2019)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202013199349100901/full",
+      "causes": [
+        "ea-infrastructure"
+      ]
+    },
+    {
+      "recipient": "EA Infrastructure Fund",
+      "funder": "Laidir Foundation",
+      "amount": 600000,
+      "currency": "USD",
+      "date": "2020",
+      "description": "In support of the EA Meta Charity Fund",
+      "program": "Form 990-PF (2020)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202123179349100007/full",
+      "causes": [
+        "ea-infrastructure"
+      ],
+      "fiscalSponsor": "Centre for Effective Altruism"
+    },
+    {
+      "recipient": "Sightline Institute",
+      "funder": "Laidir Foundation",
+      "amount": 500000,
+      "currency": "USD",
+      "date": "2020",
+      "description": "Housing and urbanism program",
+      "program": "Form 990-PF (2020)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202123179349100007/full",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "Innovations for Poverty Action",
+      "funder": "Laidir Foundation",
+      "amount": 350000,
+      "currency": "USD",
+      "date": "2020",
+      "description": "To further IPA's mission to discover and promote effective solutions to global poverty problems",
+      "program": "Form 990-PF (2020)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202123179349100007/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Development Media International",
+      "funder": "Laidir Foundation",
+      "amount": 225000,
+      "currency": "USD",
+      "date": "2020",
+      "description": "Media campaign in African countries to reduce the impact of COVID-19",
+      "program": "Form 990-PF (2020)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202123179349100007/full",
+      "causes": [
+        "global-health-development"
+      ],
+      "via": "The Life You Can Save"
+    },
+    {
+      "recipient": "Forethought Foundation",
+      "funder": "Laidir Foundation",
+      "amount": 200000,
+      "currency": "USD",
+      "date": "2020",
+      "description": "Research on using scarce resources to improve the world",
+      "program": "Form 990-PF (2020)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202123179349100007/full",
+      "causes": [
+        "ea-infrastructure"
+      ],
+      "fiscalSponsor": "Centre for Effective Altruism"
+    },
+    {
+      "recipient": "Centre for Effective Altruism",
+      "funder": "Laidir Foundation",
+      "amount": 133288,
+      "currency": "USD",
+      "date": "2020",
+      "description": "Community Building Grants program",
+      "program": "Form 990-PF (2020)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202123179349100007/full",
+      "causes": [
+        "ea-infrastructure"
+      ]
+    },
+    {
+      "recipient": "The Good Food Institute",
+      "funder": "Laidir Foundation",
+      "amount": 125000,
+      "currency": "USD",
+      "date": "2020",
+      "description": "To further the mission of the Good Food Institute to create a more sustainable and humane world",
+      "program": "Form 990-PF (2020)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202123179349100007/full",
+      "causes": [
+        "animal-welfare"
+      ]
+    },
+    {
+      "recipient": "Village Enterprise",
+      "funder": "Laidir Foundation",
+      "amount": 100000,
+      "currency": "USD",
+      "date": "2020",
+      "description": "Tools and resources for Africans to start sustainable small businesses",
+      "program": "Form 990-PF (2020)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202123179349100007/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "GiveWell",
+      "funder": "Laidir Foundation",
+      "amount": 100000,
+      "currency": "USD",
+      "date": "2020",
+      "description": "In support of identifying highly effective charities",
+      "program": "Form 990-PF (2020)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202123179349100007/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Rebuild Congress Initiative",
+      "funder": "Laidir Foundation",
+      "amount": 40000,
+      "currency": "USD",
+      "date": "2020",
+      "description": "In support of the Rebuild Congress Initiative",
+      "program": "Form 990-PF (2020)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202123179349100007/full",
+      "causes": [
+        "other"
+      ],
+      "fiscalSponsor": "Issue One"
+    },
+    {
+      "recipient": "Sightline Institute",
+      "funder": "Laidir Foundation",
+      "amount": 525000,
+      "currency": "USD",
+      "date": "2021",
+      "description": "Housing and urbanism program",
+      "program": "Form 990-PF (2021)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202223199349102632/full",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "EA Infrastructure Fund",
+      "funder": "Laidir Foundation",
+      "amount": 500000,
+      "currency": "USD",
+      "date": "2021",
+      "description": "In support of the EA Infrastructure Fund",
+      "program": "Form 990-PF (2021)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202223199349102632/full",
+      "causes": [
+        "ea-infrastructure"
+      ],
+      "fiscalSponsor": "Centre for Effective Altruism"
+    },
+    {
+      "recipient": "Innovations for Poverty Action",
+      "funder": "Laidir Foundation",
+      "amount": 350000,
+      "currency": "USD",
+      "date": "2021",
+      "description": "To further IPA's mission to discover and promote effective solutions to global poverty problems",
+      "program": "Form 990-PF (2021)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202223199349102632/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Centre for Effective Altruism",
+      "funder": "Laidir Foundation",
+      "amount": 200000,
+      "currency": "USD",
+      "date": "2021",
+      "description": "To further the mission of Centre for Effective Altruism USA",
+      "program": "Form 990-PF (2021)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202223199349102632/full",
+      "causes": [
+        "ea-infrastructure"
+      ]
+    },
+    {
+      "recipient": "Rebuild Congress Initiative",
+      "funder": "Laidir Foundation",
+      "amount": 200000,
+      "currency": "USD",
+      "date": "2021",
+      "description": "In support of the Rebuild Congress Initiative",
+      "program": "Form 990-PF (2021)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202223199349102632/full",
+      "causes": [
+        "other"
+      ],
+      "fiscalSponsor": "Issue One"
+    },
+    {
+      "recipient": "Development Media International",
+      "funder": "Laidir Foundation",
+      "amount": 150000,
+      "currency": "USD",
+      "date": "2021",
+      "description": "Media campaigns to reduce child mortality",
+      "program": "Form 990-PF (2021)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202223199349102632/full",
+      "causes": [
+        "global-health-development"
+      ],
+      "via": "The Life You Can Save"
+    },
+    {
+      "recipient": "Noora Health",
+      "funder": "Laidir Foundation",
+      "amount": 150000,
+      "currency": "USD",
+      "date": "2021",
+      "description": "Training caregivers to improve patient outcomes",
+      "program": "Form 990-PF (2021)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202223199349102632/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "The Good Food Institute",
+      "funder": "Laidir Foundation",
+      "amount": 125000,
+      "currency": "USD",
+      "date": "2021",
+      "description": "To further the mission of the Good Food Institute to create a more sustainable and humane world",
+      "program": "Form 990-PF (2021)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202223199349102632/full",
+      "causes": [
+        "animal-welfare"
+      ]
+    },
+    {
+      "recipient": "Village Enterprise",
+      "funder": "Laidir Foundation",
+      "amount": 100000,
+      "currency": "USD",
+      "date": "2021",
+      "description": "Tools and resources for Africans to start sustainable small businesses",
+      "program": "Form 990-PF (2021)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202223199349102632/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "WANBAM",
+      "funder": "Laidir Foundation",
+      "amount": 50000,
+      "currency": "USD",
+      "date": "2021",
+      "description": "Mentorship program",
+      "program": "Form 990-PF (2021)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202223199349102632/full",
+      "causes": [
+        "ea-infrastructure"
+      ]
+    },
+    {
+      "recipient": "Fred Hutchinson Cancer Center",
+      "funder": "Laidir Foundation",
+      "amount": 15960,
+      "currency": "USD",
+      "date": "2021",
+      "description": "First phase of a study of distributing a free version of a smoking cessation app in India; paid directly to Moby, Inc., a subcontractor",
+      "program": "Form 990-PF (2021)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202223199349102632/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Sightline Institute",
+      "funder": "Laidir Foundation",
+      "amount": 525000,
+      "currency": "USD",
+      "date": "2022",
+      "description": "Housing and urbanism program",
+      "program": "Form 990-PF (2022)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202333199349101453/full",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "Centre for Effective Altruism",
+      "funder": "Laidir Foundation",
+      "amount": 300000,
+      "currency": "USD",
+      "date": "2022",
+      "description": "To further the mission of Centre for Effective Altruism USA",
+      "program": "Form 990-PF (2022)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202333199349101453/full",
+      "causes": [
+        "ea-infrastructure"
+      ],
+      "fiscalSponsor": "Effective Ventures Foundation"
+    },
+    {
+      "recipient": "Innovations for Poverty Action",
+      "funder": "Laidir Foundation",
+      "amount": 250000,
+      "currency": "USD",
+      "date": "2022",
+      "description": "To further IPA's mission to discover and promote effective solutions to global poverty problems",
+      "program": "Form 990-PF (2022)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202333199349101453/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "80,000 Hours",
+      "funder": "Laidir Foundation",
+      "amount": 250000,
+      "currency": "USD",
+      "date": "2022",
+      "description": "Advising people seeking to have a positive social impact with their careers",
+      "program": "Form 990-PF (2022)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202333199349101453/full",
+      "causes": [
+        "ea-infrastructure"
+      ],
+      "fiscalSponsor": "Effective Ventures Foundation"
+    },
+    {
+      "recipient": "Rebuild Congress Initiative",
+      "funder": "Laidir Foundation",
+      "amount": 250000,
+      "currency": "USD",
+      "date": "2022",
+      "description": "In support of the Rebuild Congress Initiative",
+      "program": "Form 990-PF (2022)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202333199349101453/full",
+      "causes": [
+        "other"
+      ],
+      "fiscalSponsor": "Issue One"
+    },
+    {
+      "recipient": "Founders Pledge",
+      "funder": "Laidir Foundation",
+      "amount": 250000,
+      "currency": "USD",
+      "date": "2022",
+      "description": "To support Founders Pledge's work to increase the positive social impact of entrepreneurs",
+      "program": "Form 990-PF (2022)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202333199349101453/full",
+      "causes": [
+        "ea-infrastructure"
+      ]
+    },
+    {
+      "recipient": "Fred Hutchinson Cancer Center",
+      "funder": "Laidir Foundation",
+      "amount": 176220,
+      "currency": "USD",
+      "date": "2022",
+      "description": "Study of distributing a free version of the iCanQuit smoking app in India",
+      "program": "Form 990-PF (2022)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202333199349101453/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Noora Health",
+      "funder": "Laidir Foundation",
+      "amount": 150000,
+      "currency": "USD",
+      "date": "2022",
+      "description": "Training caregivers to improve patient outcomes",
+      "program": "Form 990-PF (2022)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202333199349101453/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Village Enterprise",
+      "funder": "Laidir Foundation",
+      "amount": 100000,
+      "currency": "USD",
+      "date": "2022",
+      "description": "Tools and resources for Africans to start sustainable small businesses",
+      "program": "Form 990-PF (2022)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202333199349101453/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Development Media International",
+      "funder": "Laidir Foundation",
+      "amount": 100000,
+      "currency": "USD",
+      "date": "2022",
+      "description": "Media campaigns to reduce child mortality",
+      "program": "Form 990-PF (2022)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202333199349101453/full",
+      "causes": [
+        "global-health-development"
+      ],
+      "via": "The Life You Can Save"
+    },
+    {
+      "recipient": "Effective Institutions Project",
+      "funder": "Laidir Foundation",
+      "amount": 100000,
+      "currency": "USD",
+      "date": "2022",
+      "description": "To support the Effective Institutions Project",
+      "program": "Form 990-PF (2022)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202333199349101453/full",
+      "causes": [
+        "ea-infrastructure"
+      ],
+      "fiscalSponsor": "Nine Muses Foundation"
+    },
+    {
+      "recipient": "Sightline Institute",
+      "funder": "Laidir Foundation",
+      "amount": 525000,
+      "currency": "USD",
+      "date": "2023",
+      "description": "Housing and urbanism program",
+      "program": "Form 990-PF (2023)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202433199349101923/full",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "AI Safety Tactical Opportunities Fund",
+      "funder": "Laidir Foundation",
+      "amount": 500000,
+      "currency": "USD",
+      "date": "2023",
+      "description": "AI Safety Tactical Opportunities Fund",
+      "program": "Form 990-PF (2023)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202433199349101923/full",
+      "causes": [
+        "ai-safety"
+      ],
+      "via": "Vanguard Charitable"
+    },
+    {
+      "recipient": "Longview Philanthropy",
+      "funder": "Laidir Foundation",
+      "amount": 300000,
+      "currency": "USD",
+      "date": "2023",
+      "description": "Grantmaking advisory support",
+      "program": "Form 990-PF (2023)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202433199349101923/full",
+      "causes": [
+        "ea-infrastructure"
+      ],
+      "fiscalSponsor": "Effective Ventures Foundation"
+    },
+    {
+      "recipient": "The Future Society",
+      "funder": "Laidir Foundation",
+      "amount": 300000,
+      "currency": "USD",
+      "date": "2023",
+      "description": "Improve AI governance",
+      "program": "Form 990-PF (2023)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202433199349101923/full",
+      "causes": [
+        "ai-policy"
+      ]
+    },
+    {
+      "recipient": "Innovations for Poverty Action",
+      "funder": "Laidir Foundation",
+      "amount": 250000,
+      "currency": "USD",
+      "date": "2023",
+      "description": "To further IPA's mission to discover and promote effective solutions to global poverty problems",
+      "program": "Form 990-PF (2023)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202433199349101923/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Rebuild Congress Initiative",
+      "funder": "Laidir Foundation",
+      "amount": 250000,
+      "currency": "USD",
+      "date": "2023",
+      "description": "General operations",
+      "program": "Form 990-PF (2023)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202433199349101923/full",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "Founders Pledge",
+      "funder": "Laidir Foundation",
+      "amount": 250000,
+      "currency": "USD",
+      "date": "2023",
+      "description": "To support Founders Pledge's work to increase the positive social impact of entrepreneurs",
+      "program": "Form 990-PF (2023)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202433199349101923/full",
+      "causes": [
+        "ea-infrastructure"
+      ]
+    },
+    {
+      "recipient": "Pacific Forum International",
+      "funder": "Laidir Foundation",
+      "amount": 200000,
+      "currency": "USD",
+      "date": "2023",
+      "description": "Support US-China specific nuclear dialogues",
+      "program": "Form 990-PF (2023)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202433199349101923/full",
+      "causes": [
+        "x-risk-other"
+      ]
+    },
+    {
+      "recipient": "Effective Institutions Project",
+      "funder": "Laidir Foundation",
+      "amount": 150000,
+      "currency": "USD",
+      "date": "2023",
+      "description": "To support the Effective Institutions Project",
+      "program": "Form 990-PF (2023)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202433199349101923/full",
+      "causes": [
+        "ea-infrastructure"
+      ]
+    },
+    {
+      "recipient": "Rethink Wellbeing",
+      "funder": "Laidir Foundation",
+      "amount": 140000,
+      "currency": "USD",
+      "date": "2023",
+      "description": "Rethink Wellbeing program",
+      "program": "Form 990-PF (2023)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202433199349101923/full",
+      "causes": [
+        "ea-infrastructure"
+      ],
+      "fiscalSponsor": "Effective Ventures Foundation"
+    },
+    {
+      "recipient": "Effective Ventures Foundation",
+      "funder": "Laidir Foundation",
+      "amount": 100000,
+      "currency": "USD",
+      "date": "2023",
+      "description": "Support for the Organization for Economic Cooperation and Development program",
+      "program": "Form 990-PF (2023)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202433199349101923/full",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "Only 7 Seconds",
+      "funder": "Laidir Foundation",
+      "amount": 100000,
+      "currency": "USD",
+      "date": "2023",
+      "description": "Address youth loneliness",
+      "program": "Form 990-PF (2023)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202433199349101923/full",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "Riesgos Catastróficos Globales",
+      "funder": "Laidir Foundation",
+      "amount": 75000,
+      "currency": "USD",
+      "date": "2023",
+      "description": "Managing global catastrophic risks",
+      "program": "Form 990-PF (2023)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202433199349101923/full",
+      "causes": [
+        "x-risk-other"
+      ]
+    },
+    {
+      "recipient": "Magnify Mentoring",
+      "funder": "Laidir Foundation",
+      "amount": 50000,
+      "currency": "USD",
+      "date": "2023",
+      "description": "Mentorship program",
+      "program": "Form 990-PF (2023)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202433199349101923/full",
+      "causes": [
+        "ea-infrastructure"
+      ]
+    },
+    {
+      "recipient": "fp21",
+      "funder": "Laidir Foundation",
+      "amount": 50000,
+      "currency": "USD",
+      "date": "2023",
+      "description": "Increase the use of evidence in foreign policy decisions",
+      "program": "Form 990-PF (2023)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202433199349101923/full",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "FineMind",
+      "funder": "Laidir Foundation",
+      "amount": 16625,
+      "currency": "USD",
+      "date": "2023",
+      "description": "Mental healthcare",
+      "program": "Form 990-PF (2023)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202433199349101923/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Sightline Institute",
+      "funder": "Laidir Foundation",
+      "amount": 525000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "Housing and urbanism program",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "Princeton University",
+      "funder": "Laidir Foundation",
+      "amount": 500000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "Craig Samuel Falls AI Policy Fellowship",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "ai-policy",
+        "training-pipelines"
+      ]
+    },
+    {
+      "recipient": "Effective Institutions Project",
+      "funder": "Laidir Foundation",
+      "amount": 390000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "To support the Effective Institutions Project",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "ea-infrastructure"
+      ]
+    },
+    {
+      "recipient": "Innovations for Poverty Action",
+      "funder": "Laidir Foundation",
+      "amount": 350000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "To further IPA's mission to discover and promote effective solutions to global poverty problems",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "TechCongress",
+      "funder": "Laidir Foundation",
+      "amount": 340000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "US AI Safety Institute fellowships",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "domestic-policy",
+        "training-pipelines"
+      ]
+    },
+    {
+      "recipient": "Longview Philanthropy",
+      "funder": "Laidir Foundation",
+      "amount": 300000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "To support Longview's grantmaking advisory work",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "ea-infrastructure"
+      ]
+    },
+    {
+      "recipient": "Founders Pledge",
+      "funder": "Laidir Foundation",
+      "amount": 250000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "To support Founders Pledge's work to increase the positive social impact of entrepreneurs",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "ea-infrastructure"
+      ]
+    },
+    {
+      "recipient": "Rethink Wellbeing",
+      "funder": "Laidir Foundation",
+      "amount": 205000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "Rethink Wellbeing program",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "ea-infrastructure"
+      ],
+      "fiscalSponsor": "Effective Ventures Foundation"
+    },
+    {
+      "recipient": "Village Enterprise",
+      "funder": "Laidir Foundation",
+      "amount": 200000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "Tools and resources for Africans to start sustainable small businesses",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Carnegie Endowment for International Peace",
+      "funder": "Laidir Foundation",
+      "amount": 100000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "\"Managing Risk from US-China AI Competition\"",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "international-policy"
+      ]
+    },
+    {
+      "recipient": "Players Philanthropy Fund",
+      "funder": "Laidir Foundation",
+      "amount": 100000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "Prevent domestic violence",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "Legal Advocates for Safe Science and Technology",
+      "funder": "Laidir Foundation",
+      "amount": 100000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "Advocacy for safe science and technology",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "ai-law"
+      ]
+    },
+    {
+      "recipient": "Safe AI Forum",
+      "funder": "Laidir Foundation",
+      "amount": 100000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "Efforts to foster international collaboration to mitigate AI risks",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "international-policy"
+      ]
+    },
+    {
+      "recipient": "Semilla Nueva",
+      "funder": "Laidir Foundation",
+      "amount": 75000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "Efforts to expand the use of biofortified corn",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Halcyon Futures",
+      "funder": "Laidir Foundation",
+      "amount": 70000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "Efforts to help leaders take on ambitious projects",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "ai-ecosystem"
+      ]
+    },
+    {
+      "recipient": "Meaning Alignment Institute",
+      "funder": "Laidir Foundation",
+      "amount": 65000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "Support the work of the Meaning Alignment Institute",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "alignment-methods"
+      ],
+      "fiscalSponsor": "Hack Foundation"
+    },
+    {
+      "recipient": "80,000 Hours",
+      "funder": "Laidir Foundation",
+      "amount": 55000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "Advising people seeking to have a positive social impact with their careers",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "ea-infrastructure"
+      ],
+      "fiscalSponsor": "Effective Ventures Foundation"
+    },
+    {
+      "recipient": "PMC360",
+      "funder": "Laidir Foundation",
+      "amount": 52000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "Delivery of healthcare in rural Nigeria",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "global-health-development"
+      ],
+      "fiscalSponsor": "Family Empowerment Media"
+    },
+    {
+      "recipient": "Issue One",
+      "funder": "Laidir Foundation",
+      "amount": 50000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "General operations",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "Only 7 Seconds",
+      "funder": "Laidir Foundation",
+      "amount": 50000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "Address youth loneliness",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "Center for Responsible Innovation",
+      "funder": "Laidir Foundation",
+      "amount": 50000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "Effort to promote responsible innovation",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "ai-policy"
+      ]
+    },
+    {
+      "recipient": "Shamiri Institute",
+      "funder": "Laidir Foundation",
+      "amount": 50000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "Efforts to improve mental health",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Players Philanthropy Fund",
+      "funder": "Laidir Foundation",
+      "amount": 35000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "Efforts to simplify teaching and increase learning",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Kaya Guides",
+      "funder": "Laidir Foundation",
+      "amount": 25000,
+      "currency": "USD",
+      "date": "2024",
+      "description": "Efforts to improve mental health",
+      "program": "Form 990-PF (2024)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202533159349100443/full",
+      "causes": [
+        "global-health-development"
+      ],
+      "fiscalSponsor": "Players Philanthropy Fund"
+    },
+    {
+      "recipient": "Sightline Institute",
+      "funder": "Laidir Foundation",
+      "amount": 525000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "Housing and urbanism program",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "Founders Pledge",
+      "funder": "Laidir Foundation",
+      "amount": 500000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "To support Founders Pledge's work to increase the positive social impact of entrepreneurs",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "ea-infrastructure"
+      ]
+    },
+    {
+      "recipient": "AI Safety Tactical Opportunities Fund",
+      "funder": "Laidir Foundation",
+      "amount": 500000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "AI Safety Tactical Opportunities Fund",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "ai-safety"
+      ],
+      "via": "Vanguard Charitable"
+    },
+    {
+      "recipient": "Udhyam",
+      "funder": "Laidir Foundation",
+      "amount": 500000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "Work to develop entrepreneurship in India",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "global-health-development"
+      ],
+      "via": "The Agency Fund"
+    },
+    {
+      "recipient": "Innovations for Poverty Action",
+      "funder": "Laidir Foundation",
+      "amount": 350000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "To further IPA's mission to discover and promote effective solutions to global poverty problems",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Global Shield",
+      "funder": "Laidir Foundation",
+      "amount": 305656,
+      "currency": "USD",
+      "date": "2025",
+      "description": "Advocacy for policy relating to global catastrophic risks",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "x-risk-other"
+      ]
+    },
+    {
+      "recipient": "Effective Institutions Project",
+      "funder": "Laidir Foundation",
+      "amount": 300000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "To support the Effective Institutions Project",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "ea-infrastructure"
+      ]
+    },
+    {
+      "recipient": "Center for Global Development",
+      "funder": "Laidir Foundation",
+      "amount": 300000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "Research to develop a framework for building and testing AI products",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Concordia AI",
+      "funder": "Laidir Foundation",
+      "amount": 250000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "To support Concordia's effort for international coordination",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "international-policy"
+      ],
+      "fiscalSponsor": "Effective Institutions Project"
+    },
+    {
+      "recipient": "Adalat AI",
+      "funder": "Laidir Foundation",
+      "amount": 250000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "Courtroom tools in India",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "global-health-development"
+      ],
+      "via": "The Agency Fund"
+    },
+    {
+      "recipient": "Tech4Dev Foundation",
+      "funder": "Laidir Foundation",
+      "amount": 250000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "Provide AI expertise to organizations in India",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "TechCongress",
+      "funder": "Laidir Foundation",
+      "amount": 208205,
+      "currency": "USD",
+      "date": "2025",
+      "description": "US AI Safety Institute fellowships",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "domestic-policy",
+        "training-pipelines"
+      ]
+    },
+    {
+      "recipient": "Village Enterprise",
+      "funder": "Laidir Foundation",
+      "amount": 200000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "Tools and resources for Africans to start sustainable small businesses",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Rebuild Congress Initiative",
+      "funder": "Laidir Foundation",
+      "amount": 200000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "In support of the Rebuild Congress Initiative",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "other"
+      ],
+      "fiscalSponsor": "Issue One"
+    },
+    {
+      "recipient": "Legal Advocates for Safe Science and Technology",
+      "funder": "Laidir Foundation",
+      "amount": 200000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "Legal advocacy to promote AI safety",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "ai-law"
+      ]
+    },
+    {
+      "recipient": "Nova Escola",
+      "funder": "Laidir Foundation",
+      "amount": 200000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "Teacher resources in Brazil",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "global-health-development"
+      ],
+      "via": "The Agency Fund"
+    },
+    {
+      "recipient": "Center for Humane Technology",
+      "funder": "Laidir Foundation",
+      "amount": 200000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "Advocacy for AI regulations and policy",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "ai-policy"
+      ]
+    },
+    {
+      "recipient": "80,000 Hours",
+      "funder": "Laidir Foundation",
+      "amount": 150000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "Advising people seeking to have a positive social impact with their careers",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "ea-infrastructure"
+      ],
+      "fiscalSponsor": "Effective Ventures Foundation"
+    },
+    {
+      "recipient": "Shamiri Institute",
+      "funder": "Laidir Foundation",
+      "amount": 150000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "Efforts to improve mental health",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Zero Blind Babies",
+      "funder": "Laidir Foundation",
+      "amount": 150000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "Develop ROP screening and testing program",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Justice Rising International",
+      "funder": "Laidir Foundation",
+      "amount": 150000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "School programs for students living in combat zones in the Congo",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Pivot",
+      "funder": "Laidir Foundation",
+      "amount": 138806,
+      "currency": "USD",
+      "date": "2025",
+      "description": "Distribute malaria medicine in Madagascar",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "global-health-development"
+      ]
+    },
+    {
+      "recipient": "Only 7 Seconds",
+      "funder": "Laidir Foundation",
+      "amount": 100000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "Address youth loneliness",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "AFF Foundation",
+      "funder": "Laidir Foundation",
+      "amount": 100000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "General operations",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "Rethink Wellbeing",
+      "funder": "Laidir Foundation",
+      "amount": 56250,
+      "currency": "USD",
+      "date": "2025",
+      "description": "Support for Rethink Wellbeing's efforts to improve mental health",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "ea-infrastructure"
+      ],
+      "fiscalSponsor": "Players Philanthropy Fund"
+    },
+    {
+      "recipient": "Pacific Forum International",
+      "funder": "Laidir Foundation",
+      "amount": 50000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "Support US-China specific nuclear dialogues",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "x-risk-other"
+      ]
+    },
+    {
+      "recipient": "Players Philanthropy Fund",
+      "funder": "Laidir Foundation",
+      "amount": 50000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "Prevent domestic violence",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "Respira Health",
+      "funder": "Laidir Foundation",
+      "amount": 45000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "Development of a tool to treat COPD in India",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "global-health-development"
+      ],
+      "fiscalSponsor": "Anti Entropy"
+    },
+    {
+      "recipient": "Guide to Good",
+      "funder": "Laidir Foundation",
+      "amount": 35000,
+      "currency": "USD",
+      "date": "2025",
+      "description": "Building a nonprofit database",
+      "program": "Form 990-PF (2025)",
+      "sourceUrl": "https://projects.propublica.org/nonprofits/organizations/472519767/202633169349102913/full",
+      "causes": [
+        "ea-infrastructure"
+      ]
+    }
+  ]
+}

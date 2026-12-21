@@ -23,6 +23,8 @@ type CuratedRow = {
   sourceUrl?: string | null
   // Intermediary vehicle(s): the money reached the recipient through these.
   via?: string | string[] | null
+  // Legal entity that received the money on the recipient's behalf.
+  fiscalSponsor?: string | null
   // Explicit cause slugs; bypasses programCauses and the keyword classifier.
   causes?: string[] | null
   // Explicit source-record key. Used by exported community suggestions so a
@@ -230,8 +232,8 @@ function parseDate(row: CuratedRow): {
 }
 
 // Builds source records from one curated file. Also used by ingest-990.ts,
-// which folds the hand-read Form 990 files (fli-990.json, lightcone-990.json)
-// into the irs_990 source.
+// which folds the hand-read Form 990 files (fli-990.json, lightcone-990.json,
+// laidir-990.json) into the irs_990 source.
 export async function curatedRecords(source: CuratedSource): Promise<SourceRecordInput[]> {
   const file = JSON.parse(readFileSync(`data/curated/${source.file}`, 'utf8')) as {
     grants: CuratedRow[]
@@ -271,6 +273,7 @@ export async function curatedRecords(source: CuratedSource): Promise<SourceRecor
         description: [row.description, program].filter(Boolean).join(' — ') || null,
         round: program || null,
         url: row.sourceUrl ?? null,
+        sponsorName: row.fiscalSponsor ?? null,
         viaNames: row.via ? (Array.isArray(row.via) ? row.via : [row.via]) : undefined,
         causeSlugs: row.causes?.length
           ? row.causes

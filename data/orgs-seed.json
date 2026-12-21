@@ -437,6 +437,12 @@
       ]
     },
     {
+      "slug": "laidir-foundation",
+      "name": "Laidir Foundation",
+      "org_type": "foundation",
+      "aliases": []
+    },
+    {
       "slug": "robert-and-virginia-shiller-foundation",
       "name": "Robert and Virginia Shiller Foundation",
       "org_type": "foundation",
