@@ -1,7 +1,19 @@
 {
  "_comment": "Coefficient Giving grants, fetched from their public Algolia index by scripts/fetch-coefficient.ts. Regenerate with `bun run scripts/fetch-coefficient.ts`, then re-ingest with --force.",
- "exported_at": "2026-12-15T07:49:09.255Z",
+ "exported_at": "2026-12-21T19:53:24.621Z",
  "grants": [
+  {
+   "id": "grants-38904-0",
+   "org": "Scarlet Spark",
+   "date": 1797379200,
+   "slug": "leadership-development-and-training-services-2",
+   "year": 2026,
+   "areas": [
+    "Farm Animal Welfare"
+   ],
+   "title": "Leadership Development and Training Services",
+   "amount": 450000
+  },
   {
    "id": "grants-36950-0",
    "org": "The Kids Research Institute Australia",
@@ -15,6 +27,18 @@
    ],
    "title": "Malaria Vaccine Meeting at ASTMH Conference",
    "amount": 55000
+  },
+  {
+   "id": "grants-38899-0",
+   "org": "The Accountability Board",
+   "date": 1797292800,
+   "slug": "advocacy-campaigns-2",
+   "year": 2026,
+   "areas": [
+    "Farm Animal Welfare"
+   ],
+   "title": "Advocacy Campaigns",
+   "amount": 3893667
   },
   {
    "id": "grants-39032-0",
@@ -80,6 +104,18 @@
    "amount": 367000
   },
   {
+   "id": "grants-42612-0",
+   "org": "Mathematical AI Safety Institute",
+   "date": 1794441600,
+   "slug": "operating-support",
+   "year": 2026,
+   "areas": [
+    "Navigating Transformative AI"
+   ],
+   "title": "Operating Support",
+   "amount": 50500767
+  },
+  {
    "id": "grants-42465-0",
    "org": "Two Point Five",
    "date": 1794355200,
@@ -128,6 +164,18 @@
    "amount": 601945
   },
   {
+   "id": "grants-42633-0",
+   "org": "SELVA Institute",
+   "date": 1793664000,
+   "slug": "animal-protection-fellowship-and-incubator-in-latin-america",
+   "year": 2026,
+   "areas": [
+    "Farm Animal Welfare"
+   ],
+   "title": "Animal Protection Fellowship and Incubator in Latin America",
+   "amount": 2898000
+  },
+  {
    "id": "grants-42471-0",
    "org": "Etkili Bağış",
    "date": 1793577600,
@@ -151,6 +199,18 @@
    ],
    "title": "Wild Fish Welfare Research",
    "amount": 2040000
+  },
+  {
+   "id": "grants-42639-0",
+   "org": "Hive",
+   "date": 1793145600,
+   "slug": "general-support-121",
+   "year": 2026,
+   "areas": [
+    "Farm Animal Welfare"
+   ],
+   "title": "General Support",
+   "amount": 1540000
   },
   {
    "id": "grants-42332-0",
@@ -274,6 +334,30 @@
    "amount": 100000
   },
   {
+   "id": "grants-42475-0",
+   "org": "DIV Fund",
+   "date": 1791763200,
+   "slug": "support-for-project-resource-optimization",
+   "year": 2026,
+   "areas": [
+    "Effective Giving & Careers"
+   ],
+   "title": "Support for Project Resource Optimization",
+   "amount": 1883000
+  },
+  {
+   "id": "grants-42568-0",
+   "org": "Lahore University of Management Sciences",
+   "date": 1791763200,
+   "slug": "research-on-used-lead-acid-battery-recycling-in-pakistan",
+   "year": 2026,
+   "areas": [
+    "Lead Exposure Action Fund"
+   ],
+   "title": "Research on Used Lead-Acid Battery Recycling in Pakistan",
+   "amount": 253763
+  },
+  {
    "id": "grants-41636-0",
    "org": "Renaissance Philanthropy",
    "date": 1791504000,
@@ -284,6 +368,19 @@
    ],
    "title": "General Support",
    "amount": 1500000
+  },
+  {
+   "id": "grants-42635-0",
+   "org": "RSPCA Australia",
+   "date": 1791504000,
+   "slug": "consumer-awareness-campaign-in-australia",
+   "year": 2026,
+   "areas": [
+    "Broiler Chicken Welfare",
+    "Farm Animal Welfare"
+   ],
+   "title": "Consumer Awareness Campaign in Australia",
+   "amount": 583000
   },
   {
    "id": "grants-41634-0",
@@ -358,6 +455,18 @@
    "amount": 759465
   },
   {
+   "id": "grants-42566-0",
+   "org": "Lead Exposure and Poisoning Prevention Alliance",
+   "date": 1790899200,
+   "slug": "advocacy-for-a-u-k-national-lead-exposure-strategy",
+   "year": 2026,
+   "areas": [
+    "Lead Exposure Action Fund"
+   ],
+   "title": "Advocacy for a U.K. National Lead-Exposure Strategy",
+   "amount": 93835
+  },
+  {
    "id": "grants-41678-0",
    "org": "Impactful Giving",
    "date": 1790812800,
@@ -368,6 +477,19 @@
    ],
    "title": "Field-Building for Effective Giving in India",
    "amount": 100000
+  },
+  {
+   "id": "grants-42626-0",
+   "org": "Institute of Marine Research",
+   "date": 1790812800,
+   "slug": "fish-welfare-research-8",
+   "year": 2026,
+   "areas": [
+    "Farm Animal Welfare",
+    "Fish Welfare"
+   ],
+   "title": "Fish Welfare Research",
+   "amount": 2100000
   },
   {
    "id": "grants-41676-0",
@@ -442,6 +564,30 @@
    "amount": 217000
   },
   {
+   "id": "grants-42564-0",
+   "org": "Öko-Institut",
+   "date": 1790726400,
+   "slug": "research-on-used-lead-acid-battery-recycling",
+   "year": 2026,
+   "areas": [
+    "Lead Exposure Action Fund"
+   ],
+   "title": "Research on Used Lead-Acid Battery Recycling",
+   "amount": 3471658
+  },
+  {
+   "id": "grants-42637-0",
+   "org": "Animal Advocacy Africa",
+   "date": 1790726400,
+   "slug": "movement-building-in-africa",
+   "year": 2026,
+   "areas": [
+    "Farm Animal Welfare"
+   ],
+   "title": "Movement Building in Africa",
+   "amount": 2810421
+  },
+  {
    "id": "grants-41630-0",
    "org": "Effective Altruism Australia",
    "date": 1790640000,
@@ -490,6 +636,18 @@
    "amount": 209000
   },
   {
+   "id": "grants-42645-0",
+   "org": "Elevate Philanthropy",
+   "date": 1790640000,
+   "slug": "support-for-grantmaker-training-program",
+   "year": 2026,
+   "areas": [
+    "Farm Animal Welfare"
+   ],
+   "title": "Support for Grantmaker Training Program",
+   "amount": 400000
+  },
+  {
    "id": "grants-41674-0",
    "org": "The Life You Can Save",
    "date": 1790553600,
@@ -524,6 +682,18 @@
    ],
    "title": "Biosecurity Talent Program",
    "amount": 5000000
+  },
+  {
+   "id": "grants-42477-0",
+   "org": "Ambitious Impact",
+   "date": 1790294400,
+   "slug": "general-support-119",
+   "year": 2026,
+   "areas": [
+    "Effective Giving & Careers"
+   ],
+   "title": "General Support",
+   "amount": 7500000
   },
   {
    "id": "grants-41463-0",
@@ -587,6 +757,18 @@
    "amount": 1900000
   },
   {
+   "id": "grants-42607-0",
+   "org": "Columbia University",
+   "date": 1790121600,
+   "slug": "improving-catastrophe-resilient-food-sources-dr-harris-wang",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Improving Catastrophe-Resilient Food Sources (Dr. Harris Wang)",
+   "amount": 430000
+  },
+  {
    "id": "grants-41339-0",
    "org": "Raft Bioworks",
    "date": 1790035200,
@@ -599,6 +781,30 @@
    "amount": 292500
   },
   {
+   "id": "grants-42560-0",
+   "org": "Global Alliance on Health and Pollution",
+   "date": 1790035200,
+   "slug": "lead-advocacy-under-the-global-framework-on-chemicals",
+   "year": 2026,
+   "areas": [
+    "Lead Exposure Action Fund"
+   ],
+   "title": "Lead Advocacy under the Global Framework on Chemicals",
+   "amount": 60190
+  },
+  {
+   "id": "grants-42647-0",
+   "org": "Animal Advocacy Careers",
+   "date": 1789948800,
+   "slug": "general-support-122",
+   "year": 2026,
+   "areas": [
+    "Farm Animal Welfare"
+   ],
+   "title": "General Support",
+   "amount": 5400000
+  },
+  {
    "id": "grants-41626-0",
    "org": "Probably Good",
    "date": 1789689600,
@@ -609,6 +815,43 @@
    ],
    "title": "General Support",
    "amount": 6000000
+  },
+  {
+   "id": "grants-42562-0",
+   "org": "Thomas Jefferson University",
+   "date": 1789689600,
+   "slug": "rct-on-iron-calcium-supplementation-for-lead-poisoning-mitigation-6",
+   "year": 2026,
+   "areas": [
+    "Lead Exposure Action Fund"
+   ],
+   "title": "RCT on Iron & Calcium Supplementation For Lead Poisoning Mitigation",
+   "amount": 200359
+  },
+  {
+   "id": "grants-42609-0",
+   "org": "Renaissance Philanthropy",
+   "date": 1789689600,
+   "slug": "fellowship-to-scope-a-resilient-foods-grantmaking-program",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Fellowship to Scope a Resilient Foods Grantmaking Program",
+   "amount": 222000
+  },
+  {
+   "id": "grants-42629-0",
+   "org": "Nord University",
+   "date": 1789689600,
+   "slug": "fish-welfare-research-dr-martin-iversen",
+   "year": 2026,
+   "areas": [
+    "Farm Animal Welfare",
+    "Fish Welfare"
+   ],
+   "title": "Fish Welfare Research (Dr. Martin Iversen)",
+   "amount": 576000
   },
   {
    "id": "grants-41624-0",
@@ -684,6 +927,19 @@
    "amount": 432404
   },
   {
+   "id": "grants-42624-0",
+   "org": "Nautilus Collaboration",
+   "date": 1788825600,
+   "slug": "fish-welfare-research-7",
+   "year": 2026,
+   "areas": [
+    "Farm Animal Welfare",
+    "Fish Welfare"
+   ],
+   "title": "Fish Welfare Research",
+   "amount": 970000
+  },
+  {
    "id": "grants-41387-0",
    "org": "Stanford University",
    "date": 1788393600,
@@ -721,6 +977,19 @@
    "amount": 379989
   },
   {
+   "id": "grants-42622-0",
+   "org": "Nofima",
+   "date": 1788134400,
+   "slug": "fish-welfare-research-6",
+   "year": 2026,
+   "areas": [
+    "Farm Animal Welfare",
+    "Fish Welfare"
+   ],
+   "title": "Fish Welfare Research",
+   "amount": 2924985
+  },
+  {
    "id": "grants-41749-0",
    "org": "FTI Consulting",
    "date": 1787702400,
@@ -755,6 +1024,18 @@
    ],
    "title": "General Support and Regranting",
    "amount": 3333333
+  },
+  {
+   "id": "grants-42641-0",
+   "org": "Compassion in World Farming",
+   "date": 1787702400,
+   "slug": "strategy-advice-and-thought-leader-training",
+   "year": 2026,
+   "areas": [
+    "Farm Animal Welfare"
+   ],
+   "title": "Strategy Advice and Thought Leader Training",
+   "amount": 800000
   },
   {
    "id": "grants-41739-0",
@@ -927,6 +1208,18 @@
    "amount": 390000
   },
   {
+   "id": "grants-42643-0",
+   "org": "The Pollination Project",
+   "date": 1786924800,
+   "slug": "farm-animal-welfare-advocacy-5",
+   "year": 2026,
+   "areas": [
+    "Farm Animal Welfare"
+   ],
+   "title": "Farm Animal Welfare Advocacy",
+   "amount": 1810000
+  },
+  {
    "id": "grants-40904-0",
    "org": "Blueperch",
    "date": 1786665600,
@@ -937,6 +1230,20 @@
    ],
    "title": "Small Grants Regranting Fund",
    "amount": 250000
+  },
+  {
+   "id": "grants-42631-0",
+   "org": "The National Council of SPCAs",
+   "date": 1786492800,
+   "slug": "broiler-chicken-and-layer-hen-welfare-in-south-africa",
+   "year": 2026,
+   "areas": [
+    "Broiler Chicken Welfare",
+    "Cage-Free Reforms",
+    "Farm Animal Welfare"
+   ],
+   "title": "Broiler Chicken and Layer Hen Welfare in South Africa",
+   "amount": 273000
   },
   {
    "id": "grants-40204-0",
@@ -988,6 +1295,31 @@
    "amount": 88071
   },
   {
+   "id": "grants-42556-0",
+   "org": "University of Botswana",
+   "date": 1786406400,
+   "slug": "rct-on-iron-calcium-supplementation-for-lead-poisoning-mitigation-5",
+   "year": 2026,
+   "areas": [
+    "Lead Exposure Action Fund"
+   ],
+   "title": "RCT on Iron & Calcium Supplementation For Lead Poisoning Mitigation",
+   "amount": 179826
+  },
+  {
+   "id": "grants-42618-0",
+   "org": "CellAg Deutschland",
+   "date": 1786406400,
+   "slug": "leadership-initiative-for-german-food-companies",
+   "year": 2026,
+   "areas": [
+    "Alternatives to Animal Products",
+    "Farm Animal Welfare"
+   ],
+   "title": "Leadership Initiative for German Food Companies",
+   "amount": 600000
+  },
+  {
    "id": "grants-40883-0",
    "org": "Universitat Autònoma de Barcelona",
    "date": 1786320000,
@@ -1013,6 +1345,18 @@
    "amount": 5000000
   },
   {
+   "id": "grants-42558-0",
+   "org": "Clinton Health Access Initiative",
+   "date": 1786060800,
+   "slug": "blood-lead-level-diagnostic-innovation-and-market-shaping-2",
+   "year": 2026,
+   "areas": [
+    "Lead Exposure Action Fund"
+   ],
+   "title": "Blood Lead Level Diagnostic Innovation and Market Shaping",
+   "amount": 786291
+  },
+  {
    "id": "grants-41662-0",
    "org": "Effective Altruism Estonia",
    "date": 1785974400,
@@ -1035,6 +1379,19 @@
    ],
    "title": "General Support",
    "amount": 1880000
+  },
+  {
+   "id": "grants-42620-0",
+   "org": "VegeProject Japan",
+   "date": 1785974400,
+   "slug": "expanding-alt-protein-options-in-japan",
+   "year": 2026,
+   "areas": [
+    "Alternatives to Animal Products",
+    "Farm Animal Welfare"
+   ],
+   "title": "Expanding Alt Protein Options in Japan",
+   "amount": 300000
   },
   {
    "id": "grants-41245-0",
@@ -1301,6 +1658,18 @@
    "amount": 220000
   },
   {
+   "id": "grants-42492-0",
+   "org": "UNFPA",
+   "date": 1785456000,
+   "slug": "reproductive-health-commodity-procurement",
+   "year": 2026,
+   "areas": [
+    "Global Health & Wellbeing Opportunities"
+   ],
+   "title": "Reproductive Health Commodity Procurement",
+   "amount": 10000000
+  },
+  {
    "id": "grants-40892-0",
    "org": "REBL",
    "date": 1785369600,
@@ -1335,6 +1704,19 @@
    ],
    "title": "General Support",
    "amount": 455658
+  },
+  {
+   "id": "grants-42616-0",
+   "org": "Deutsche Protein Allianz",
+   "date": 1785283200,
+   "slug": "alt-protein-policy-work-in-germany",
+   "year": 2026,
+   "areas": [
+    "Alternatives to Animal Products",
+    "Farm Animal Welfare"
+   ],
+   "title": "Alt Protein Policy Work in Germany",
+   "amount": 580000
   },
   {
    "id": "grants-40911-0",
@@ -1615,6 +1997,19 @@
    ],
    "title": "Support for the Meningsfylt Career Advising Program",
    "amount": 252000
+  },
+  {
+   "id": "grants-42653-0",
+   "org": "fair-fish international association",
+   "date": 1784851200,
+   "slug": "general-support-125",
+   "year": 2026,
+   "areas": [
+    "Farm Animal Welfare",
+    "Fish Welfare"
+   ],
+   "title": "General Support",
+   "amount": 520000
   },
   {
    "id": "grants-40105-0",
@@ -4071,6 +4466,18 @@
    ],
    "title": "General Support",
    "amount": 4208296
+  },
+  {
+   "id": "grants-42505-0",
+   "org": "Constellation",
+   "date": 1773878400,
+   "slug": "general-support-118",
+   "year": 2026,
+   "areas": [
+    "Global Catastrophic Risks Opportunities"
+   ],
+   "title": "General Support",
+   "amount": 21862439
   },
   {
    "id": "grants-38214-0",
@@ -6937,6 +7344,19 @@
    "amount": 503573
   },
   {
+   "id": "grants-42614-0",
+   "org": "The Good Food Institute",
+   "date": 1762387200,
+   "slug": "general-support-120",
+   "year": 2025,
+   "areas": [
+    "Alternatives to Animal Products",
+    "Farm Animal Welfare"
+   ],
+   "title": "General Support",
+   "amount": 6000000
+  },
+  {
    "id": "grants-36979-0",
    "org": "RAND Corporation",
    "date": 1762300800,
@@ -8282,7 +8702,7 @@
     "Air Quality"
    ],
    "title": "Air Quality Initiatives in India",
-   "amount": 1300000
+   "amount": 3300000
   },
   {
    "id": "grants-28370-0",
