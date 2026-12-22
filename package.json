@@ -18,6 +18,7 @@
     "ingest:bluedot": "bun run scripts/ingest-bluedot.ts",
     "ingest:clr": "bun run scripts/ingest-clr.ts",
     "ingest:sentinel-bio": "bun run scripts/ingest-sentinel-bio.ts",
+    "ingest:founders-pledge": "bun run scripts/ingest-founders-pledge.ts",
     "dedup": "bun run scripts/dedup.ts",
     "report-unmatched": "bun run scripts/report-unmatched.ts",
     "verify": "bun run scripts/verify-totals.ts",

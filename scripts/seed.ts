@@ -173,6 +173,12 @@ const SOURCES = [
     url: 'https://sentinelbio.org/research-and-projects/',
     tier: 2,
   },
+  {
+    id: 'founders_pledge_gcr',
+    name: 'Founders Pledge GCR Fund',
+    url: 'https://www.founderspledge.com/funds/global-catastrophic-risks-fund',
+    tier: 2,
+  },
 ]
 
 type SeedOrg = {

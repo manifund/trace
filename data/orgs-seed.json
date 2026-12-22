@@ -414,6 +414,22 @@
       "aliases": []
     },
     {
+      "slug": "founders-pledge-gcr-fund",
+      "name": "Founders Pledge Global Catastrophic Risks Fund",
+      "org_type": "fund",
+      "website": "https://www.founderspledge.com/funds/global-catastrophic-risks-fund",
+      "aliases": [
+        {
+          "name": "Founders Pledge GCR Fund",
+          "kind": "alias"
+        },
+        {
+          "name": "GCRF",
+          "kind": "abbreviation"
+        }
+      ]
+    },
+    {
       "slug": "beri",
       "name": "Berkeley Existential Risk Initiative",
       "org_type": "organization",

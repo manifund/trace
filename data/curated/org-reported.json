@@ -2573,15 +2573,15 @@
     },
     {
       "recipient": "Tarbell Center for AI Journalism",
-      "funder": "Founders Pledge",
-      "amount": 316228,
+      "funder": "Founders Pledge Global Catastrophic Risks Fund",
+      "amount": 216228,
       "currency": "USD",
       "date": "2025",
       "datePrecision": "year",
       "description": "Founders Pledge GCR Fund, named on Tarbell Center's list of supporters",
       "sourceUrl": "https://www.tarbellcenter.org/about",
       "amountEstimated": true,
-      "estimateNote": "The source reports lifetime giving in the $100k–$1M tier; recorded at the geometric mean."
+      "estimateNote": "The source reports lifetime giving in the $100k–$1M tier, estimated at the geometric mean ($316,228); the $100,000 December 2025 grant on the Fund's grants page, recorded individually in this database, is subtracted."
     },
     {
       "recipient": "Tarbell Center for AI Journalism",

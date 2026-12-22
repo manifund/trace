@@ -20,6 +20,7 @@ const PRIORITY = [
   'foresight',
   'clr_fund',
   'sentinel_bio',
+  'founders_pledge_gcr',
   'acx_grants',
   'jefftk',
   'uk_aisi',
