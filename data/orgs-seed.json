@@ -437,6 +437,28 @@
       ]
     },
     {
+      "slug": "forethought-foundation",
+      "name": "Forethought Foundation",
+      "org_type": "organization",
+      "aliases": [
+        {
+          "name": "Forethought Foundation for Global Priorities Research",
+          "kind": "alias"
+        }
+      ]
+    },
+    {
+      "slug": "americas-frontier-fund",
+      "name": "America's Frontier Fund",
+      "org_type": "organization",
+      "aliases": [
+        {
+          "name": "AFF Foundation",
+          "kind": "alias"
+        }
+      ]
+    },
+    {
       "slug": "laidir-foundation",
       "name": "Laidir Foundation",
       "org_type": "foundation",
