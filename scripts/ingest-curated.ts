@@ -31,6 +31,9 @@ type CuratedRow = {
   // re-ingest updates the row the app already inserted instead of adding a
   // second copy; everything else derives its key from the row's contents.
   key?: string | null
+  // In a shares file: the key of the row in the main file this grant is a
+  // named funder's share of. The amount comes out of that row.
+  partOf?: string | null
 }
 
 export type CuratedSource = {
@@ -40,6 +43,10 @@ export type CuratedSource = {
   funderType?: 'foundation' | 'fund' | 'organization' | 'individual' | 'government'
   // Cause slugs derived from the program name; null falls through to keywords.
   programCauses?: (program: string) => string[] | null
+  // Files of named funders' shares of this file's grants (rows with partOf).
+  // Each share is ingested as its own grant and subtracted from the row it
+  // names; a row left with nothing is dropped. Totals are unchanged.
+  shares?: string[]
 }
 
 const SOURCES: CuratedSource[] = [
@@ -132,6 +139,8 @@ const SOURCES: CuratedSource[] = [
     // A funding platform, not the funder: rows name Lightcone Commons as via.
     defaultFunder: 'Unknown Donors',
     funderType: 'organization',
+    // Funders that announce their Lightcone grants (fetch-arm-fund.ts).
+    shares: ['arm-fund.json'],
   },
   {
     sourceId: 'macroscopic',
@@ -231,13 +240,45 @@ function parseDate(row: CuratedRow): {
   return year ? { date: `${year}-01-01`, precision: 'year' } : { date: null, precision: null }
 }
 
+// Splits named funders' shares out of the grants they belong to.
+function withShares(rows: CuratedRow[], shares: CuratedRow[]): CuratedRow[] {
+  if (shares.length === 0) return rows
+  const remaining = new Map<string, number>()
+  for (const row of rows) if (row.key) remaining.set(row.key, row.amount ?? 0)
+  for (const share of shares) {
+    const target = share.partOf ?? ''
+    if (!remaining.has(target)) {
+      throw new Error(`share ${share.key} (${share.recipient}): no row keyed "${target}"`)
+    }
+    remaining.set(target, remaining.get(target)! - (share.amount ?? 0))
+  }
+  const out: CuratedRow[] = []
+  for (const row of rows) {
+    const left = row.key ? remaining.get(row.key)! : (row.amount ?? 0)
+    if (!row.key || left === row.amount) out.push(row)
+    else if (left > 0.5) {
+      out.push({
+        ...row,
+        amount: Math.round(left),
+        estimateNote: [
+          row.estimateNote,
+          "Announced funders' shares are recorded as their own grants and subtracted here.",
+        ]
+          .filter(Boolean)
+          .join(' '),
+      })
+    }
+  }
+  return [...out, ...shares]
+}
+
 // Builds source records from one curated file. Also used by ingest-990.ts,
 // which folds the hand-read Form 990 files (fli-990.json, lightcone-990.json,
 // laidir-990.json) into the irs_990 source.
 export async function curatedRecords(source: CuratedSource): Promise<SourceRecordInput[]> {
-  const file = JSON.parse(readFileSync(`data/curated/${source.file}`, 'utf8')) as {
-    grants: CuratedRow[]
-  }
+  const read = (name: string) =>
+    (JSON.parse(readFileSync(`data/curated/${name}`, 'utf8')) as { grants: CuratedRow[] }).grants
+  const file = { grants: withShares(read(source.file), (source.shares ?? []).flatMap(read)) }
   const records: SourceRecordInput[] = []
   const keyCounts = new Map<string, number>()
 

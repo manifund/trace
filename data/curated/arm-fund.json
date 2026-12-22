@@ -1,0 +1,994 @@
+{
+  "_comment": "AI Risk Mitigation Fund grants made through Lightcone Commons, written by scripts/fetch-arm-fund.ts from airiskfund.com/grants. Each row is the ARM Fund's share of the Lightcone Commons grant keyed in `partOf`; ingest-curated.ts subtracts it from that row. The page's earlier rows are the fund managers' LTFF grants and are not included.",
+  "grants": [
+    {
+      "recipient": "Vasisht Duddu",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 17783,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "We want to build a framework inspired by the steganalysis literature to benchmark the robustness of LLM-based steganographic schemes against different auditor types and threat models.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-vasisht-duddu",
+      "partOf": "r1:unknown-recipients",
+      "causes": [
+        "evals"
+      ]
+    },
+    {
+      "recipient": "DC Mini-Conference",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 17783,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Running a conference in DC for promising AI safety university students and young professionals interested in policy to network, learn, and be exposed to the DC ecosystem.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-dc-mini-conference",
+      "partOf": "r1:305696ba-3bd2-4f7e-9efd-629dd06ae1d5",
+      "causes": [
+        "ais-events"
+      ]
+    },
+    {
+      "recipient": "Finnish Center for Safe AI",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 10746,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "General activities for a Finnish AI safety advocacy and field-building organization.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-finnish-center-for-safe-ai",
+      "partOf": "r1:dd8ae429-36a5-4005-b13a-122cb740688e",
+      "causes": [
+        "ai-fieldbuilding"
+      ]
+    },
+    {
+      "recipient": "Anima Labs",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 9574,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Anima Labs is an org founded by Janus and Antra that is looking for funding for naturalistic langauge model research, alignment research and mechinterp.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-anima-labs",
+      "partOf": "r1:43a17e6c-ca2e-46b5-a160-936be75d7212",
+      "causes": [
+        "digital-minds"
+      ]
+    },
+    {
+      "recipient": "Missing Measures",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 6824,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Research and writing about conceptual foundations for a science of alignment.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-missing-measures",
+      "partOf": "r1:81cd2806-1324-41b7-8f75-8e7dc6d55326"
+    },
+    {
+      "recipient": "CeSIA",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 43746,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "We build political will to address loss-of-control risk, in Europe, in multilateral institutions, through every channel open to us.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-cesia",
+      "partOf": "r1:855afc7f-902a-405b-814e-7dbe7eac473b",
+      "causes": [
+        "ai-policy"
+      ]
+    },
+    {
+      "recipient": "Abbasi: AI Incident Reporting",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 19096,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "6-month study of what makes frontier-AI incident reporting workable for policy elites in non-frontier states",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-abbasi-ai-incident-reporting",
+      "partOf": "r1:17ce5056-3c06-4349-9b2a-3a45322a9481",
+      "causes": [
+        "ai-policy"
+      ]
+    },
+    {
+      "recipient": "Handcrafting Neural Networks",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 5941,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Compute Funding for Mech Interp Research",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-handcrafting-neural-networks",
+      "partOf": "r1:3f105e61-94db-46a6-841a-5021cc3b54f8",
+      "causes": [
+        "interp"
+      ]
+    },
+    {
+      "recipient": "the mathematical structure of world models",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 5442,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "To study the mathematical structure of world models in agents.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-the-mathematical-structure-of-world-models",
+      "partOf": "r1:d2fbc7f8-23a9-4399-bcfd-7456b5fb7125",
+      "causes": [
+        "ai-theory"
+      ]
+    },
+    {
+      "recipient": "Rob Miles AI Safety",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 35243,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "AI Safety Comms/Education/Outreach",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-rob-miles-ai-safety",
+      "partOf": "r1:4ba38696-195b-474a-88aa-a5ec0de08229",
+      "causes": [
+        "ai-advocacy"
+      ]
+    },
+    {
+      "recipient": "ERA",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 14705,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "ERA - AIxComms. ERA communications grants",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-era-aixcomms",
+      "partOf": "r1:65429c98-ab6b-41e9-a1d1-16720993e664",
+      "causes": [
+        "ai-advocacy"
+      ]
+    },
+    {
+      "recipient": "Gretta Duleba",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 9261,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Gretta Duleba – Independent Research. I do independent technical alignment research, focusing on agent foundations and specifically the natural abstraction hypothesis",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-gretta-duleba-independent-research",
+      "partOf": "r1:0c06ca31-7132-425f-8c88-ffcd174a4f67",
+      "causes": [
+        "ai-advocacy"
+      ]
+    },
+    {
+      "recipient": "Sofia Yablonskaya",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 7011,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Reading China's AI Registry: A Public Monitor. Monthly English-language analysis of China's algorithm-filing registry and binding AI security standards, read in the original Chinese, for the people calibrating frontier AI rules in the West.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-reading-china-s-ai-registry-a-public-monitor",
+      "partOf": "r1:7d338ea1-c13a-4335-a463-fc283e0ab444",
+      "causes": [
+        "international-policy"
+      ]
+    },
+    {
+      "recipient": "MAPLE Documentation, Accountability, and Recovery Effort",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 6824,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Igniting public discourse around MAPLE, bringing accountability for its harms, and helping ex-members with their recovery",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-maple-documentation-accountability-and-recovery-effor",
+      "partOf": "r1:2039b8ac-5745-4f40-a87a-d246f47e3a9c"
+    },
+    {
+      "recipient": "Berkeley Genomics Project",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 28719,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Funding my fieldbuilding efforts in reprogenetics, and scaling up (hiring, commissioning roadmapping, events, etc.)",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-berkeley-genomics-project",
+      "partOf": "r1:80c6ffce-80af-4542-b356-4ad454e67ce0",
+      "causes": [
+        "other"
+      ]
+    },
+    {
+      "recipient": "SciencePetr",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 27049,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "AI Safety Science Communication Videos",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-sciencepetr",
+      "partOf": "r1:fcd584ac-8649-4ee8-9fac-29adc3cf5900"
+    },
+    {
+      "recipient": "Stop The AI Race",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 23085,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Build a movement working towards an AI Pause",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-stop-the-ai-race",
+      "partOf": "r1:6da17a88-77dd-47e0-b9da-176daf6dd1ce",
+      "causes": [
+        "ai-advocacy"
+      ]
+    },
+    {
+      "recipient": "AI safety & X-risk communications",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 8387,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "A two-month project in Berkeley, CA, creating short and long-form video content explaining AI safety and existential risk to a general audience.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-ai-safety-x-risk-communications",
+      "partOf": "r1:336337c1-e8bc-4d56-8acd-1a54eeebc137",
+      "causes": [
+        "ai-advocacy"
+      ]
+    },
+    {
+      "recipient": "Cascade: AI Safety Influencer Comms Agency",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 7886,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "An influencer comms agency focused on running rapid-response and ongoing creator campaigns for AI safety.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-cascade-ai-safety-influencer-comms-agency",
+      "partOf": "r1:60df44e2-23a3-44b2-80a4-456206d61483",
+      "causes": [
+        "ai-advocacy"
+      ]
+    },
+    {
+      "recipient": "Francisco Carvalho",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 6602,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Building Tooling to Map how Ideas Spread. The nooscope will deliver public tools to map how ideas spread, starting with psyop detection, within 18 months",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-building-tooling-to-map-how-ideas-spread",
+      "partOf": "r1:c5af93ad-99b8-4cee-8cfe-dce37125ecc0"
+    },
+    {
+      "recipient": "Cambridge AI Foresight: Quarterly Forecasts",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 22734,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Free quarterly reports with forecasts and analysis about AI for journalists, policymakers, and the public",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-cambridge-ai-foresight-quarterly-forecasts",
+      "partOf": "r1:14a0ca90-8efc-4697-ac68-1392dc7dc2c7",
+      "causes": [
+        "ai-strategy"
+      ]
+    },
+    {
+      "recipient": "Lauren Daugherty (American Shield)",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 13170,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "American Shield. targeted educational content",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-american-shield",
+      "partOf": "r1:dc54dcf2-638c-47ae-af51-4c8e7f5c70ab",
+      "causes": [
+        "ai-advocacy"
+      ]
+    },
+    {
+      "recipient": "Effective Theories of Agency",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 11939,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "To support a career transition from ML engineering to AI safety, and to conduct research applying methods from statistical physics, computational biology and philosophy to problems in agent foundations.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-effective-theories-of-agency",
+      "partOf": "r1:a40c9a22-80d3-4243-b5e7-38cd29917528",
+      "causes": [
+        "ai-theory"
+      ]
+    },
+    {
+      "recipient": "Cognitive Amplification Research Institute",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 11447,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Accelerating human cognitive amplification research.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-cognitive-amplification-research-institute",
+      "partOf": "r1:8eaf1a60-5548-4d0b-b5eb-15d1de0398a5",
+      "causes": [
+        "x-risk-other"
+      ]
+    },
+    {
+      "recipient": "Pause IA",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 9126,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Pause IA: general funding application. Funding a small professional team to brief French decision-makers on catastrophic AI risk and turn France’s largest grassroots AI-risk movement into political pressure.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-pause-ia-general-funding-application",
+      "partOf": "r1:233966d4-0345-47bd-b212-b94296418c0e",
+      "causes": [
+        "ai-advocacy"
+      ]
+    },
+    {
+      "recipient": "Sar: AI Welfare Seminar",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 8866,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "One-year seminar group bringing together early-career researchers to explore AI welfare and digital sentience research",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-sar-ai-welfare-seminar",
+      "partOf": "r1:561adfb8-c358-4915-80a9-c444e3c2ea56",
+      "causes": [
+        "digital-minds"
+      ]
+    },
+    {
+      "recipient": "YouTube channel explaining AI capabilities and risks",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 8041,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "I plan to make YouTube videos (with a level of production matching videos I've made in the past)",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-youtube-channel-explaining-ai-capabilities-and-risks",
+      "partOf": "r1:f9873847-2c61-402b-8f81-cf16a83f569e",
+      "causes": [
+        "ai-advocacy"
+      ]
+    },
+    {
+      "recipient": "Mathematical Foundations for Collective Intelligence",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 7922,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "We counter core assumptions of agency and build new foundations for collective intelligence based on inconsistency and contextuality.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-mathematical-foundations-for-collective-intelligence",
+      "partOf": "r1:e0024934-3728-4229-b9e2-d2e092958be5",
+      "causes": [
+        "ai-theory"
+      ]
+    },
+    {
+      "recipient": "Anatole Chouard",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 7905,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "YouTube channel: Chez Anatole. Create AI safety videos for my French YouTube channel (40k+ subscribers)",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-youtube-channel-chez-anatole",
+      "partOf": "r1:903e4d40-52bc-4381-940e-e1fbbe3b215c",
+      "causes": [
+        "ai-advocacy"
+      ]
+    },
+    {
+      "recipient": "Groundless Alignment",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 6494,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "In the critical period coming up, we’re betting that AI systems will become increasingly autonomous and rapidly self-modifying yet “jagged”; thus temporarily dependent on humans to interface with much of the real world. What we do in this period matters for the future, so we a) research these threats and opportunities and b) offer bespoke design interventions at the infrastructural, narrative, interface, and personal levels.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-groundless-alignment",
+      "partOf": "r1:82538f62-a58c-4576-b24c-40620365e84a"
+    },
+    {
+      "recipient": "ERA",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 11682,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "ERA - Frontier AI Security & Verification Testbed. Frontier AI Security Residency (FASR), an eight-week, full-time research and engineering programme",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-era-frontier-ai-security-verification-testbed",
+      "partOf": "r1:4a7b8c75-ac33-4e18-835f-ddd72640aa32",
+      "causes": [
+        "technical-governance"
+      ]
+    },
+    {
+      "recipient": "Alterman: Satirical AI Campaign",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 6021,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "6-month narrative-change campaign using satirical, fake AI companies to increase public awareness and shape public opini",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-alterman-satirical-ai-campaign",
+      "partOf": "r1:fa674b0f-f775-49a1-954e-3cd3b311fbd9",
+      "causes": [
+        "ai-advocacy"
+      ]
+    },
+    {
+      "recipient": "Haru Kim",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 5845,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "to further develop the natural abstractions research program (Wentworth and Lorell), and connect it to existing areas of mathematics and information theory.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-haru-kim",
+      "partOf": "r1:317e4372-cfe3-4fc1-8100-9029cb718d0b"
+    },
+    {
+      "recipient": "Chris Lakin",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 5281,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "personal project menu",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-chris-lakin",
+      "partOf": "r1:f54cfb05-0d36-490b-b564-58eb58188c4d"
+    },
+    {
+      "recipient": "Cooperative Training",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 5195,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Agent foundations & empirical alignment research agenda",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-cooperative-training",
+      "partOf": "r1:4901eda0-677a-425c-bb5e-ffc2af3d5558"
+    },
+    {
+      "recipient": "Research on Generalized Instrumental Convergence",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 5195,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Research project on characterizing the space of systems prone to runaway optimization, by investigating a generalized form of instrumental convergence, and methods for mapping the space of consequentialist cognitions",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-research-on-generalized-instrumental-convergence",
+      "partOf": "r1:c6c52c30-fb9e-46ed-8640-886093f43973",
+      "causes": [
+        "ai-theory"
+      ]
+    },
+    {
+      "recipient": "Working Load",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 4584,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "A Program for Working with Existential Dread in AI Safety Research",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-working-load",
+      "partOf": "r1:38ae7efb-a568-4df7-bfcf-4279317e29ae"
+    },
+    {
+      "recipient": "Helping Rob Miles (and others in the AI Safety space)",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 4294,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "I would like to spend most of my time helping Rob Miles make videos, and supporting others in the AI Safety scene.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-helping-rob-miles-and-others-in-the-ai-safety-space",
+      "partOf": "r1:faf4394d-7ee4-48ed-af38-9c351f402d75",
+      "causes": [
+        "ai-advocacy"
+      ]
+    },
+    {
+      "recipient": "Technology Strategy Roleplay",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 2882,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "We are seeking organisational funding for TSR activities",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-technology-strategy-roleplay",
+      "partOf": "r1:7b2335f9-caec-42ca-8c5d-66656ee7b61e",
+      "causes": [
+        "ai-strategy"
+      ]
+    },
+    {
+      "recipient": "Education Through Absurdism",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 2127,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Funding accelerates my career as an X-Risk aware short-form celebrity.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-education-through-absurdism",
+      "partOf": "r1:6a9bf610-a292-4ccf-b0cc-d0a8c9412f99"
+    },
+    {
+      "recipient": "artificial.isabel",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 2075,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "reaching the public on AI risk through art and storytelling",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-artificial-isabel",
+      "partOf": "r1:3648442d-6756-4062-b878-c6a5b0bcf4b0",
+      "causes": [
+        "ai-advocacy"
+      ]
+    },
+    {
+      "recipient": "The Server Room (working title)",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 1976,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "A series of 40 ai safety themed short form videos in the style of a news show like “Local News International”",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-the-server-room-working-title",
+      "partOf": "r1:953a8829-40c7-4e23-aad8-8df5bd5a090b"
+    },
+    {
+      "recipient": "PauseAI Germany",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 1483,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Making Germany the first G20 country to push for an international treaty pausing frontier AI development.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-pauseai-germany",
+      "partOf": "r1:20443302-26ac-429f-8dcb-0ee9117c9ee2",
+      "causes": [
+        "ai-advocacy"
+      ]
+    },
+    {
+      "recipient": "AI Wow",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 1421,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "AI uplift blog and newsletter, aimed at AIS/EA orgs.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-ai-wow",
+      "partOf": "r1:1a27f31b-49cc-4970-8358-50b686b6cab8"
+    },
+    {
+      "recipient": "Mateusz Bagiński",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 1238,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "I want to further our understanding of some important aspects of agency.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-mateusz-bagin-ski",
+      "partOf": "r1:59af6432-599d-4d47-9692-b42d2d342f4d",
+      "causes": [
+        "technical-ai-safety"
+      ]
+    },
+    {
+      "recipient": "Logan Graves",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 1149,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Belief state geometry of language model personas. A formal, testable account of LLM persona selection as Bayesian inference, validated against model internals, so labs can monitor and steer model personas during post- training and deployment",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-belief-state-geometry-of-language-model-personas",
+      "partOf": "r1:f8ded55c-f707-4992-8a66-794874c0fe00",
+      "causes": [
+        "interp"
+      ]
+    },
+    {
+      "recipient": "Victor Warlop",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 1138,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "organizing a 1 month AI alignment co-working retreat in italy in September around the topic of Agent Foundations",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-victor-warlop",
+      "partOf": "r1:eddd8ea6-0337-445f-8464-2653a478dc05"
+    },
+    {
+      "recipient": "Rachel Farley starts an ambitious comms / special projects operation",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 1039,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "I want to build an ambitious comms / operations org to make sure powerful people understand we're about to die if we don't change track",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-rachel-farley-starts-an-ambitious-comms-special-proje",
+      "partOf": "r1:186f0628-047e-4b98-815c-973995410cd2",
+      "causes": [
+        "ai-advocacy"
+      ]
+    },
+    {
+      "recipient": "Robi Rahman",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 822,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "I've previously developed a classifier that distinguishes training and inference based on Nvidia software telemetry. This project will achieve that using physical sensors, making the system more secure.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-robi-rahman",
+      "partOf": "r1:fd187479-8593-4c28-8beb-0aec8a6e3710"
+    },
+    {
+      "recipient": "Sixsmith: Short-Form AI Risk Videos",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 411,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "3-month pilot producing 45 short-form videos on advanced AI risks for Instagram, TikTok and YouTube",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-sixsmith-short-form-ai-risk-videos",
+      "partOf": "r1:c9754a86-b451-401c-9d37-382d504aa770",
+      "causes": [
+        "ai-advocacy"
+      ]
+    },
+    {
+      "recipient": "Ozy Brennan",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 45468,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Do more blogging",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-ozy-brennan",
+      "partOf": "r1:6f85d7a7-ee1e-4967-abf4-376b0772871c"
+    },
+    {
+      "recipient": "AI Futures Project",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 682757,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "We’re a research nonprofit working to forecast the future of advanced AI and offer recommendations for navigating it.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-ai-futures-project",
+      "partOf": "r1:ebcf2560-52d9-48e6-ab3a-e2c54b35421b",
+      "causes": [
+        "ai-strategy"
+      ]
+    },
+    {
+      "recipient": "Foundation for American Innovation",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 137201,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "General support for the FAI AI team",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-foundation-for-american-innovation",
+      "partOf": "r1:unknown-recipients",
+      "causes": [
+        "ai-policy"
+      ]
+    },
+    {
+      "recipient": "AI Impacts",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 131664,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Funding to complete the 2026 iteration of the Expert Survey on Progress in AI.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-ai-impacts",
+      "partOf": "r1:63cbc238-0e2e-402b-80f2-2c354dccda4c",
+      "causes": [
+        "ai-strategy"
+      ]
+    },
+    {
+      "recipient": "Multi-agent Rationality Research",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 114271,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Fund for promoting research on a theory of multi-agent rationality",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-multi-agent-rationality-research",
+      "partOf": "r1:437e294d-10eb-411f-9f51-1ddbc24b7b64"
+    },
+    {
+      "recipient": "Palisade Research",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 107990,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Palisade Research studies AI behavior and capabilities to inform the public and policy makers about AI loss of control risks.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-palisade-research",
+      "partOf": "r1:a6d6aef0-cb19-4b62-80c4-d7db4917d175",
+      "causes": [
+        "evals"
+      ]
+    },
+    {
+      "recipient": "Sparrow Infrastructure",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 128479,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "We are building an institution modeled after Berkeley’s Lighthaven to serve the DC policy community and build understanding with the SF Bay.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-sparrow-infrastructure",
+      "partOf": "r1:18a047de-fb44-48e4-88d7-faf3df3429d6",
+      "causes": [
+        "ai-safety"
+      ]
+    },
+    {
+      "recipient": "Rationality Meetups",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 25139,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "12-month funding to improve rationality meetups around the world.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-rationality-meetups",
+      "partOf": "r1:21406996-c7f1-40b2-9f5d-a36f67c79589",
+      "causes": [
+        "epistemic-infrastructure"
+      ]
+    },
+    {
+      "recipient": "80,000 Hours",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 5649,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Ambitious projects like making a netflix documentary, ambitious hiring of Hollywood level film people",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-80-000-hours",
+      "partOf": "r1:4473b17a-ce99-45c1-b09b-da13ff1df61d",
+      "causes": [
+        "career-transition"
+      ]
+    },
+    {
+      "recipient": "Pause IA",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 65530,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Pause IA: Community Organiser. A full-time hire to grow and structure our volunteer community on AI risk across France.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-pause-ia-community-organiser",
+      "partOf": "r1:1e657b81-6530-4f99-824f-2c2d344bdbe8",
+      "causes": [
+        "ai-advocacy"
+      ]
+    },
+    {
+      "recipient": "Resident Auditors for Frontier AI",
+      "funder": "AI Risk Mitigation Fund",
+      "via": "Lightcone Commons",
+      "amount": 38648,
+      "currency": "USD",
+      "date": "2026-11-02",
+      "datePrecision": "day",
+      "program": "Lightcone Commons Round 1",
+      "description": "Designing the practical machinery of embedded government auditing of frontier AI developers, as an alternative to the third-party verification organisations favoured in current US proposals.",
+      "sourceUrl": "https://www.airiskfund.com/grants",
+      "key": "armf:armNov2026-resident-auditors-for-frontier-ai",
+      "partOf": "r1:unknown-recipients",
+      "causes": [
+        "ai-policy"
+      ]
+    }
+  ]
+}

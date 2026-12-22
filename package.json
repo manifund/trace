@@ -29,6 +29,7 @@
     "find-person-links": "bun run scripts/find-person-links.ts",
     "fetch-logos": "bun run scripts/fetch-logos.ts",
     "fetch-lightcone-commons": "bun run scripts/fetch-lightcone-commons.ts",
+    "fetch-arm-fund": "bun run scripts/fetch-arm-fund.ts",
     "fetch-zvi-reviews": "bun run scripts/fetch-zvi-reviews.ts",
     "fetch-mdickens-reviews": "bun run scripts/fetch-mdickens-reviews.ts",
     "fetch-ltff-reviews": "bun run scripts/fetch-ltff-reviews.ts",

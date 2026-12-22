@@ -140,6 +140,9 @@ const CAUSES: Record<string, string[]> = {
 // Causes for the round's Unknown Recipients row.
 const UNKNOWN_CAUSES = ['ai-safety']
 
+// Lightcone's round slugs (by month) -> Trace's round number.
+const ROUNDS: Record<string, number> = { 'october-2026': 1 }
+
 const ORDINALS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine']
 
 async function get(path: string): Promise<string> {
@@ -195,7 +198,8 @@ const codes = Array.from(
   new Set(
     Array.from((await get('/profiles')).matchAll(/href="\/profiles\/([A-Za-z0-9]+)"/g), (m) => m[1])
   )
-)
+  // /profiles/funders is the funders index, not an evaluator.
+).filter((code) => code !== 'funders')
 if (codes.length === 0) throw new Error('no public evaluator profiles found')
 
 type Recipient = {
@@ -208,13 +212,20 @@ let roundWord: string | null = null
 
 for (const code of codes) {
   const html = await get(`/profiles/${code}`)
-  const word = html.match(/evaluator in round (\w+)/)?.[1] ?? null
-  if (!word) throw new Error(`/profiles/${code}: no round in title`)
+  const rsc = payload(html)
+  // Profiles carry the rounds they cover, labelled by month, and the one shown.
+  const at = rsc.indexOf('"rounds":[')
+  const rounds = at < 0 ? null : jsonAt<{ slug: string }[]>(rsc, at + '"rounds":'.length)
+  const shown = Number(rsc.slice(at).match(/^"rounds":\[[^\]]*\],"initial":(\d+)/)?.[1] ?? NaN)
+  const slug = rounds?.[shown]?.slug
+  if (!slug) throw new Error(`/profiles/${code}: no round found`)
+  const number = ROUNDS[slug]
+  if (!number) throw new Error(`/profiles/${code}: unknown round "${slug}" — add it to ROUNDS`)
+  const word = ORDINALS[number]
   if (roundWord && word !== roundWord)
     throw new Error(`profiles span rounds ${roundWord} and ${word}`)
   roundWord = word
 
-  const rsc = payload(html)
   const funded = jsonAfter<Record<string, number>>(rsc, '"funded":{')
   if (!funded) throw new Error(`/profiles/${code}: no funded map`)
   const names = new Map<string, string>()

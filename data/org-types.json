@@ -1904,5 +1904,8 @@
     "meta-charity-funders",
     "sunlight-fund",
     "the-ai-incident-database"
+  ],
+  "fund": [
+    "ai-risk-mitigation-fund"
   ]
 }
