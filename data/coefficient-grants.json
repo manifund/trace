@@ -1,6 +1,6 @@
 {
  "_comment": "Coefficient Giving grants, fetched from their public Algolia index by scripts/fetch-coefficient.ts. Regenerate with `bun run scripts/fetch-coefficient.ts`, then re-ingest with --force.",
- "exported_at": "2026-12-21T19:53:24.621Z",
+ "exported_at": "2026-12-28T20:57:37.184Z",
  "grants": [
   {
    "id": "grants-38904-0",
@@ -188,6 +188,18 @@
    "amount": 59726
   },
   {
+   "id": "grants-42679-0",
+   "org": "Quorum",
+   "date": 1793577600,
+   "slug": "convening-experts-to-reduce-emerging-tech-risks",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Convening Experts to Reduce Emerging Tech Risks",
+   "amount": 300000
+  },
+  {
    "id": "grants-38949-0",
    "org": "FishEthoGroup",
    "date": 1793404800,
@@ -283,6 +295,18 @@
    ],
    "title": "General Support",
    "amount": 500000
+  },
+  {
+   "id": "grants-42687-0",
+   "org": "Engineering Biology Research Consortium",
+   "date": 1792108800,
+   "slug": "nonpartisan-biosecurity-briefings-for-lawmakers",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Nonpartisan Biosecurity Briefings for Lawmakers",
+   "amount": 240000
   },
   {
    "id": "grants-42344-0",
@@ -417,6 +441,30 @@
    ],
    "title": "General Support",
    "amount": 72000
+  },
+  {
+   "id": "grants-42665-0",
+   "org": "Northeastern University",
+   "date": 1791417600,
+   "slug": "development-and-testing-of-improvised-respiratory-protection-devices-3",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Development and Testing of Improvised Respiratory Protection Devices",
+   "amount": 627623
+  },
+  {
+   "id": "grants-42659-0",
+   "org": "Emory University",
+   "date": 1791331200,
+   "slug": "test-kit-for-contamination-risk-when-removing-ppe",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Test Kit for Contamination Risk When Removing PPE",
+   "amount": 20000
   },
   {
    "id": "grants-41682-0",
@@ -769,6 +817,18 @@
    "amount": 430000
   },
   {
+   "id": "grants-42671-0",
+   "org": "The Aegis Project",
+   "date": 1790121600,
+   "slug": "planning-a-respirator-reserve-for-health-emergencies",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Planning a Respirator Reserve for Health Emergencies",
+   "amount": 120000
+  },
+  {
    "id": "grants-41339-0",
    "org": "Raft Bioworks",
    "date": 1790035200,
@@ -854,6 +914,30 @@
    "amount": 576000
   },
   {
+   "id": "grants-42681-0",
+   "org": "Chimetrica",
+   "date": 1789689600,
+   "slug": "risk-benefit-assessment-framework-for-gain-of-function-research",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Risk-Benefit Assessment Framework for Gain of Function Research",
+   "amount": 200000
+  },
+  {
+   "id": "grants-42685-0",
+   "org": "Gordon Research Conferences",
+   "date": 1789689600,
+   "slug": "support-for-chem-bio-defense-conference",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Support for Chem-Bio Defense Conference",
+   "amount": 50000
+  },
+  {
    "id": "grants-41624-0",
    "org": "Animal Advocacy Careers",
    "date": 1789603200,
@@ -877,6 +961,18 @@
    ],
    "title": "Big if True Science Accelerator and ARPA Network",
    "amount": 1400000
+  },
+  {
+   "id": "grants-42675-0",
+   "org": "Zurich Biosecurity Hub",
+   "date": 1789603200,
+   "slug": "launch-and-operational-support",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Launch and Operational Support",
+   "amount": 24113
   },
   {
    "id": "grants-42439-0",
@@ -915,6 +1011,18 @@
    "amount": 265285
   },
   {
+   "id": "grants-42663-0",
+   "org": "Georgia Tech Research Corporation",
+   "date": 1789084800,
+   "slug": "development-and-testing-of-improvised-respiratory-protection-devices-2",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Development and Testing of Improvised Respiratory Protection Devices",
+   "amount": 504173
+  },
+  {
    "id": "grants-42295-0",
    "org": "Johns Hopkins Center for Health Security",
    "date": 1788998400,
@@ -925,6 +1033,30 @@
    ],
    "title": "Health Security Scholars",
    "amount": 432404
+  },
+  {
+   "id": "grants-42677-0",
+   "org": "ERA",
+   "date": 1788998400,
+   "slug": "aixbiosecurity-research-fellowship-2",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "AIxBiosecurity Research Fellowship",
+   "amount": 766500
+  },
+  {
+   "id": "grants-42669-0",
+   "org": "Manchester University NHS Foundation Trust",
+   "date": 1788912000,
+   "slug": "development-and-testing-of-improvised-respiratory-protection-devices-5",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Development and Testing of Improvised Respiratory Protection Devices",
+   "amount": 940892
   },
   {
    "id": "grants-42624-0",
@@ -975,6 +1107,18 @@
    ],
    "title": "Evaluation of Science Angels Program",
    "amount": 379989
+  },
+  {
+   "id": "grants-42667-0",
+   "org": "University of Cincinnati",
+   "date": 1788220800,
+   "slug": "development-and-testing-of-improvised-respiratory-protection-devices-4",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Development and Testing of Improvised Respiratory Protection Devices",
+   "amount": 1705335
   },
   {
    "id": "grants-42622-0",
@@ -1124,6 +1268,18 @@
    "amount": 26797
   },
   {
+   "id": "grants-42661-0",
+   "org": "University of California, Los Angeles",
+   "date": 1787529600,
+   "slug": "airborne-particle-sensors-rd",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Airborne Particle Sensors R&D",
+   "amount": 902000
+  },
+  {
    "id": "grants-41670-0",
    "org": "South Asian Effective Careers",
    "date": 1787270400,
@@ -1218,6 +1374,18 @@
    ],
    "title": "Farm Animal Welfare Advocacy",
    "amount": 1810000
+  },
+  {
+   "id": "grants-42683-0",
+   "org": "Fourth Eon Biosecurity Institute",
+   "date": 1786924800,
+   "slug": "advancing-dna-synthesis-screening-methods",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Advancing DNA Synthesis Screening Methods",
+   "amount": 1000000
   },
   {
    "id": "grants-40904-0",
@@ -2269,6 +2437,18 @@
    ],
    "title": "Multilateral Global Health Aid Advocacy",
    "amount": 2000000
+  },
+  {
+   "id": "grants-42657-0",
+   "org": "National Research Council of Canada",
+   "date": 1783641600,
+   "slug": "field-testing-of-building-protections-from-airborne-hazards-11",
+   "year": 2026,
+   "areas": [
+    "Biosecurity & Pandemic Preparedness"
+   ],
+   "title": "Field Testing of Building Protections from Airborne Hazards",
+   "amount": 210907
   },
   {
    "id": "grants-39767-0",
