@@ -1,5 +1,5 @@
 {
-  "_comment": "ARIA Safeguarded AI awards from ARIA's end-of-Q2 FY24/25 spend disclosure (original award, GBP ex VAT), 2026-12-15. PIs and project titles from aria.org.uk/.../safeguarded-ai/funded-projects (TA1.1 list), only where the institution has a single listed project.",
+  "_comment": "ARIA Safeguarded AI awards of type Grant (not Contract) from ARIA's quarterly spend disclosures, GBP. End-of-Q2 FY24/25 rows (added 2026-12-15) are the original award ex VAT; later rows (added 2026-12-28) are ARIA's 'including VAT where applicable' figure. PIs and project titles from aria.org.uk/.../safeguarded-ai/funded-projects, only where the institution has a single listed project not already matched to an earlier award.",
   "grants": [
     {
       "recipient": "Jade Master and Zans Mihejevs",
@@ -180,6 +180,186 @@
       "description": null,
       "program": "Safeguarded AI",
       "sourceUrl": "https://aria.org.uk/media/ikopiqfp/aria-end-of-q2-fy24-25.pdf#page=7"
+    },
+    {
+      "recipient": "University College London",
+      "amount": 259273,
+      "currency": "GBP",
+      "date": "2024-11-19",
+      "datePrecision": "day",
+      "description": null,
+      "program": "Safeguarded AI",
+      "sourceUrl": "https://aria.org.uk/media/0eyhl4mu/aria-end-of-q3fy24-25docx.pdf#page=8"
+    },
+    {
+      "recipient": "Simon Burton",
+      "amount": 460329,
+      "currency": "GBP",
+      "date": "2025-01-23",
+      "datePrecision": "day",
+      "description": "SAFER-ADS: Towards Safety Assurance of Frontier AI for Automated Driving Systems — University of York",
+      "program": "Safeguarded AI",
+      "sourceUrl": "https://www.aria.org.uk/media/wuebqa5w/transparencydata-end-of-q4fy24-25.pdf#page=6"
+    },
+    {
+      "recipient": "Dawei Qiu and Zhong Fan",
+      "amount": 504257,
+      "currency": "GBP",
+      "date": "2025-01-27",
+      "datePrecision": "day",
+      "description": "SAINTES: Safe and scalable AI decisioN support Tools for Energy Systems — University of Exeter",
+      "program": "Safeguarded AI",
+      "sourceUrl": "https://www.aria.org.uk/media/wuebqa5w/transparencydata-end-of-q4fy24-25.pdf#page=6"
+    },
+    {
+      "recipient": "University of Birmingham",
+      "amount": 623522,
+      "currency": "GBP",
+      "date": "2025-02-02",
+      "datePrecision": "day",
+      "description": null,
+      "program": "Safeguarded AI",
+      "sourceUrl": "https://www.aria.org.uk/media/wuebqa5w/transparencydata-end-of-q4fy24-25.pdf#page=6"
+    },
+    {
+      "recipient": "University of Oxford",
+      "amount": 769154,
+      "currency": "GBP",
+      "date": "2025-02-14",
+      "datePrecision": "day",
+      "description": null,
+      "program": "Safeguarded AI",
+      "sourceUrl": "https://www.aria.org.uk/media/wuebqa5w/transparencydata-end-of-q4fy24-25.pdf#page=7"
+    },
+    {
+      "recipient": "University of Oxford",
+      "amount": 499999,
+      "currency": "GBP",
+      "date": "2025-02-26",
+      "datePrecision": "day",
+      "description": null,
+      "program": "Safeguarded AI",
+      "sourceUrl": "https://www.aria.org.uk/media/wuebqa5w/transparencydata-end-of-q4fy24-25.pdf#page=8"
+    },
+    {
+      "recipient": "Centre for Future Generations",
+      "amount": 152625,
+      "currency": "GBP",
+      "date": "2025-03-26",
+      "datePrecision": "day",
+      "description": "AI-enabled Governance Models for Advanced AI R&D Organisations",
+      "program": "Safeguarded AI",
+      "sourceUrl": "https://www.aria.org.uk/media/wuebqa5w/transparencydata-end-of-q4fy24-25.pdf#page=12"
+    },
+    {
+      "recipient": "Meaning Alignment Institute",
+      "amount": 299367,
+      "currency": "GBP",
+      "date": "2025-03-27",
+      "datePrecision": "day",
+      "description": "Field Building for Better Formal Models of Society",
+      "program": "Safeguarded AI",
+      "sourceUrl": "https://www.aria.org.uk/media/wuebqa5w/transparencydata-end-of-q4fy24-25.pdf#page=12"
+    },
+    {
+      "recipient": "University of Birmingham",
+      "amount": 583279,
+      "currency": "GBP",
+      "date": "2025-03-28",
+      "datePrecision": "day",
+      "description": null,
+      "program": "Safeguarded AI",
+      "sourceUrl": "https://www.aria.org.uk/media/wuebqa5w/transparencydata-end-of-q4fy24-25.pdf#page=12"
+    },
+    {
+      "recipient": "Markus Brill",
+      "amount": 1150801,
+      "currency": "GBP",
+      "date": "2025-05-09",
+      "datePrecision": "day",
+      "description": "Aggregating Safety Preferences for AI Systems: A Social Choice Approach — University of Warwick",
+      "program": "Safeguarded AI",
+      "sourceUrl": "https://aria.org.uk/media/3fgi5daa/aria-fy-2025-26.pdf#page=5"
+    },
+    {
+      "recipient": "University of Edinburgh",
+      "amount": 283061,
+      "currency": "GBP",
+      "date": "2025-06-16",
+      "datePrecision": "day",
+      "description": null,
+      "program": "Safeguarded AI",
+      "sourceUrl": "https://aria.org.uk/media/3fgi5daa/aria-fy-2025-26.pdf#page=9"
+    },
+    {
+      "recipient": "Zeroth Research",
+      "amount": 994424,
+      "currency": "GBP",
+      "date": "2025-07-09",
+      "datePrecision": "day",
+      "description": "Automated Reasoning Technologies for AI Safety Verification",
+      "program": "Safeguarded AI",
+      "sourceUrl": "https://aria.org.uk/media/3fgi5daa/aria-fy-2025-26.pdf#page=29"
+    },
+    {
+      "recipient": "Recursive Safeguarding Ltd",
+      "amount": 106750,
+      "currency": "GBP",
+      "date": "2025-07-18",
+      "datePrecision": "day",
+      "description": null,
+      "program": "Safeguarded AI",
+      "sourceUrl": "https://aria.org.uk/media/3fgi5daa/aria-fy-2025-26.pdf#page=30"
+    },
+    {
+      "recipient": "University College London",
+      "amount": 759728,
+      "currency": "GBP",
+      "date": "2025-07-30",
+      "datePrecision": "day",
+      "description": null,
+      "program": "Safeguarded AI",
+      "sourceUrl": "https://aria.org.uk/media/3fgi5daa/aria-fy-2025-26.pdf#page=31"
+    },
+    {
+      "recipient": "Timaeus",
+      "amount": 186017,
+      "currency": "GBP",
+      "date": "2026-02-02",
+      "datePrecision": "day",
+      "description": null,
+      "program": "Safeguarded AI",
+      "sourceUrl": "https://aria.org.uk/media/3fgi5daa/aria-fy-2025-26.pdf#page=86"
+    },
+    {
+      "recipient": "Brijesh Dongol, Toby Murray, and Andrei Popescu",
+      "amount": 3272313,
+      "currency": "GBP",
+      "date": "2026-08-19",
+      "datePrecision": "day",
+      "description": "Agentic-seL4: capability-based sandboxing of AI agents — University of Surrey",
+      "program": "Safeguarded AI",
+      "sourceUrl": "https://aria.org.uk/media/zd1au3ve/aria-end-of-q2-fy26-27docx.pdf#page=10"
+    },
+    {
+      "recipient": "Alastair Donaldson",
+      "amount": 3094229,
+      "currency": "GBP",
+      "date": "2026-08-21",
+      "datePrecision": "day",
+      "description": "Keystone: verifying the AI inference stack — Imperial College London",
+      "program": "Safeguarded AI",
+      "sourceUrl": "https://aria.org.uk/media/zd1au3ve/aria-end-of-q2-fy26-27docx.pdf#page=11"
+    },
+    {
+      "recipient": "Tobias Grosser",
+      "amount": 2554520,
+      "currency": "GBP",
+      "date": "2026-09-13",
+      "datePrecision": "day",
+      "description": "AI-Scale Protocol Verification in LLVM/MLIR — University of Cambridge",
+      "program": "Safeguarded AI",
+      "sourceUrl": "https://aria.org.uk/media/zd1au3ve/aria-end-of-q2-fy26-27docx.pdf#page=13"
     }
   ]
 }
